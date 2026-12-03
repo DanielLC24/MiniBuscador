@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_046",
+  "titulo": "Sátira augusta",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "sátira",
+    "augusta"
+  ],
+  "texto": "La sátira augusta es un género literario que dominó en la Inglaterra del siglo XVIII, afectando a todas las manifestaciones literarias e incluso a la música. Tan omnipresente y poderosa fue la sátira en el periodo neoclásico que más de una historia literaria se ha referido a él como la \"Época de la sátira\" en literatura.",
+  "enlaces": [
+    "wiki_prueba_093",
+    "wiki_prueba_395",
+    "wiki_prueba_094"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/S%C3%A1tira_augusta. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_093",
+    "wiki_prueba_395",
+    "wiki_prueba_094"
+  ]
+}

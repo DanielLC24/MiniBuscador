@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_455",
+  "titulo": "Valle del Tajuña en Torrecuadrada",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "valle",
+    "del",
+    "tajuña",
+    "torrecuadrada"
+  ],
+  "texto": "El Valle del Tajuña en Torrecuadrada es un espacio natural incluido en la Red Natura 2000 como Zona de Especial Protección para las Aves (ZEPA) y Zona de Especial Conservación (ZEC), situado en la ribera del río Tajuña a su paso por la zona de Torrecuadrada de los Valles (Guadalajara, España). Alcanza una extensión total de 2876,81 ha, distribuidas en 194,62 ha en el término municipal de Abánades; 2101,48 ha en los términos municipales de Renales y Torrecuadrada de los Valles, incluidos en el municipio de Torremocha del Campo; y 580,71 ha en el municipio de Torrecuadradilla. Todos ellos localidades de la provincia de Guadalajara, comunidad de Castilla-La Mancha.",
+  "enlaces": [
+    "wiki_prueba_395",
+    "wiki_prueba_291"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Valle_del_Taju%C3%B1a_en_Torrecuadrada. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_395",
+    "wiki_prueba_291"
+  ]
+}

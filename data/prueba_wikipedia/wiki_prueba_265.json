@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_265",
+  "titulo": "De Zalmhaven",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "zalmhaven"
+  ],
+  "texto": "De Zalmhaven, también conocido como Zalmhaven Toren, es un rascacielos residencial de 215 metros de altura y 59 plantas situado en Róterdam, Países Bajos. Es uno de los edificios residenciales más altos de Europa y el rascacielos más alto de los Países Bajos. La promoción también incluye otros dos edificios de 70 metros cada uno. Su construcción se inició en 2018 y fue completado en 2022.​",
+  "enlaces": [
+    "wiki_prueba_195",
+    "wiki_prueba_224",
+    "wiki_prueba_145",
+    "wiki_prueba_394"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/De_Zalmhaven. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_195",
+    "wiki_prueba_224",
+    "wiki_prueba_145",
+    "wiki_prueba_394"
+  ]
+}

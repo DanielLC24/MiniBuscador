@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_105",
+  "titulo": "Hernia umbilical",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hernia",
+    "umbilical"
+  ],
+  "texto": "Una hernia umbilical es una protrusión del contenido de la cavidad abdominal por un punto débil del anillo umbilical debido a un defecto en el cierre de la pared abdominal.",
+  "enlaces": [
+    "wiki_prueba_490",
+    "wiki_prueba_227",
+    "wiki_prueba_334"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Hernia_umbilical. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_490",
+    "wiki_prueba_227",
+    "wiki_prueba_334"
+  ]
+}

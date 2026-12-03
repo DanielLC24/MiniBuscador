@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_150",
+  "titulo": "Juan Francisco Pestaña Chamucero",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "juan",
+    "francisco",
+    "pestaña",
+    "chamucero"
+  ],
+  "texto": "Juan Francisco Pestaña Chamucero (Redondela, 1710-Santa Cruz de la Sierra, 1766)​ fue un militar y noble español, señor de la villa de Cedeira. Fue hijo de Blas Pestaña y de Llamas y Juana Chamucero de León. Comenzó su carrera militar como marino pero luego se incorporó al ejército, donde alcanzó el grado de coronel de infantería. El 2 de mayo de 1752 fue nombrado gobernador del Tucumán con el grado de brigadier. Asumió el cargo en San Salvador de Jujuy el 16 de noviembre de 1754 y se dedicó a solucionar los conflictos en su jurisdicción. Como primera medida, restableció el orden y la paz en la gobernación, poniendo énfasis en Catamarca. Decidió que los vecinos de dicha ciudad no combatieran fuera de su provincia, debido al levantamiento producido contra el gobernador anterior. Su principal objetivo fue pacificar Catamarca que se había rebelado contra la Corona.​ Se caracterizó por actuar de manera pacífica y comprensiva con los catamarqueños para llevar a cabo con éxito dicha misión. En 1755 entró en la ciudad, no en carácter de invasor sino como magistrado para mediar en el conflicto. Los lugareños al ver tan noble comportamiento, acataron pacíficamente sus órdenes y dejaron de…",
+  "enlaces": [
+    "wiki_prueba_187",
+    "wiki_prueba_476",
+    "wiki_prueba_263",
+    "wiki_prueba_381"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Juan_Francisco_Pesta%C3%B1a_Chamucero. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_187",
+    "wiki_prueba_476",
+    "wiki_prueba_263",
+    "wiki_prueba_381"
+  ]
+}

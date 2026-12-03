@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_291",
+  "titulo": "Ana de Hungría",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ana",
+    "hungría"
+  ],
+  "texto": "Ana de Hungría (1260 - 1281). Era una princesa húngara del siglo XIII, que se convirtió en emperatriz consorte del imperio bizantino. Ana era hija del rey Esteban V de Hungría.",
+  "enlaces": [
+    "wiki_prueba_003",
+    "wiki_prueba_117",
+    "wiki_prueba_499"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ana_de_Hungr%C3%ADa. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_003",
+    "wiki_prueba_117",
+    "wiki_prueba_499"
+  ]
+}

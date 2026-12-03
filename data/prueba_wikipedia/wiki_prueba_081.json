@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_081",
+  "titulo": "Digital Music News",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "digital",
+    "music",
+    "news"
+  ],
+  "texto": "Digital Music News es una revista en línea estadounidense. Proporciona una cobertura que va desde chismes​ hasta reportajes cotidianos​ e historias importantes.​ La revista ha criticado a los grupos de odio,​​ ha ido a los tribunales y \"protegido... el derecho a la privacidad\",​ ha escrito sobre los valores familiares y Black Lives Matter.​​​​",
+  "enlaces": [
+    "wiki_prueba_282",
+    "wiki_prueba_321",
+    "wiki_prueba_066",
+    "wiki_prueba_314"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Digital_Music_News. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_282",
+    "wiki_prueba_321",
+    "wiki_prueba_066",
+    "wiki_prueba_314"
+  ]
+}

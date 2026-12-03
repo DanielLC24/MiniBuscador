@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_264",
+  "titulo": "Nevado Condoriri",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "nevado",
+    "condoriri"
+  ],
+  "texto": "El Nevado Condoriri es una montaña en la Cordillera Real de Bolivia de unos 5.648 metros de altitud. Es también el nombre de todo el macizo.​ Administrativamente se encuentra en el municipio de Pucarani​ de la provincia de Los Andes, en el departamento de La Paz. Está también al sudeste del Chachacomani y noroeste del Huayna Potosí. La parte central del grupo Condoriri está formada por tres picos que se parecen a un cóndor con las alas extendidas: el Condoriri en sí, también llamado Cabeza de(l) Cóndor (5.648 m), Ala Izquierda, Ala Norte (5.532 m), el pico oeste del Condoriri y Ala Derecha o Ala Sur (5.482 m). Otros picos notables del macizo del Condoriri son: Pico Reya (5.495 m) Qallwani (Yugoslavia) (5.492 m), 2 km al norte del Condoriri Ventanani (5.428 m) Pico Eslovenia (5.381 m) Pequeño Alpamayo (5.370 m) Pico Medio (5.355 m) Ilusión (5.330 m) Aguja Negra (5.290 m) Pirámide Blanca (5.230 m) Diente (5.200 m) Ilusioncita (5.150 m) Tarija (5.060 m) Titicaca (4.968 m) Los lagos Ch'iyar Quta y Juri Quta están situados al sur del macizo.",
+  "enlaces": [
+    "wiki_prueba_042",
+    "wiki_prueba_295",
+    "wiki_prueba_076"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Nevado_Condoriri. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_042",
+    "wiki_prueba_295",
+    "wiki_prueba_076"
+  ]
+}

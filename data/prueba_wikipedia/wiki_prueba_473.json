@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_473",
+  "titulo": "UFC 316",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ufc",
+    "316"
+  ],
+  "texto": "UFC 316: Dvalishvili vs. O'Malley 2 fue un evento de artes marciales mixtas producido por Ultimate Fighting Championship que se llevó a cabo el 7 de junio de 2025 en el Prudential Center, en Newark, Nueva Jersey, Estados Unidos.​",
+  "enlaces": [
+    "wiki_prueba_070",
+    "wiki_prueba_487",
+    "wiki_prueba_127"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/UFC_316. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_070",
+    "wiki_prueba_487",
+    "wiki_prueba_127"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_065",
+  "titulo": "Whitexican",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "whitexican"
+  ],
+  "texto": "Whitexican (derivado del inglés white, 'blanco' y mexican, 'mexicano'; mexicanos blancos) es un término peyorativo empleado en México para referirse a los mexicanos de tez blanca que usualmente tienen ventajas sociales y económicas, y que presuntamente «no están al tanto del sistema imperante de desigualdades en México y que creen que todos los ciudadanos mexicanos tienen las mismas oportunidades».​ El término se popularizó en redes sociales a finales de la década de 2010. Desde entonces ha sido objeto de interés entre periodistas y académicos por los discursos motivados en torno a la desigualdad racial en México.​​",
+  "enlaces": [
+    "wiki_prueba_100",
+    "wiki_prueba_177",
+    "wiki_prueba_339"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Whitexican. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_100",
+    "wiki_prueba_177",
+    "wiki_prueba_339"
+  ]
+}

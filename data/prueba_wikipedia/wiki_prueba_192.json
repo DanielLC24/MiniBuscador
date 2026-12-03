@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_192",
+  "titulo": "Hans Mikosch",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hans",
+    "mikosch"
+  ],
+  "texto": "Hans Mikosch (7 de enero de 1898 - 18 de enero de 1993) fue un general alemán (Generalleutnant) en la Wehrmacht durante la II Guerra Mundial quien comandó la 10.ª División de Granaderos Panzer y después la 13.ª División Panzer. Recibió la Cruz de Caballero de la Cruz de Hierro con Hojas de Roble. Mikosch se rindió al Ejército Rojo en abril de 1945; permaneció en cautividad hasta 1955.",
+  "enlaces": [
+    "wiki_prueba_118",
+    "wiki_prueba_388",
+    "wiki_prueba_436",
+    "wiki_prueba_473"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Hans_Mikosch. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_118",
+    "wiki_prueba_388",
+    "wiki_prueba_436",
+    "wiki_prueba_473"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_239",
+  "titulo": "Charidotella ecuadorica",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "charidotella",
+    "ecuadorica"
+  ],
+  "texto": "Charidotella ecuadorica es un coleóptero de la familia Chrysomelidae. Fue descrita científicamente en 1989 por Borowiec.​",
+  "enlaces": [
+    "wiki_prueba_418",
+    "wiki_prueba_123",
+    "wiki_prueba_097"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Charidotella_ecuadorica. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_418",
+    "wiki_prueba_123",
+    "wiki_prueba_097"
+  ]
+}

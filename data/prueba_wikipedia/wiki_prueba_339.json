@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_339",
+  "titulo": "Sani Abacha",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "sani",
+    "abacha"
+  ],
+  "texto": "El general Sani Abacha (Kano, 20 de septiembre de 1943-Abuya, 8 de junio de 1998) fue un político nigeriano. Fue el décimo presidente de Nigeria entre 1993 y 1998.​ A su muerte, estuvo a punto de traspasar el poder a un gobierno civil el octubre de 1998, implementado en octubre de 1995, aunque la transición a la democracia llegó definitivamente en mayo del 1999 por el general Abubakar.",
+  "enlaces": [
+    "wiki_prueba_199",
+    "wiki_prueba_377",
+    "wiki_prueba_330"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Sani_Abacha. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_199",
+    "wiki_prueba_377",
+    "wiki_prueba_330"
+  ]
+}

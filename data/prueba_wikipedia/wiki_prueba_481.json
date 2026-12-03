@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_481",
+  "titulo": "Cucharada",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cucharada"
+  ],
+  "texto": "La cucharada es una medida común de cocina que indica el volumen de ingredientes empleados en la elaboración de cualquier preparación culinaria. Su medida corresponde aproximadamente al volumen contenido en una cuchara, donde suelen caber de 7 a 20 mililitros. Es una unidad aproximada (tiene interpretación variada), por lo que al decir sus equivalencias, no se deben proporcionar precisión empleando decimales. Medidas en mililitros son preferidas para resolver toda ambigüedad. En recetas se abrevia la medida como cda.",
+  "enlaces": [
+    "wiki_prueba_143",
+    "wiki_prueba_445",
+    "wiki_prueba_112",
+    "wiki_prueba_372"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cucharada. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_143",
+    "wiki_prueba_445",
+    "wiki_prueba_112",
+    "wiki_prueba_372"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_287",
+  "titulo": "Cuerpo cósmico",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cuerpo",
+    "cósmico"
+  ],
+  "texto": "Se llama cuerpo cósmico en general, a aquel que integra el universo, en particular se llaman cuerpos cósmicos, materia cósmica, la que está fuera del globo terráqueo y a esta se le da el nombre de cuerpo o materia sublunar. Los antiguos creían que la materia cósmica gozaba de propiedades muy diversos de los que observamos en nuestra Tierra, pero los estudios modernos, el análisis de aerolitos y, sobre todo, la espectroscopía, han manifestado que los elementos que hay en el Sol y en las estrellas son los mismos que constituyen los cuerpos terrestres. El helio, elemento que se creía propio del Sol, es hoy contado entre los elementos que se manejan en el laboratorio químico. La materia cósmica es todo lo que existe.",
+  "enlaces": [
+    "wiki_prueba_321",
+    "wiki_prueba_195",
+    "wiki_prueba_451"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cuerpo_c%C3%B3smico. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_321",
+    "wiki_prueba_195",
+    "wiki_prueba_451"
+  ]
+}

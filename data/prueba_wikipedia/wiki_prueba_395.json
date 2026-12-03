@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_395",
+  "titulo": "Simulium chromocentrum",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "simulium",
+    "chromocentrum"
+  ],
+  "texto": "Simulium chromocentrum es una especie de insecto del género Simulium, familia Simuliidae, orden Diptera. Fue descrita científicamente por Adler, Currie & Wood, 2004.​​",
+  "enlaces": [
+    "wiki_prueba_229",
+    "wiki_prueba_484",
+    "wiki_prueba_391",
+    "wiki_prueba_409"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Simulium_chromocentrum. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_229",
+    "wiki_prueba_484",
+    "wiki_prueba_391",
+    "wiki_prueba_409"
+  ]
+}

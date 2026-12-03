@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_052",
+  "titulo": "Harpactes",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "harpactes"
+  ],
+  "texto": "Harpactes en un género de aves trogoniformes perteneciente a la familia Trogonidae.​ Habitan comúnmente la región indomalaya. Genéricamente se les conoce como trogones o surucuás. Se alimentan preferentemente de insectos y de frutas.",
+  "enlaces": [
+    "wiki_prueba_255",
+    "wiki_prueba_089",
+    "wiki_prueba_165",
+    "wiki_prueba_266"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Harpactes. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_255",
+    "wiki_prueba_089",
+    "wiki_prueba_165",
+    "wiki_prueba_266"
+  ]
+}

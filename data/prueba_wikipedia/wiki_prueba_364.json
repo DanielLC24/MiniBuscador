@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_364",
+  "titulo": "Haz",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "haz"
+  ],
+  "texto": "Como sustantivo, el término haz (en plural, haces) puede referirse:",
+  "enlaces": [
+    "wiki_prueba_218",
+    "wiki_prueba_382",
+    "wiki_prueba_092",
+    "wiki_prueba_417"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Haz. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_218",
+    "wiki_prueba_382",
+    "wiki_prueba_092",
+    "wiki_prueba_417"
+  ]
+}

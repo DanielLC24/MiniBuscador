@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_008",
+  "titulo": "AgustaWestland AW159",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "agustawestland",
+    "aw159"
+  ],
+  "texto": "El AgustaWestland AW159 Wildcat (anteriormente denominado como Future Lynx o Lynx Wildcat) es un helicóptero de guerra antisuperficie, en servicio desde 2014.​ Es fabricado por parte de la compañía italo-británica AgustaWestland (fusionada en Leonardo a partir de 2016),​ basándose en el helicóptero Westland Super Lynx. Este modelo también dispone de capacidad para realizar tareas de búsqueda y rescate, así como de guerra antisuperficie. Está previsto que el helicóptero entre en servicio en el Ejército Británico en el año 2014, y con la Marina Real Británica en el año 2015.​ La Armada de la República de Corea también recibió helicópteros en 2016,​ y también la Armada Filipina recibió helicópteros en 2019.​",
+  "enlaces": [
+    "wiki_prueba_154",
+    "wiki_prueba_451",
+    "wiki_prueba_450",
+    "wiki_prueba_351"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/AgustaWestland_AW159. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_154",
+    "wiki_prueba_451",
+    "wiki_prueba_450",
+    "wiki_prueba_351"
+  ]
+}

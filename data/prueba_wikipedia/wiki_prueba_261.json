@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_261",
+  "titulo": "Shūnan (Yamaguchi)",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "shūnan",
+    "yamaguchi"
+  ],
+  "texto": "Shūnan (周南市, Shūnan-shi?) es una ciudad localizada en la prefectura de Yamaguchi, Japón. En junio de 2019 tenía una población estimada de 140.216 habitantes y una densidad de población de 214 personas por km². Su área total es de 656,29 km².",
+  "enlaces": [
+    "wiki_prueba_229",
+    "wiki_prueba_171",
+    "wiki_prueba_441",
+    "wiki_prueba_399"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Sh%C5%ABnan_(Yamaguchi). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_229",
+    "wiki_prueba_171",
+    "wiki_prueba_441",
+    "wiki_prueba_399"
+  ]
+}

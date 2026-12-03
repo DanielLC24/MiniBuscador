@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_104",
+  "titulo": "Zona franca",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "zona",
+    "franca"
+  ],
+  "texto": "Una zona franca​ es un territorio delimitado de un país donde se goza de algunos beneficios tributarios,​ como la exención del pago de derechos de importación de mercancías, así como exoneraciones de algunos impuestos o una regulación diferente de estos.​",
+  "enlaces": [
+    "wiki_prueba_414",
+    "wiki_prueba_478",
+    "wiki_prueba_081",
+    "wiki_prueba_462"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Zona_franca. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_414",
+    "wiki_prueba_478",
+    "wiki_prueba_081",
+    "wiki_prueba_462"
+  ]
+}

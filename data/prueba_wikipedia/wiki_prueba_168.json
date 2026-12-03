@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_168",
+  "titulo": "La mujer prohibida",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "mujer",
+    "prohibida"
+  ],
+  "texto": "La mujer prohibida es una telenovela venezolana producida por Venevisión International en hecha entre 1991 y 1992, bajo una Historia Original de Manuel Muñoz Rico y adaptada por Alberto Gómez, fue protagonizada por Mayra Alejandra, junto a Andrés García, Fernando Carrillo y con la participación antagónica de Tatiana Capote.​",
+  "enlaces": [
+    "wiki_prueba_121",
+    "wiki_prueba_239"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/La_mujer_prohibida. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_121",
+    "wiki_prueba_239"
+  ]
+}

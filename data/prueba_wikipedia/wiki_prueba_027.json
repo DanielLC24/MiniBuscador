@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_027",
+  "titulo": "Independencia (línea C del subte de Buenos Aires)",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "independencia",
+    "línea",
+    "del",
+    "subte",
+    "buenos",
+    "aires"
+  ],
+  "texto": "Independencia es una estación de la línea C de la red de subterráneos de la Ciudad de Buenos Aires ubicada debajo de la calle Bernardo de Irigoyen entre la Avenida Independencia y la calle Estados Unidos, en el límite de los barrios de Constitución y Monserrat. Se puede realizar combinación con la estación homónima de la línea E de subterráneos. La estación fue construida por la compañía española CHADOPyF e inaugurada el 9 de noviembre de 1934. Tras una explosión que provocó filltraciones de hidrocarburos provenientes de una estación de servicio Shell, en 1979, fue clausurado un pasaje de combinación que permitía llegar de forma directa a los andenes de la línea E.​​En 1997 fue declarada Monumento Histórico Nacional.​",
+  "enlaces": [
+    "wiki_prueba_127",
+    "wiki_prueba_070",
+    "wiki_prueba_287"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Independencia_(l%C3%ADnea_C_del_subte_de_Buenos_Aires). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_127",
+    "wiki_prueba_070",
+    "wiki_prueba_287"
+  ]
+}

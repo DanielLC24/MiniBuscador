@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_439",
+  "titulo": "Alliance of Women Directors",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "alliance",
+    "women",
+    "directors"
+  ],
+  "texto": "La Alliance of Women Directors (AWD), en español Alianza de Mujeres Directoras, es una organización estadounidense sin fines de lucro 501c(3) creada en 1997 para apoyar la educación y la defensa de las mujeres directoras en cine, televisión y nuevos medios.​",
+  "enlaces": [
+    "wiki_prueba_191",
+    "wiki_prueba_204",
+    "wiki_prueba_421",
+    "wiki_prueba_459"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Alliance_of_Women_Directors. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_191",
+    "wiki_prueba_204",
+    "wiki_prueba_421",
+    "wiki_prueba_459"
+  ]
+}

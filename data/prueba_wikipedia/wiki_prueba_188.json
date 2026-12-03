@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_188",
+  "titulo": "Cas Capitá",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cas",
+    "capitá"
+  ],
+  "texto": "Cas Capitá (en catalán y oficialmente Cas Capità) es una localidad y pedanía española del municipio de Marrachí, en Mallorca, comunidad autónoma de las Islas Baleares",
+  "enlaces": [
+    "wiki_prueba_062",
+    "wiki_prueba_383",
+    "wiki_prueba_178",
+    "wiki_prueba_230"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cas_Capit%C3%A1. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_062",
+    "wiki_prueba_383",
+    "wiki_prueba_178",
+    "wiki_prueba_230"
+  ]
+}

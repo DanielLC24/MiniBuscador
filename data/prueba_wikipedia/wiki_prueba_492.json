@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_492",
+  "titulo": "Otto Sendtner",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "otto",
+    "sendtner"
+  ],
+  "texto": "Otto Sendtner (Múnich, 27 de junio de 1813-Erlangen, 21 de abril de 1859) fue un botánico, ecólogo y profesor universitario bávaro.",
+  "enlaces": [
+    "wiki_prueba_163",
+    "wiki_prueba_205",
+    "wiki_prueba_020"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Otto_Sendtner. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_163",
+    "wiki_prueba_205",
+    "wiki_prueba_020"
+  ]
+}

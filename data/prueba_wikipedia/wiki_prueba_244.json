@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_244",
+  "titulo": "Ida Kar",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ida",
+    "kar"
+  ],
+  "texto": "Ida Kar (8 de abril de 1908 - 24 de diciembre de 1974), cuyo nombre era Ida Karamian o en ruso Ида Карамян, fue una fotógrafa rusa de origen armenio que realizó retratos de artistas y escritores famosos.​ Pasó su infancia entre Rusia, Armenia, Irán y Egipto. En 1928 se trasladó a París con el fin de estudiar química y medicina pero pronto simpatizó con los surrealistas y se interesó por la fotografía. Al regresar a El Cairo en 1933 abrió un estudio fotográfico y participó en el desarrollo del surrealismo en Egipto.​ En 1945 se trasladó a Londres participando en el movimiento surrealista inglés por lo que su obra comenzó a difundirse. En 1954 participó en una exposición colectiva con el título de Forty Artists from Paris and London (Cuarenta artistas de París y Londres) y en 1960 realizó su primera exposición individual. Algunos personajes que fotografió son Jean Arp, Doris Lessing, Iris Murdoch, Henry Moore, Georges Braque, Jean-Paul Sartre, Dmitri Shostakóvich, Bertrand Russell, T. S. Eliot, André Breton, Eugène Ionesco, Bridget Riley, Man Ray, Fidel Castro o Joan Miró.",
+  "enlaces": [
+    "wiki_prueba_162",
+    "wiki_prueba_438"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ida_Kar. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_162",
+    "wiki_prueba_438"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_327",
+  "titulo": "Guerra aérea de la Segunda Guerra Mundial",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "guerra",
+    "aérea",
+    "segunda",
+    "mundial"
+  ],
+  "texto": "La guerra aérea fue un componente fundamental en todos los teatros de la Segunda Guerra Mundial y, junto con la guerra antiaérea, consumió una gran parte de la producción industrial de las grandes potencias. Alemania y Japón dependían de fuerzas aéreas estrechamente integradas con las fuerzas terrestres y navales; las potencias del Eje restaron importancia a la ventaja de las flotas de bombarderos estratégicos y tardaron en apreciar la necesidad de defenderse contra el bombardeo estratégico. Por el contrario, Gran Bretaña y los Estados Unidos adoptaron un enfoque que hacía gran hincapié en el bombardeo estratégico y (en menor medida) en el control táctico del campo de batalla desde el aire, así como en unas defensas aéreas adecuadas. Tanto Gran Bretaña como Estados Unidos crearon fuerzas estratégicas considerablemente más grandes, compuestas por grandes bombarderos de largo alcance. Al mismo tiempo, crearon fuerzas aéreas tácticas capaces de lograr la superioridad aérea sobre los campos de batalla, prestando así una ayuda vital a las tropas terrestres. La Armada de los EE. UU. y la Armada Real Británica también crearon un poderoso componente de aviación naval basado en portaaviones…",
+  "enlaces": [
+    "wiki_prueba_104",
+    "wiki_prueba_280",
+    "wiki_prueba_215"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Guerra_a%C3%A9rea_de_la_Segunda_Guerra_Mundial. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_104",
+    "wiki_prueba_280",
+    "wiki_prueba_215"
+  ]
+}

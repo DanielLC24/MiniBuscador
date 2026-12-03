@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_301",
+  "titulo": "Contador proporcional",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "contador",
+    "proporcional"
+  ],
+  "texto": "Un contador proporcional es un detector de partículas ionizantes o radiación ionizante, por ejemplo rayos X, que también permite determinar su energía. Encuentra aplicación tanto en Física de Partículas, Física Nuclear o Astronomía de rayos-X. Consiste en una caja de metal llena de un gas noble como argón o xenón, atravesada en su centro por un hilo conductor muy fino. El hilo (ánodo) se pone a una alta diferencia de potencial respecto a la caja (entre 300 y 800 Volts, región proporcional) de forma que un campo eléctrico atraviesa constantemente el gas. Cuando una partícula ionizante, como un electrón, atraviesa el gas, libera electrones de sus átomos (ioniza los átomos) dejando atrás un ion positivamente cargado y un electrón libre. A su vez, cuando un rayo X atraviesa ese mismo gas, libera un electrón de las capas más interiores por efecto fotoeléctrico. En ambos casos, se generan electrones libres en el gas que son acelerados hacia el ánodo. Conforme ganan energía ( a diferencia de las cámaras de ionización simples, la diferencia de potencial usada en los contadores proporcionales es mucho mayor, por lo que los electrones acelerados hacia el ánodo tienen la energía suficiente para…",
+  "enlaces": [
+    "wiki_prueba_236",
+    "wiki_prueba_299",
+    "wiki_prueba_363",
+    "wiki_prueba_343"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Contador_proporcional. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_236",
+    "wiki_prueba_299",
+    "wiki_prueba_363",
+    "wiki_prueba_343"
+  ]
+}

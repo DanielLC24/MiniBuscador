@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_484",
+  "titulo": "Fuente de los Recoletos Agustinos",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fuente",
+    "los",
+    "recoletos",
+    "agustinos"
+  ],
+  "texto": "La fuente de los Recoletos Agustinos fue una fuente del Madrid de los Austrias, situada en el entorno del actual Paseo de Recoletos.​",
+  "enlaces": [
+    "wiki_prueba_184",
+    "wiki_prueba_490",
+    "wiki_prueba_258"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fuente_de_los_Recoletos_Agustinos. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_184",
+    "wiki_prueba_490",
+    "wiki_prueba_258"
+  ]
+}

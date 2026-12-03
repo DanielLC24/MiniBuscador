@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_307",
+  "titulo": "Cosmopterix",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cosmopterix"
+  ],
+  "texto": "Cosmopterix es un género numeroso de polillas de la familia Cosmopterigidae.​",
+  "enlaces": [
+    "wiki_prueba_351",
+    "wiki_prueba_261",
+    "wiki_prueba_271",
+    "wiki_prueba_154"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cosmopterix. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_351",
+    "wiki_prueba_261",
+    "wiki_prueba_271",
+    "wiki_prueba_154"
+  ]
+}

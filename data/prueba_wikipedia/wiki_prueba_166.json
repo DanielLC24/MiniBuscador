@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_166",
+  "titulo": "Pertecnetato de sodio",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "pertecnetato",
+    "sodio"
+  ],
+  "texto": "El pertecnetato de sodio es un compuesto inorgánico de fórmula NaTcO4. Esta sal incolora contiene el anión pertecnetato, TcO−4 que presenta una simetría tetraédrica ligeramente distorsionada tanto a 296 K como a 100 K,​ mientras que el poliedro de coordinación del catión sodio difiere del típico de la estructura de la scheelita. El anión 99mTcO−4 radiactivo es un radiofármaco importante para uso diagnóstico. Las ventajas del 99mTc Entre se encuentran su corta vida media de 6 horas y la baja exposición del paciente a la radiación, lo que permite inyectarle al paciente actividades de más de 30 milicuries (1,100 MBq). ​ Na[99mTcO4] es un precursor de una variedad de derivados que se utilizan para obtener imágenes de diferentes partes del cuerpo.",
+  "enlaces": [
+    "wiki_prueba_295",
+    "wiki_prueba_415"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Pertecnetato_de_sodio. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_295",
+    "wiki_prueba_415"
+  ]
+}

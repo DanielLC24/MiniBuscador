@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_107",
+  "titulo": "Gran Premio Folignano",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "gran",
+    "premio",
+    "folignano"
+  ],
+  "texto": "El Gran Premio Folignano fue carrera ciclista profesional de un día italiana que se disputa en la población y comuna de Folignano y sus alrededores, a primeros del mes de agosto. Se creó en 1998 aunque hasta 2005 fue una carrera amateur, de 1998 a 2000 reservada a corredores junior.​ A partir del 2006 comenzó a formar parte del UCI Europe Tour, dentro de la categoría 1.2 (última categoría del profesionalismo). Su última edición fue en 2011.​​",
+  "enlaces": [
+    "wiki_prueba_332",
+    "wiki_prueba_398",
+    "wiki_prueba_489"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Gran_Premio_Folignano. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_332",
+    "wiki_prueba_398",
+    "wiki_prueba_489"
+  ]
+}

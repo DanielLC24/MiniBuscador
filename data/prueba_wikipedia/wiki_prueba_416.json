@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_416",
+  "titulo": "Dead Throne",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "dead",
+    "throne"
+  ],
+  "texto": "Dead Throne es el cuarto álbum de estudio de la banda estadounidense de metalcore, The Devil Wears Prada, que se lanzó el 13 de septiembre de 2011 a través del sello discográfico Ferret Music. El disco lo produjo Adam Dutkiewicz y se grabó en varios estudios de Estados Unidos entre noviembre de 2010 y abril de 2011. Al igual que en sus anteriores materiales discográficos, las letras del álbum fueron escritas por el vocalista Mike Hranica, cuya dirección lírica se centró en conceptos sobre la lucha contra la idolatría. El estilo musical de la banda cambió tras el éxito de Zombie EP, esto llevó a, lo que Hranica describió como; la fusión de los elementos melódicos de sus anteriores álbumes de estudio con la ferocidad de Zombie.",
+  "enlaces": [
+    "wiki_prueba_136",
+    "wiki_prueba_337",
+    "wiki_prueba_487",
+    "wiki_prueba_381"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Dead_Throne. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_136",
+    "wiki_prueba_337",
+    "wiki_prueba_487",
+    "wiki_prueba_381"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_366",
+  "titulo": "Giacinto Gigante",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "giacinto",
+    "gigante"
+  ],
+  "texto": "Giacinto Gigante (Nápoles, 10 de julio de 1806-Nápoles, 29 de noviembre de 1876) fue un pintor y grabador italiano, miembro de la Escuela de Posillipo.",
+  "enlaces": [
+    "wiki_prueba_088",
+    "wiki_prueba_353",
+    "wiki_prueba_326",
+    "wiki_prueba_339"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Giacinto_Gigante. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_088",
+    "wiki_prueba_353",
+    "wiki_prueba_326",
+    "wiki_prueba_339"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_280",
+  "titulo": "Estadio Olímpico Atatürk",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "estadio",
+    "olímpico",
+    "atatürk"
+  ],
+  "texto": "El Estadio Olímpico Atatürk (en turco: Atatürk Olimpiyat Stadı) es un estadio de Estambul (Turquía). Situado en el distrito occidental de İkitelli, es el estadio con mayor capacidad del país y está dedicado a Mustafa Kemal Atatürk, el fundador y primer presidente de la República de Turquía. Su construcción empezó en 1999 y se completó en 2002. Originalmente fue construido para la fallida candidatura de Estambul para celebrar los Juegos Olímpicos de 2008, que finalmente fueron otorgados a Pekín (China). Diseñado por los mismos arquitectos del World Trade Center 7, fue inaugurado el 31 de julio de 2002,​ el coste de su construcción fue de unos 140 millones de dólares estadounidenses.​ Con su capacidad para 76 761 espectadores, todos ellos sentados, y su tamaño olímpico, en 2004 la UEFA le concedió el título de estadio de cinco estrellas, lo que le permitiría albergar las finales de las competiciones de la UEFA. El 25 de mayo de 2005 se disputó en el Estadio Olímpico Atatürk la final de la Champions League de 2005, entre el Milan y el Liverpool. El estadio también está certificado por World Athletics y el Comité Olímpico Internacional como estadio de primera clase para atletismo de pista…",
+  "enlaces": [
+    "wiki_prueba_139",
+    "wiki_prueba_009",
+    "wiki_prueba_150",
+    "wiki_prueba_369"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Atat%C3%BCrk. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_139",
+    "wiki_prueba_009",
+    "wiki_prueba_150",
+    "wiki_prueba_369"
+  ]
+}

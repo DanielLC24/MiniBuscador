@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_292",
+  "titulo": "IBPS Manila",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ibps",
+    "manila"
+  ],
+  "texto": "La Sociedad Internacional del Progreso Budista de Manila (también conocida como Fo Guang Shan Manila) (en chino tradicional, 菲律賓 馬尼拉 佛光 山) es la rama principal de la Orden Budista Fo Guang Shan afiliada de Taiwán en las Filipinas. Al igual que todos los templos, caminos y organizaciones filiales de Fo Guang Shan, la rama sigue el Budismo humanista, un estilo modernizado de Budista de enseñanza propagado por el Venerable Maestro Hsing Yun, espiritual fundador y maestro de la orden.",
+  "enlaces": [
+    "wiki_prueba_378",
+    "wiki_prueba_101"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/IBPS_Manila. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_378",
+    "wiki_prueba_101"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_466",
+  "titulo": "Línea 9 (Buenos Aires)",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "línea",
+    "buenos",
+    "aires"
+  ],
+  "texto": "La línea 9 es una línea de colectivos de Buenos Aires. Une el barrio porteño de Retiro con Villa Caraza ubicada en el sur del conurbano bonaerense. La línea es operada por General Tomás Guido S.A, que también controla las líneas 25, 84, 164, 271, 299, 373, 384 y 570. Desde 2012, pertenece al Grupo DOTA y a Grupo Autobuses Santa Fe.",
+  "enlaces": [
+    "wiki_prueba_221",
+    "wiki_prueba_139",
+    "wiki_prueba_446",
+    "wiki_prueba_304"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Buenos_Aires). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_221",
+    "wiki_prueba_139",
+    "wiki_prueba_446",
+    "wiki_prueba_304"
+  ]
+}

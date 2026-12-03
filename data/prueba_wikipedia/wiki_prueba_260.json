@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_260",
+  "titulo": "Phanaeus quadridens",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "phanaeus",
+    "quadridens"
+  ],
+  "texto": "Phanaeus quadridens es una especie de escarabajo del género Phanaeus, familia Scarabaeidae.​ Fue descrita científicamente por Say en 1835.​ Se distribuye por México (municipio de Almoloya del Río) y los Estados Unidos (Arizona).​ Mide aproximadamente 13-23 milímetros de longitud.​",
+  "enlaces": [
+    "wiki_prueba_143",
+    "wiki_prueba_069",
+    "wiki_prueba_332"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Phanaeus_quadridens. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_143",
+    "wiki_prueba_069",
+    "wiki_prueba_332"
+  ]
+}

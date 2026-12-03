@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_224",
+  "titulo": "John Harsanyi",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "john",
+    "harsanyi"
+  ],
+  "texto": "John Charles Harsanyi (en húngaro: Harsányi János) (Budapest, Hungría, 29 de mayo de 1920 - Berkeley, Estados Unidos, 9 de agosto de 2000) fue un empresario y profesor de economía húngaro de origen judío. Contribuyó al estudio de la Teoría de Juegos en matemática desarrollando el análisis de juegos de información incompleta.​) También hizo importantes contribuciones al uso de la teoría de juegos y razonamiento económico en filosofía moral y política.​ Por su trabajo, recibió junto con John Forbes Nash y Reinhard Selten el Premio del Banco de Suecia en Ciencias Económicas en memoria de Alfred Nobel en 1994.",
+  "enlaces": [
+    "wiki_prueba_469",
+    "wiki_prueba_048",
+    "wiki_prueba_468"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/John_Harsanyi. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_469",
+    "wiki_prueba_048",
+    "wiki_prueba_468"
+  ]
+}

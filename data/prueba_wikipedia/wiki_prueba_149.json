@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_149",
+  "titulo": "Alyson Annan",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "alyson",
+    "annan"
+  ],
+  "texto": "Alyson Regina Annan (Sídney, 12 de junio de 1973) es una analista de sistemas, entrenadora y exjugadora australiana de hockey sobre césped que se desempeñaba como mediocampista. Annan fue elegida mejor jugadora del Mundo en dos ocasiones. Es reconocida como la jugadora estrella histórica de su país y es considerada la mejor jugadora de los años 1990.​",
+  "enlaces": [
+    "wiki_prueba_162",
+    "wiki_prueba_457",
+    "wiki_prueba_403"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Alyson_Annan. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_162",
+    "wiki_prueba_457",
+    "wiki_prueba_403"
+  ]
+}

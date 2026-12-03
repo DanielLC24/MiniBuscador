@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_179",
+  "titulo": "Lázaro Vinícius",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "lázaro",
+    "vinícius"
+  ],
+  "texto": "Lázaro Vinicius Marques (Belo Horizonte, 12 de marzo de 2002) es un futbolista brasileño que juega como delantero en el Al-Fayha F. C. de la Liga Profesional Saudí.​",
+  "enlaces": [
+    "wiki_prueba_154",
+    "wiki_prueba_224"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/L%C3%A1zaro_Vin%C3%ADcius. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_154",
+    "wiki_prueba_224"
+  ]
+}

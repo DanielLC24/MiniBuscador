@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_270",
+  "titulo": "Ibotirama",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ibotirama"
+  ],
+  "texto": "Ibotirama es una ciudad y municipio situado en el Oeste del Estado de Bahía, en Brasil.",
+  "enlaces": [
+    "wiki_prueba_017",
+    "wiki_prueba_195",
+    "wiki_prueba_432"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ibotirama. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_017",
+    "wiki_prueba_195",
+    "wiki_prueba_432"
+  ]
+}

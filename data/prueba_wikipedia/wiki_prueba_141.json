@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_141",
+  "titulo": "Malena Martínez Cabrera",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "malena",
+    "martínez",
+    "cabrera"
+  ],
+  "texto": "Malena Martínez Cabrera (Tacna, Perú) es una directora de cine, investigadora, fotógrafa y crítica cultural peruana.​ Su obra ha sido caracterizada dentro de las corrientes de cine de resistencia y cine propositivo.​ Representó a Perú en festivales de cine a nivel internacional.​",
+  "enlaces": [
+    "wiki_prueba_060",
+    "wiki_prueba_372"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Malena_Mart%C3%ADnez_Cabrera. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_060",
+    "wiki_prueba_372"
+  ]
+}

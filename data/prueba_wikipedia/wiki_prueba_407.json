@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_407",
+  "titulo": "Sign of the Hammer",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "sign",
+    "the",
+    "hammer"
+  ],
+  "texto": "Sign Of The Hammer (en español: Signo del Martillo) es el cuarto álbum de estudio de la banda estadounidense de heavy metal, Manowar, editado por 10 Records en el año 1984",
+  "enlaces": [
+    "wiki_prueba_378",
+    "wiki_prueba_183"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Sign_of_the_Hammer. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_378",
+    "wiki_prueba_183"
+  ]
+}

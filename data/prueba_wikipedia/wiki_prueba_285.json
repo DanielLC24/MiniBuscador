@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_285",
+  "titulo": "Manuscrito de Simancas",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "manuscrito",
+    "simancas"
+  ],
+  "texto": "Se conoce con el nombre de Manuscrito de Simancas a un conjunto de dos fragmentos hallados en el Archivo General de Simancas con siete piezas para vihuela de autores anónimos. Su importancia radica en el escasísimo número de fuentes musicales manuscritas para vihuela que han sobrevivido.",
+  "enlaces": [
+    "wiki_prueba_482",
+    "wiki_prueba_310",
+    "wiki_prueba_153"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Manuscrito_de_Simancas. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_482",
+    "wiki_prueba_310",
+    "wiki_prueba_153"
+  ]
+}

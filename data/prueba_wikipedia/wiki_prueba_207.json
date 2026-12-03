@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_207",
+  "titulo": "Museo del Gas (Sabadell)",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "museo",
+    "del",
+    "gas",
+    "sabadell"
+  ],
+  "texto": "El Museo del Gas se encontraba situado en la plaza del Gas, en el centro de Sabadell (Barcelona). Dependía de la Fundación Gas Natural Fenosa y ocupaba la antigua sede de Gas Natural de la localidad, obra de Juli Batllevell, que fue restaurada entre 2009​ y 2011 para acoger el museo. Abrió sus puertas el 13 de diciembre de 2011, convirtiéndose en el primer museo del gas de toda España.​ El museo explicaba, mediante una colección de 2000 piezas,​ la historia de la compañía Gas Natural, así como las características del gas como fuente de energía, su pasado, presente y futuro. También cuenta con una sala habilitada para exposiciones temporales. Cerró sus puertas en octubre de 2018.​",
+  "enlaces": [
+    "wiki_prueba_420",
+    "wiki_prueba_218",
+    "wiki_prueba_182",
+    "wiki_prueba_231"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Museo_del_Gas_(Sabadell). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_420",
+    "wiki_prueba_218",
+    "wiki_prueba_182",
+    "wiki_prueba_231"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_183",
+  "titulo": "Begoña Montalbán",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "begoña",
+    "montalbán"
+  ],
+  "texto": "Begoña Montalbán Pérez (Bilbao, 1958) es una artista multidisciplinar española. Comenzó sus estudios artísticos en la Escuela Massana de Barcelona, se especializó en escultura y más tarde en Procesos Contemporáneos de la Imagen. Su obra juega un papel fundamental en el ámbito de la escultura y la fotografía. Crea sensaciones visuales y emocionales partiendo de la reflexión sobre las vivencias personales y su relación con el entorno.​ Pertenece a MAV (Mujeres en las Artes Visuales).",
+  "enlaces": [
+    "wiki_prueba_376",
+    "wiki_prueba_485"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Bego%C3%B1a_Montalb%C3%A1n. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_376",
+    "wiki_prueba_485"
+  ]
+}

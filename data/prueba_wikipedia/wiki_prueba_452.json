@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_452",
+  "titulo": "Javier María Prades",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "javier",
+    "maría",
+    "prades"
+  ],
+  "texto": "Javier María Prades López (Madrid, 22 de junio de 1960) es un sacerdote, y teólogo español. Desde 2012 hasta 2024 ha sido rector de la Universidad San Dámaso, en Madrid (España).​​",
+  "enlaces": [
+    "wiki_prueba_164",
+    "wiki_prueba_073",
+    "wiki_prueba_104",
+    "wiki_prueba_154"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Javier_Mar%C3%ADa_Prades. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_164",
+    "wiki_prueba_073",
+    "wiki_prueba_104",
+    "wiki_prueba_154"
+  ]
+}

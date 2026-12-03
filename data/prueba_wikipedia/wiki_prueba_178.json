@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_178",
+  "titulo": "Carlos Núñez Maza",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "carlos",
+    "núñez",
+    "maza"
+  ],
+  "texto": "Carlos Núñez Maza (Luarca, Asturias, España 2 de abril de 1899 - Ciudad Lerdo, Durango, México, 12 de abril de 1990​) fue un destacado piloto y militar español que luchó en la guerra civil española en defensa de la Segunda República española, encuadrado en las Fuerzas Aéreas de la República Española. Durante la contienda ocupó importantes puestos dentro de las Fuerzas aéreas.",
+  "enlaces": [
+    "wiki_prueba_173",
+    "wiki_prueba_138",
+    "wiki_prueba_027"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Carlos_N%C3%BA%C3%B1ez_Maza. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_173",
+    "wiki_prueba_138",
+    "wiki_prueba_027"
+  ]
+}

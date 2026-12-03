@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_445",
+  "titulo": "Aeropuerto Internacional Maurice Bishop",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "aeropuerto",
+    "internacional",
+    "maurice",
+    "bishop"
+  ],
+  "texto": "El Aeropuerto Internacional Maurice Bishop​ (en inglés: Maurice Bishop International Airport)​​ (IATA: GND, OACI: TGPY), anteriormente conocido como Aeropuerto Internacional de Point Salines, es un aeropuerto internacional ubicado en la parroquia de St. George's. La ciudad de Saint George está a unos 8 km (5 mi) al norte del aeropuerto y es la capital de la nación insular de Granada. El aeropuerto está ubicado en Point Salines, el punto más al suroeste de la isla. Recibe su nombre en honor al ex primer ministro Maurice Bishop (1944-1983), quien impulsó el proyecto de construcción en 1979.",
+  "enlaces": [
+    "wiki_prueba_397",
+    "wiki_prueba_058"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Aeropuerto_Internacional_Maurice_Bishop. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_397",
+    "wiki_prueba_058"
+  ]
+}

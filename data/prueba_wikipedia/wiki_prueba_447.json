@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_447",
+  "titulo": "Kiribati en los Juegos Olímpicos de Tokio 2020",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "kiribati",
+    "los",
+    "juegos",
+    "olímpicos",
+    "tokio",
+    "2020"
+  ],
+  "texto": "Kiribati estuvo representado en los Juegos Olímpicos de Tokio 2020 por tres deportistas, dos hombres y una mujer, que compitieron en tres deportes.​ Los portadores de la bandera en la ceremonia de apertura fueron el halterófilo Ruben Katoatau y la yudoca Kinaua Biribo. El equipo olímpico kiribatiano no obtuvo ninguna medalla en estos Juegos.",
+  "enlaces": [
+    "wiki_prueba_103",
+    "wiki_prueba_030"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Kiribati_en_los_Juegos_Ol%C3%ADmpicos_de_Tokio_2020. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_103",
+    "wiki_prueba_030"
+  ]
+}

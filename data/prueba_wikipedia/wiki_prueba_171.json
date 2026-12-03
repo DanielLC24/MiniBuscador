@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_171",
+  "titulo": "Antonio José González",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "antonio",
+    "josé",
+    "gonzález"
+  ],
+  "texto": "Extracto no disponible para el artículo Antonio José González.",
+  "enlaces": [
+    "wiki_prueba_249",
+    "wiki_prueba_139",
+    "wiki_prueba_328",
+    "wiki_prueba_314"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Antonio_Jos%C3%A9_Gonz%C3%A1lez. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_249",
+    "wiki_prueba_139",
+    "wiki_prueba_328",
+    "wiki_prueba_314"
+  ]
+}

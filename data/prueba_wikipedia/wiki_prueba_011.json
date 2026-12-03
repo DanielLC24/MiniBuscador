@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_011",
+  "titulo": "Dvaravati",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "dvaravati"
+  ],
+  "texto": "Dvaravati fue un antiguo reino del Sureste Asiático que existió desde el siglo VI hasta el siglo XIII. Fue el primer reino Mon establecido en lo que hoy es Tailandia, hizo el primer contacto comercial y cultural con la India, la cual influenció la escultura Mon, su escritura, sus leyes y su modo de gobierno. Conquistado a su vez por los bamares (birmanos), los jemer y los tai, los miembros del reino se mezclaron con la cultura india entre conquistas.",
+  "enlaces": [
+    "wiki_prueba_305",
+    "wiki_prueba_050"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Dvaravati. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_305",
+    "wiki_prueba_050"
+  ]
+}

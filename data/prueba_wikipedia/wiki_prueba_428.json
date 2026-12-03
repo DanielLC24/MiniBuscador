@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_428",
+  "titulo": "Vyklantice",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "vyklantice"
+  ],
+  "texto": "Vyklantice es una localidad del distrito de Pelhřimov en la región de Vysočina, República Checa, con una población estimada a principio del año 2018 de 151 habitantes. Se encuentra ubicada al oeste de la región, a medio camino entre Praga, al noroeste, y Brno, al sureste, cerca de la orilla del río Sázava —un afluente derecho del río Moldava— y de las regiones de Bohemia Meridional y Bohemia Central.​",
+  "enlaces": [
+    "wiki_prueba_293",
+    "wiki_prueba_307"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Vyklantice. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_293",
+    "wiki_prueba_307"
+  ]
+}

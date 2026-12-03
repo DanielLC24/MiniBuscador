@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_457",
+  "titulo": "Eusebius Amort",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "eusebius",
+    "amort"
+  ],
+  "texto": "Eusebius Amort (Bibermuhle, 15 de noviembre de 1692-Polling, 5 de febrero de 1775) fue un teólogo alemán.",
+  "enlaces": [
+    "wiki_prueba_186",
+    "wiki_prueba_450"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Eusebius_Amort. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_186",
+    "wiki_prueba_450"
+  ]
+}

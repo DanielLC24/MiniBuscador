@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_290",
+  "titulo": "Herrania mariae",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "herrania",
+    "mariae"
+  ],
+  "texto": "Herrania mariae es una especie de planta con flores de la familia Malvaceae. Es nativa de Sudamérica, específicamente Colombia, Ecuador, Perú y Brasil. Sus frutos son aprovechados localmente como alimento.​",
+  "enlaces": [
+    "wiki_prueba_247",
+    "wiki_prueba_062"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Herrania_mariae. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_247",
+    "wiki_prueba_062"
+  ]
+}

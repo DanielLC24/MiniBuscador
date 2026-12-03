@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_409",
+  "titulo": "Mírtilo (mitología)",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "mírtilo",
+    "mitología"
+  ],
+  "texto": "Mírtilo (Μυρτίλος) es un personaje de la mitología griega. Fue un hijo de Hermes y recordado especialmente por ser el auriga de Enómao, padre de Hipodamía. Su madre fue la amazona Mirto,​o la danaide Faetusa,​ o bien una mujer local — cuyo nombre se baraja entre Clitia,​ Clímene,​ Cleobule​ o Teobule— .​ Enómao ponía por condición a los pretendientes de su hija que habían de vencerle en una carrera de carros entre Pisa y el istmo de Corinto. Cuando llegó el pretendiente Pélope, este sobornó a Mírtilo, quien también amaba a Hipodamía. Se decía que el soborno había consistido en prometerle la mitad del reino o en pasar una noche con Hipodamía. Otras tradiciones contaban que fue la propia Hipodamía la que se prendó de Pélope y pidió a Mírtilo que lo ayudase a ganar la carrera, o que incluso ella misma ofreció al auriga pasar con él la primera noche. El caso es que Mírtilo traicionó a su amo quitando la clavija de una rueda, lo que hizo volcar el carro y perder la carrera a Enómao, que cayó al suelo y se rompió la cabeza. Pero Enómao llegó a maldecir a Mírtilo deseando su muerte a manos de Pélope. Entonces, Pélope, en vez de dar a Mírtilo el precio de la traición, lo arrojó al mar junto…",
+  "enlaces": [
+    "wiki_prueba_109",
+    "wiki_prueba_387"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/M%C3%ADrtilo_(mitolog%C3%ADa). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_109",
+    "wiki_prueba_387"
+  ]
+}

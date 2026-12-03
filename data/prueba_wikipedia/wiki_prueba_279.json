@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_279",
+  "titulo": "Catedral de Santa María della Neve",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "catedral",
+    "santa",
+    "maría",
+    "della",
+    "neve"
+  ],
+  "texto": "La catedral de Santa Maria della Neve o \"madrice\" es un lugar de culto católico, así como la iglesia madre y arcipreste de la ciudad de Mazzarino, en la provincia de Caltanissetta, perteneciente a la diócesis de Piazza Armerina.​ Es el edificio de culto más grande de la ciudad. Está situado en el centro histórico y domina Corso Vittorio Emanuele, frente al palacio de la familia Branciforte, los Príncipes de Butera y los Condes de Mazzarino, en Piazza Angelo. Diseñada por el arquitecto jesuita Angelo Italia, es un ejemplo típico de la arquitectura barroca tardía siciliana que floreció en Val di Noto durante el período de reconstrucción tras el desastroso terremoto de 1693.​",
+  "enlaces": [
+    "wiki_prueba_121",
+    "wiki_prueba_195"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_della_Neve. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_121",
+    "wiki_prueba_195"
+  ]
+}

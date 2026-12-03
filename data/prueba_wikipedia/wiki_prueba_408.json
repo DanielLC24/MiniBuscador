@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_408",
+  "titulo": "2010 AL30",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "2010",
+    "al30"
+  ],
+  "texto": "2010 AL30 es un asteroide de un tamaño aproximado de 15 metros. El 13 de enero de 2010 a las 12:46 p. m., hora del meridiano de Greenwich, se aproximó a la Tierra hasta una distancia de 130.000 km (casi una tercera parte de la distancia Tierra-Luna). Fue descubierto por el Linear Survey del Lincoln Laboratories del Massachusetts Institute of Technology (MIT) el 10 de enero de 2010. En la eventualidad de que hubiese caído en la atmósfera, no habría provocado daños, puesto que por su tamaño se habría desintegrado. El tiempo de circulación alrededor del Sol es de aproximadamente un año.",
+  "enlaces": [
+    "wiki_prueba_136",
+    "wiki_prueba_207",
+    "wiki_prueba_269",
+    "wiki_prueba_359"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/2010_AL30. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_136",
+    "wiki_prueba_207",
+    "wiki_prueba_269",
+    "wiki_prueba_359"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_309",
+  "titulo": "Pseudothelphusa dugesi",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "pseudothelphusa",
+    "dugesi"
+  ],
+  "texto": "El cangrejo de las barrancas (Pseudothelphusa dugesi) es un cangrejo de la familia Pseudothelphusidae del orden Decapoda, endémico del centro de México. Es un cangrejo pequeño de menos de 5 cm de color pardo. Se distribuye en el centro de México, desde Colima hasta Puebla. Vive en arroyos de barrancas en selvas secas. En México se considera en peligro de extinción por la Norma Oficial Mexicana 059 de SEMARNAT. Su principal amenaza es la pérdida de hábitat por urbanización y la contaminación de arroyos.",
+  "enlaces": [
+    "wiki_prueba_221",
+    "wiki_prueba_242",
+    "wiki_prueba_263",
+    "wiki_prueba_253"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Pseudothelphusa_dugesi. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_221",
+    "wiki_prueba_242",
+    "wiki_prueba_263",
+    "wiki_prueba_253"
+  ]
+}

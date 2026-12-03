@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_237",
+  "titulo": "Huthia",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "huthia"
+  ],
+  "texto": "Huthia es un género con dos especies de plantas con flores perteneciente a la familia Polemoniaceae. El epíteto le fue colocado en honor del botánico alemán Huth.",
+  "enlaces": [
+    "wiki_prueba_441",
+    "wiki_prueba_085",
+    "wiki_prueba_349"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Huthia. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_441",
+    "wiki_prueba_085",
+    "wiki_prueba_349"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_114",
+  "titulo": "Coraebus rubi",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "coraebus",
+    "rubi"
+  ],
+  "texto": "Coraebus rubi es una especie de escarabajo del género Coraebus, familia Buprestidae.​ Fue descrita científicamente por Linnaeus en 1767.​ Se distribuye por Francia, Austria, Italia, Rusia, Bulgaria, Turquía, Suiza, Grecia, Croacia, Ucrania, Serbia, España, Hungría, Albania, Macedonia del Norte, Bosnia y Herzegovina, Rumania, Alemania, Israel, Moldavia, Montenegro, Eslovenia y Eslovaquia.​",
+  "enlaces": [
+    "wiki_prueba_197",
+    "wiki_prueba_444"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Coraebus_rubi. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_197",
+    "wiki_prueba_444"
+  ]
+}

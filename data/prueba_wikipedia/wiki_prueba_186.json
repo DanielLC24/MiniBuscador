@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_186",
+  "titulo": "Herminiimonas glaciei",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "herminiimonas",
+    "glaciei"
+  ],
+  "texto": "Herminiimonas glaciei es una bacteria gramnegativa del género Herminiimonas. Fue descrita en el año 2009. Su etimología hace referencia a glaciar.​ Es aerobia y móvil por varios flagelos polares y/o laterales. Tiene un tamaño de 0,3-0,4 μm de ancho por 0,5-0,9 μm de largo. Forma colonias circulares, convexas, lisas, de color desde blanco a bronceado y con márgenes enteros en agar TSA y R2A tras 3-4 días de incubación. Temperatura de crecimiento entre 1-35 °C, óptima de 30 °C. Es resistente a los antinibióticos: ampicilina, bacitracina, cloranfenicol, ciprofloxacino, penicilina, ácido nalidíxico, rifampicina, estreptomicina y vancomicina. Tiene un contenido de G+C de 59%. Sensible a gentamicina, neomicina y tetraciclina. Se ha aislado en un glaciar en Groenlandia.​",
+  "enlaces": [
+    "wiki_prueba_482",
+    "wiki_prueba_032",
+    "wiki_prueba_144",
+    "wiki_prueba_294"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Herminiimonas_glaciei. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_482",
+    "wiki_prueba_032",
+    "wiki_prueba_144",
+    "wiki_prueba_294"
+  ]
+}

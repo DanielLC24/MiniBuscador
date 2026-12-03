@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_070",
+  "titulo": "Chris Wood",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "chris",
+    "wood"
+  ],
+  "texto": "Christopher Grant Wood (Auckland, 7 de diciembre de 1991) es un futbolista neozelandés que juega como delantero en el Nottingham Forest F. C. de la Premier League de Inglaterra. Comenzó su carrera en Nueva Zelanda y rápidamente atrajo la atención de clubes ingleses, logrando su debut en la primera división de Inglaterra a los 18 años defendiendo los colores del West Bromwich Albion. Estuvo en varios clubes a préstamo hasta recalar en el Leicester, con el que ganó la Football League Championship 2013-14 y el ascenso a la Premier. Tras perder su lugar y volver a ser cedido, el Leeds United lo fichó en 2015. Luego de ser el goleador de la EFL Championship 2016-17 fue transferido al Burnley. Con la selección neozelandesa jugó la Copa FIFA Confederaciones 2009, la Copa Mundial de 2010 y la de 2026 y ganó la Copa de las Naciones de la OFC 2016.​",
+  "enlaces": [
+    "wiki_prueba_017",
+    "wiki_prueba_233"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Chris_Wood. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_017",
+    "wiki_prueba_233"
+  ]
+}

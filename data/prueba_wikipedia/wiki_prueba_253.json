@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_253",
+  "titulo": "Louis Racine",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "louis",
+    "racine"
+  ],
+  "texto": "Louis Racine (París, 6 de noviembre de 1692 - París, 29 de enero de 1763) fue un poeta francés, hijo del dramaturgo Jean Racine.",
+  "enlaces": [
+    "wiki_prueba_338",
+    "wiki_prueba_178",
+    "wiki_prueba_252",
+    "wiki_prueba_037"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Louis_Racine. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_338",
+    "wiki_prueba_178",
+    "wiki_prueba_252",
+    "wiki_prueba_037"
+  ]
+}

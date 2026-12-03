@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_230",
+  "titulo": "Campo vectorial de Beltrami",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "campo",
+    "vectorial",
+    "beltrami"
+  ],
+  "texto": "En cálculo vectorial, un campo vectorial de Beltrami, llamado así en honor a Eugenio Beltrami, es un campo vectorial en tres dimensiones que es paralelo a su propio rotacional. Es decir, «F» es un campo vectorial de Beltrami siempre que 𝐅×(∇×𝐅)=0. Por lo tanto, 𝐅 y ∇×𝐅 son vectores paralelos, es decir, ∇×𝐅=λ𝐅. Si 𝐅 es solenoidal, es decir, si ∇⋅𝐅=0, como en el caso de un fluido incompresible o un campo magnético, la identidad ∇×(∇×𝐅)≡− nabla2𝐅+∇(∇⋅𝐅) se convierte en ∇×(∇×𝐅)≡−∇2𝐅 y esto conduce a −∇2𝐅=∇×(λ𝐅) y si además suponemos que λ es una constante, llegamos a la forma simple ∇2𝐅=−λ2𝐅. Los campos vectoriales de Beltrami con rotacional distinto de cero corresponden a formularios de contacto euclídicos en tres dimensiones. El campo vectorial 𝐅=−z1+z2𝐢+11+z2𝐣 es un múltiplo de la estructura de contacto estándar −z i + j, y proporciona un ejemplo de campo vectorial de Beltrami.",
+  "enlaces": [
+    "wiki_prueba_210",
+    "wiki_prueba_151",
+    "wiki_prueba_086",
+    "wiki_prueba_171"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Campo_vectorial_de_Beltrami. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_210",
+    "wiki_prueba_151",
+    "wiki_prueba_086",
+    "wiki_prueba_171"
+  ]
+}

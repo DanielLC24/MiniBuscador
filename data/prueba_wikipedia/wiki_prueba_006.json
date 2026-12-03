@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_006",
+  "titulo": "Elecciones municipales de Cajamarca de 1998",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "elecciones",
+    "municipales",
+    "cajamarca",
+    "1998"
+  ],
+  "texto": "Las elecciones municipales de Cajamarca de 1998 se llevaron a cabo el 11 de octubre de 1998 para elegir al alcalde y al Concejo Provincial del Cajamarca para el periodo 1999-2002. La elección se celebró simultáneamente con elecciones municipales en todo el país.",
+  "enlaces": [
+    "wiki_prueba_334",
+    "wiki_prueba_496",
+    "wiki_prueba_364",
+    "wiki_prueba_197"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Elecciones_municipales_de_Cajamarca_de_1998. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_334",
+    "wiki_prueba_496",
+    "wiki_prueba_364",
+    "wiki_prueba_197"
+  ]
+}

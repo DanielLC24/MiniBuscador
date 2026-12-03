@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_493",
+  "titulo": "Hermanas (serie de televisión)",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hermanas",
+    "serie",
+    "televisión"
+  ],
+  "texto": "Hermanas fue una serie de televisión de 26 capítulos que se emitió en Telecinco en 1998, en horario de máxima audiencia.",
+  "enlaces": [
+    "wiki_prueba_052",
+    "wiki_prueba_443"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Hermanas_(serie_de_televisi%C3%B3n). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_052",
+    "wiki_prueba_443"
+  ]
+}

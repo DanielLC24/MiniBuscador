@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_140",
+  "titulo": "Isabel Mundry",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "isabel",
+    "mundry"
+  ],
+  "texto": "Isabel Mundry (Schlüchtern, 20 de abril de 1963) es una docente y compositora de música de cámara y electrónica alemana.",
+  "enlaces": [
+    "wiki_prueba_272",
+    "wiki_prueba_037",
+    "wiki_prueba_353",
+    "wiki_prueba_078"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Isabel_Mundry. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_272",
+    "wiki_prueba_037",
+    "wiki_prueba_353",
+    "wiki_prueba_078"
+  ]
+}

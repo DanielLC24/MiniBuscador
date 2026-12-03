@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_053",
+  "titulo": "Puccinia",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "puccinia"
+  ],
+  "texto": "Puccinia es un género de hongos de la familia Pucciniaceae.​ Muchas de las especies en este género son patógenos de plantas.",
+  "enlaces": [
+    "wiki_prueba_139",
+    "wiki_prueba_252"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Puccinia. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_139",
+    "wiki_prueba_252"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_352",
+  "titulo": "Spondylurus powelli",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "spondylurus",
+    "powelli"
+  ],
+  "texto": "Spondylurus powelli o eslizón bancario de Anguila es una especie de escincomorfos de la familia Scincidae.​",
+  "enlaces": [
+    "wiki_prueba_187",
+    "wiki_prueba_031",
+    "wiki_prueba_083"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Spondylurus_powelli. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_187",
+    "wiki_prueba_031",
+    "wiki_prueba_083"
+  ]
+}

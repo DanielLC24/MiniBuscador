@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_037",
+  "titulo": "(100467) 1996 TD19",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "100467",
+    "1996",
+    "td19"
+  ],
+  "texto": "(100467) 1996 TD19 es un asteroide perteneciente al cinturón de asteroides, descubierto el 4 de octubre de 1996 por el equipo del Spacewatch desde el Observatorio Nacional de Kitt Peak, Arizona, Estados Unidos.",
+  "enlaces": [
+    "wiki_prueba_208",
+    "wiki_prueba_263",
+    "wiki_prueba_204",
+    "wiki_prueba_124"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/(100467)_1996_TD19. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_208",
+    "wiki_prueba_263",
+    "wiki_prueba_204",
+    "wiki_prueba_124"
+  ]
+}

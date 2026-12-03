@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_103",
+  "titulo": "Estación La Maroma",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "estación",
+    "maroma"
+  ],
+  "texto": "La Maroma era una estación ferroviaria ubicada en la localidad homónima, en el Departamento Gobernador Dupuy, Provincia de San Luis, Argentina.",
+  "enlaces": [
+    "wiki_prueba_392",
+    "wiki_prueba_280",
+    "wiki_prueba_119"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Estaci%C3%B3n_La_Maroma. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_392",
+    "wiki_prueba_280",
+    "wiki_prueba_119"
+  ]
+}

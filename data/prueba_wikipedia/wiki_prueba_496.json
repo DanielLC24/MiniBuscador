@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_496",
+  "titulo": "Cinco Palmas (La Lisa)",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cinco",
+    "palmas",
+    "lisa"
+  ],
+  "texto": "La comunidad Cinco Palmas es una localidad de 200 habitantes situada en la provincia de La Habana, Municipio La Lisa, Cuba.​",
+  "enlaces": [
+    "wiki_prueba_005",
+    "wiki_prueba_483",
+    "wiki_prueba_491",
+    "wiki_prueba_187"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cinco_Palmas_(La_Lisa). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_005",
+    "wiki_prueba_483",
+    "wiki_prueba_491",
+    "wiki_prueba_187"
+  ]
+}

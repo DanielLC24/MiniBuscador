@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_475",
+  "titulo": "Ferrari Monza SP",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ferrari",
+    "monza"
+  ],
+  "texto": "Los Ferrari Monza SP1 y SP2 son autos deportivos de producción limitada producidos por el fabricante de automóviles italiano Ferrari, presentados en 2018 para el año modelo 2019. Los coches marcan el inicio de una nueva línea de modelos llamada serie \"Icona\", un programa destinado a crear coches especiales inspirados en modelos clásicos de Ferrari, todos ellos producidos en series limitadas. Los primeros coches de la nueva estirpe son los Monza SP1 y SP2, cuyos diseños se inspiran en los 750 Monza, 250 Testarossa y 166 MM.​​ La nomenclatura SP1 y SP2 hace referencia al número de plazas de cada modelo. Se espera que se produzcan 499 unidades​ a un precio de 1,58 millones de euros antes de opciones.",
+  "enlaces": [
+    "wiki_prueba_193",
+    "wiki_prueba_406",
+    "wiki_prueba_276",
+    "wiki_prueba_434"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ferrari_Monza_SP. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_193",
+    "wiki_prueba_406",
+    "wiki_prueba_276",
+    "wiki_prueba_434"
+  ]
+}

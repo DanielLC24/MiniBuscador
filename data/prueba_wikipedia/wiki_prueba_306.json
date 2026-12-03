@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_306",
+  "titulo": "Caminito (canción)",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "caminito",
+    "canción"
+  ],
+  "texto": "«Caminito» es una canción de tango compuesta en 1926 por los argentinos Juan de Dios Filiberto (música) y Gabino Coria Peñaloza (letra).​ Fue grabada inicialmente por Carlos Gardel pero logró el éxito con una interpretación de Ignacio Corsini.​ La letra de la canción -anterior a la música- está inspirada en el Caminito de Olta, en la provincia de La Rioja, parte de un antiguo sendero rural que llevaba desde la localidad hasta el pueblo cercano de Loma Blanca. La música, por su parte, está inspirada en el «Caminito» del barrio de La Boca en Buenos Aires. La calle fue rebautizada y rediseñada como el actual Caminito, con objetivos turísticos, en 1950. La letra del tango se refiere realmente a un camino rural de la localidad de Olta, en el actual departamento General Belgrano, en la provincia de La Rioja. Está considerado el tercer tango más famoso en todo el mundo, luego de La cumparsita y El choclo.​ Ha sido interpretado por artistas de muy diversos estilos y países, destacándose la versión realizada por Los Tres Tenores.",
+  "enlaces": [
+    "wiki_prueba_168",
+    "wiki_prueba_404",
+    "wiki_prueba_206"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Caminito_(canci%C3%B3n). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_168",
+    "wiki_prueba_404",
+    "wiki_prueba_206"
+  ]
+}

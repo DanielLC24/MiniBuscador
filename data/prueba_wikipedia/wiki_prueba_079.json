@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_079",
+  "titulo": "Palotinos",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "palotinos"
+  ],
+  "texto": "La Sociedad del Apostolado Católico (en latín: Societas Apostolatus Catholici)​ es una sociedad de vida apostólica clerical católica, de derecho pontificio, fundada en 1835 por el sacerdote romano Vicente Pallotti. A los miembros de esta sociedad se les conoce como Padres palotinos o simplemente palotinos​ y posponen a sus nombres las siglas: S.A.C.​",
+  "enlaces": [
+    "wiki_prueba_024",
+    "wiki_prueba_045",
+    "wiki_prueba_447",
+    "wiki_prueba_311"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Palotinos. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_024",
+    "wiki_prueba_045",
+    "wiki_prueba_447",
+    "wiki_prueba_311"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_208",
+  "titulo": "Anthony Jullien",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "anthony",
+    "jullien"
+  ],
+  "texto": "Anthony Jullien (Givors, 5 de marzo de 1998) es un ciclista francés que compitió con el equipo AG2R Citroën Team y se encuentra retirado.",
+  "enlaces": [
+    "wiki_prueba_410",
+    "wiki_prueba_202"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Anthony_Jullien. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_410",
+    "wiki_prueba_202"
+  ]
+}

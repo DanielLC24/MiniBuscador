@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_271",
+  "titulo": "Manuel Macías Casado",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "manuel",
+    "macías",
+    "casado"
+  ],
+  "texto": "Manuel Macías y Casado (Teruel, 3 de noviembre de 1844​ - Madrid, 7 de noviembre de 1937)​​ fue un teniente general español. Sirvió o se desempeñó en la labor de gobernador-general de Puerto Rico​ durante la Guerra hispano-estadounidense y como gobernador de Melilla —el único que lo ha sido en tres etapas diferentes: dos antes de la guerra y una después de esta—, y ocupó otros variados cargos.",
+  "enlaces": [
+    "wiki_prueba_465",
+    "wiki_prueba_437"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Manuel_Mac%C3%ADas_Casado. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_465",
+    "wiki_prueba_437"
+  ]
+}

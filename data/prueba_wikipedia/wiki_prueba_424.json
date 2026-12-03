@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_424",
+  "titulo": "Loving Every Minute",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "loving",
+    "every",
+    "minute"
+  ],
+  "texto": "«Loving Every Minute» es una canción interpretada por el dúo británico Lighthouse Family y producida por Mike Peden, publicado como el cuarto y último sencillo del álbum de debut Ocean Drive en diciembre de 1996 alcanzando el Top 20 en el Reino Unido.",
+  "enlaces": [
+    "wiki_prueba_060",
+    "wiki_prueba_140"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Loving_Every_Minute. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_060",
+    "wiki_prueba_140"
+  ]
+}

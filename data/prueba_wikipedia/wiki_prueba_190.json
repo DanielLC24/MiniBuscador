@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_190",
+  "titulo": "Bourne (Lincolnshire)",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "bourne",
+    "lincolnshire"
+  ],
+  "texto": "Bourne es una parroquia civil situada en el distrito de South Kesteven, en Lincolnshire, Inglaterra (Reino Unido). Tiene una población estimada, a mediados de 2022, de 18 307 habitantes.​ Tiene el estatus de town. Está ubicada cerca de la ciudad de Lincoln, del estuario del río Humber y de la costa del mar del Norte.",
+  "enlaces": [
+    "wiki_prueba_335",
+    "wiki_prueba_262",
+    "wiki_prueba_163",
+    "wiki_prueba_497"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Bourne_(Lincolnshire). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_335",
+    "wiki_prueba_262",
+    "wiki_prueba_163",
+    "wiki_prueba_497"
+  ]
+}

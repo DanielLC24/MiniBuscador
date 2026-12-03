@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_308",
+  "titulo": "Escuela Grande de San Roque",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "escuela",
+    "grande",
+    "san",
+    "roque"
+  ],
+  "texto": "La Escuela Grande de San Roque («Scuola Grande di San Rocco» en italiano) se encuentra en el campo de San Roque, en el distrito de San Polo de Venecia (Véneto, Italia). Era una confraternidad formada por ciudadanos venecianos en 1478 que se hizo particularmente próspera a principios del siglo XVI. Fue creada para asistir a los ciudadanos en tiempos de peste. San Roque, cuyas reliquias se guardan en la vecina iglesia de San Roque, fue declarado santo patrón de la ciudad en 1576. Cada año, en su día festivo (16 de agosto), el dux de Venecia hacía una peregrinación a la iglesia.",
+  "enlaces": [
+    "wiki_prueba_422",
+    "wiki_prueba_011",
+    "wiki_prueba_196"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Escuela_Grande_de_San_Roque. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_422",
+    "wiki_prueba_011",
+    "wiki_prueba_196"
+  ]
+}

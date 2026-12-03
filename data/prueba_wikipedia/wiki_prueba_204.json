@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_204",
+  "titulo": "Copa de Siana",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "copa",
+    "siana"
+  ],
+  "texto": "Copa de Siana determina un tipo de vasos áticos de figuras negras, que toma su nombre de los yacimientos en que se encontraron, la antigua ciudad de Siana en la isla de Rodas. Durante el segundo cuarto del siglo VI a. C., las copas de Siana fueron recipientes muy populares en Atenas y siguieron fabricándose durante la época de las copas de los pequeños maestros.",
+  "enlaces": [
+    "wiki_prueba_312",
+    "wiki_prueba_389"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Copa_de_Siana. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_312",
+    "wiki_prueba_389"
+  ]
+}

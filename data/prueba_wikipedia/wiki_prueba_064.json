@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_064",
+  "titulo": "Diócesis de San Bernardo",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "diócesis",
+    "san",
+    "bernardo"
+  ],
+  "texto": "La diócesis de San Bernardo (en latín: Dioecesis Sancti Bernardi) es una circunscripción eclesiástica de la Iglesia católica en Chile. Se trata de una diócesis latina, sufragánea de la arquidiócesis de Santiago de Chile. Desde el 10 de octubre de 2003 su obispo es Juan Ignacio González Errázuriz.",
+  "enlaces": [
+    "wiki_prueba_343",
+    "wiki_prueba_351",
+    "wiki_prueba_049",
+    "wiki_prueba_337"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Di%C3%B3cesis_de_San_Bernardo. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_343",
+    "wiki_prueba_351",
+    "wiki_prueba_049",
+    "wiki_prueba_337"
+  ]
+}

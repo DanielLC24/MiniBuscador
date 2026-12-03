@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_380",
+  "titulo": "Renacer (novela)",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "renacer",
+    "novela"
+  ],
+  "texto": "Renacer es una novela de fantasía escrita por Claudia Gray, publicado el 3 de marzo de 2011. Es la cuarta y penúltima parte de la saga Medianoche. La saga está formada por los libros: Medianoche (novela), Adicción (novela), Despedida (novela), Renacer y Balthazar.",
+  "enlaces": [
+    "wiki_prueba_126",
+    "wiki_prueba_342"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Renacer_(novela). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_126",
+    "wiki_prueba_342"
+  ]
+}

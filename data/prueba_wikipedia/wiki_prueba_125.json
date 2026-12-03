@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_125",
+  "titulo": "Muhammed IX de Granada",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "muhammed",
+    "granada"
+  ],
+  "texto": "Muhammed IX de Granada (1396-1454) fue un soberano nazarí de Granada que reinó entre 1419-1427, 1429-1431, 1432-1445 y 1447-1454. Fue conocido con el apodo de «el zurdo» (al-Aysar).",
+  "enlaces": [
+    "wiki_prueba_493",
+    "wiki_prueba_223",
+    "wiki_prueba_424",
+    "wiki_prueba_026"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Muhammed_IX_de_Granada. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_493",
+    "wiki_prueba_223",
+    "wiki_prueba_424",
+    "wiki_prueba_026"
+  ]
+}

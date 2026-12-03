@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_028",
+  "titulo": "Los Verdes (Chile)",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "los",
+    "verdes",
+    "chile"
+  ],
+  "texto": "Los Verdes fue un partido político chileno de ideología ecologista, existente entre 1987 y 2001, bajo la denominación de Alianza Humanista-Verde, junto al Partido Humanista de Chile, entre 1990 y 1995.",
+  "enlaces": [
+    "wiki_prueba_018",
+    "wiki_prueba_024"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Los_Verdes_(Chile). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_018",
+    "wiki_prueba_024"
+  ]
+}

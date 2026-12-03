@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_142",
+  "titulo": "Detente",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "detente"
+  ],
+  "texto": "Un detente (voz proveniente del imperativo del verbo \"detenerse\") es un escapulario, chapa o trozo de tela con la leyenda \"Detente, bala\" o \"Tente, bala\" que llevaban junto al corazón algunos soldados carlistas de las distintas guerras civiles españolas de los siglos XIX y XX. Dicha leyenda solía estar acompañada por una representación del Sagrado Corazón de Jesús.",
+  "enlaces": [
+    "wiki_prueba_130",
+    "wiki_prueba_148",
+    "wiki_prueba_429",
+    "wiki_prueba_303"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Detente. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_130",
+    "wiki_prueba_148",
+    "wiki_prueba_429",
+    "wiki_prueba_303"
+  ]
+}

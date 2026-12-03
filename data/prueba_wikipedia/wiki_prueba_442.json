@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_442",
+  "titulo": "Consejo de Gobiernos Locales de Cataluña",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "consejo",
+    "gobiernos",
+    "locales",
+    "cataluña"
+  ],
+  "texto": "El Consejo de Gobiernos Locales de Cataluña es el órgano que está previsto que asuma la representación de los municipios y veguerías en las instituciones de la Generalidad.",
+  "enlaces": [
+    "wiki_prueba_100",
+    "wiki_prueba_184",
+    "wiki_prueba_233"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Consejo_de_Gobiernos_Locales_de_Catalu%C3%B1a. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_100",
+    "wiki_prueba_184",
+    "wiki_prueba_233"
+  ]
+}

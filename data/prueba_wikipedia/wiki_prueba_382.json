@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_382",
+  "titulo": "Abbas Qarabağí",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "abbas",
+    "qarabağí"
+  ],
+  "texto": "Arteshbod Abbas Qarabaği (Tabriz, 1918-2000) fue el último jefe de Estado Mayor de las fuerzas armadas iraníes, así como el comandante en jefe adjunto del ejército imperial iraní durante el gobierno de Mohammad Reza Pahlavi, el último sha de Irán. Gharabaghi fue uno de los dos oficiales militares de alto rango que no fueron detenidos ni ejecutados por el Consejo Revolucionario Islámico.​",
+  "enlaces": [
+    "wiki_prueba_499",
+    "wiki_prueba_420"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Abbas_Qaraba%C4%9F%C3%AD. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_499",
+    "wiki_prueba_420"
+  ]
+}

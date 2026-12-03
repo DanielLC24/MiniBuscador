@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_363",
+  "titulo": "Irak en los Juegos Olímpicos de la Juventud 2018",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "irak",
+    "los",
+    "juegos",
+    "olímpicos",
+    "juventud",
+    "2018"
+  ],
+  "texto": "Irak compitió en los Juegos Olímpicos de la Juventud 2018 en Buenos Aires, Argentina, celebrados entre el 6 y el 18 de octubre de 2018. No obtuvo ninguna medalla en los juegos.",
+  "enlaces": [
+    "wiki_prueba_263",
+    "wiki_prueba_047"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Irak_en_los_Juegos_Ol%C3%ADmpicos_de_la_Juventud_2018. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_263",
+    "wiki_prueba_047"
+  ]
+}

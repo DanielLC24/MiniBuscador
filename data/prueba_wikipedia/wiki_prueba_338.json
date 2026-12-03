@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_338",
+  "titulo": "Verónica Valerio",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "verónica",
+    "valerio"
+  ],
+  "texto": "Verónica Valerio (nacida en 1991) es una arpista, cantante y compositora mexicana. Actuó por primera vez cuando tenía 19 años, cantando boleros con la banda Juventud Sonera en su natal Puerto de Veracruz. Luego estudió blues en Nueva Orleans antes de asistir al conservatorio Boys & Girls Harbor en Nueva York. En 2006 actuó en el Carnegie Hall y apareció en el documental Arpa Viajera producido por la Universidad de Nueva York. Luego regresó a México pero desde entonces ha aparecido en Asia, América y Europa y ha realizado numerosas grabaciones. En 2021, colaboró con el cantante y compositor estadounidense Van Dyke Parks .​​",
+  "enlaces": [
+    "wiki_prueba_266",
+    "wiki_prueba_389"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ver%C3%B3nica_Valerio. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_266",
+    "wiki_prueba_389"
+  ]
+}

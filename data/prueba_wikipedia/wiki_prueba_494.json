@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_494",
+  "titulo": "Toco",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "toco"
+  ],
+  "texto": "Toco puede referirse a: el nombre común de la planta Coccoloba barbadensis. Tockus, ave coraciforme. Ulex europaeus, planta fabácea (retamo espinoso, espinillo o tojo). Toco (Bolivia), municipio en el departamento de Cochabamba, Bolivia. Toco (Trinidad y Tobago), localidad de la isla de Trinidad. Toco (Chile), Ex-Oficina salitrera y pueblo fantasma de Chile, siendo capital de El Toco. El Toco, comuna suprimida chilena existente entre 1894 a 1979 actualmente María Elena.",
+  "enlaces": [
+    "wiki_prueba_478",
+    "wiki_prueba_350",
+    "wiki_prueba_246"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Toco. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_478",
+    "wiki_prueba_350",
+    "wiki_prueba_246"
+  ]
+}

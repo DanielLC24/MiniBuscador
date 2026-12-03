@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_182",
+  "titulo": "Municipio de Roxboro",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "municipio",
+    "roxboro"
+  ],
+  "texto": "El municipio de Roxboro (en inglés: Roxboro Township) es un municipio ubicado en el condado de Person en el estado estadounidense de Carolina del Norte. En el año 2000 tenía una población de 2.706 habitantes.​​",
+  "enlaces": [
+    "wiki_prueba_073",
+    "wiki_prueba_029",
+    "wiki_prueba_218"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Municipio_de_Roxboro. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_073",
+    "wiki_prueba_029",
+    "wiki_prueba_218"
+  ]
+}

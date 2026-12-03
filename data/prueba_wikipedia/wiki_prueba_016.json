@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_016",
+  "titulo": "Distrito de Meno-Taunus",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "distrito",
+    "meno-taunus"
+  ],
+  "texto": "El Distrito de Meno-Taunus (en alemán: Main-Taunus-Kreis) es un Landkreis (distrito rural) ubicado en Hesse (Alemania). La superficie de gran parte del territorio de este distrito cae sobre el núcleo de lo que es Rin-Meno al oeste de Fráncfort del Meno. La zona está muy comunicada debido a una gran red de S-Bahnlinien (trenes de cercanías) y Autobahnen que enlazan todos los municipios de la región de Fráncfort. La capital del distrito recae sobre la ciudad de Hofheim del Taunus.",
+  "enlaces": [
+    "wiki_prueba_168",
+    "wiki_prueba_099",
+    "wiki_prueba_374",
+    "wiki_prueba_169"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Distrito_de_Meno-Taunus. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_168",
+    "wiki_prueba_099",
+    "wiki_prueba_374",
+    "wiki_prueba_169"
+  ]
+}

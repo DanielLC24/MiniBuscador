@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_111",
+  "titulo": "Museo Estatal de Arizona",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "museo",
+    "estatal",
+    "arizona"
+  ],
+  "texto": "El Museo Estatal de Arizona, fundado en 1893, fue originalmente un depósito para la colección y protección de recursos arqueológicos. Ya desde el siglo XX funciona como museo, no solo almacenando objetos sino exhibiéndolos y brindando oportunidades de educación e investigación. Fue creado por la Legislatura Territorial de Arizona. El museo es operado por la Universidad de Arizona y está ubicado en el campus universitario de Tucson.",
+  "enlaces": [
+    "wiki_prueba_187",
+    "wiki_prueba_076",
+    "wiki_prueba_478"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Museo_Estatal_de_Arizona. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_187",
+    "wiki_prueba_076",
+    "wiki_prueba_478"
+  ]
+}

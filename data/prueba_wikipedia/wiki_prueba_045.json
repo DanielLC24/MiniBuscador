@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_045",
+  "titulo": "Esse quam videri",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "esse",
+    "quam",
+    "videri"
+  ],
+  "texto": "Esse quam videri y sus variantes, incluyendo Magis esse quam videri oportet, es una locución latina que significa “más importa ser que parecer”. Por ejemplo, la variante Esse, non Videri es el lema oficial de la Familia Wallenberg. Esta locución latina indica que no debe fiarse todo a las apariencias de las cosas, sino que principalmente debe buscarse en ellas lo esencial y lo más importante. Cicerón usa el término en el tratado laelius de amicitia, en el capítulo 98: Virtute enim ipsa non tam multi praediti esse quam videri volunt (Pues muchos no tanto quieren estar dotados de virtud como aparentarla).",
+  "enlaces": [
+    "wiki_prueba_069",
+    "wiki_prueba_113"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Esse_quam_videri. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_069",
+    "wiki_prueba_113"
+  ]
+}

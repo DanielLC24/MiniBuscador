@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_084",
+  "titulo": "Sambucus javanica",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "sambucus",
+    "javanica"
+  ],
+  "texto": "Sambucus javanica es una especie de arbusto perteneciente a la familia de las adoxáceas. Es nativa de Asia tropical. Se encuentra de forma natural en Camboya, Indonesia, Laos, Malasia, el sur de Tailandia y Vietnam.​",
+  "enlaces": [
+    "wiki_prueba_413",
+    "wiki_prueba_440",
+    "wiki_prueba_467"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Sambucus_javanica. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_413",
+    "wiki_prueba_440",
+    "wiki_prueba_467"
+  ]
+}

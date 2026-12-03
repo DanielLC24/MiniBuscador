@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_367",
+  "titulo": "Othenio Abel",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "othenio",
+    "abel"
+  ],
+  "texto": "Othenio Abel (Viena, 20 de junio de 1875-Mondsee, 4 de julio de 1946) fue un paleontólogo austríaco. Junto a Louis Dollo, exploró el campo de la paleobiología al estudiar la vida y el entorno de los organismos fosilizados. Desde 1917 hasta 1934, se desempeñó como profesor universitario en Viena, después fue director del Instituto de Paleontología en la Universidad de Göttingen e hizo investigaciones en la caverna Drachenhöhle, ubicada en Mixnitz, Estiria. hasta los fines de los años 1942,",
+  "enlaces": [
+    "wiki_prueba_055",
+    "wiki_prueba_081"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Othenio_Abel. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_055",
+    "wiki_prueba_081"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_201",
+  "titulo": "Tronzano",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "tronzano"
+  ],
+  "texto": "Tronzano puede referirse a: Tronzano Lago Maggiore, localidad y comune italiana de la provincia de Varese, región de Lombardía. Tronzano Vercellese, localidad y comune italiana de la provincia de Vercelli, región de Piamonte.",
+  "enlaces": [
+    "wiki_prueba_326",
+    "wiki_prueba_279",
+    "wiki_prueba_479"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Tronzano. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_326",
+    "wiki_prueba_279",
+    "wiki_prueba_479"
+  ]
+}

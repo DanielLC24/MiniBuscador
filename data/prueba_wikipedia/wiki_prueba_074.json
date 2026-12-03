@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_074",
+  "titulo": "Institut français d'opinion publique",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "institut",
+    "français",
+    "opinion",
+    "publique"
+  ],
+  "texto": "El Institut français d'opinion publique (IFOP; en español: Instituto Francés de Opinión Pública) fundado en 1938, es una empresa francesa de estudios de mercado y encuestas de opinión.",
+  "enlaces": [
+    "wiki_prueba_274",
+    "wiki_prueba_174"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Institut_fran%C3%A7ais_d%27opinion_publique. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_274",
+    "wiki_prueba_174"
+  ]
+}

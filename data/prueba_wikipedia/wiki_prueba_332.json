@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_332",
+  "titulo": "(3793) Leonteo",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "3793",
+    "leonteo"
+  ],
+  "texto": "(3793) Leonteo es un asteroide perteneciente a los asteroides troyanos de Júpiter descubierto por Carolyn Jean S. Shoemaker desde el observatorio del Monte Palomar, Estados Unidos, el 11 de octubre de 1985.",
+  "enlaces": [
+    "wiki_prueba_403",
+    "wiki_prueba_334",
+    "wiki_prueba_324",
+    "wiki_prueba_040"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/(3793)_Leonteo. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_403",
+    "wiki_prueba_334",
+    "wiki_prueba_324",
+    "wiki_prueba_040"
+  ]
+}

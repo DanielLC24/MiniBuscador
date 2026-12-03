@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_236",
+  "titulo": "HTFS",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "htfs"
+  ],
+  "texto": "HTFS, High Throughput File System (Sistema de Archivos de Alto Rendimiento) es un sistema de archivos optimizado para cómputo de alto rendimiento. Emplea caché orientado a transacciones, registro de intentos y puntos de comprobación de datos. Utiliza journaling para las actualizaciones del disco. La licencia y desarrollo de HTFS es ahora propiedad de Crosstor.",
+  "enlaces": [
+    "wiki_prueba_411",
+    "wiki_prueba_427",
+    "wiki_prueba_239",
+    "wiki_prueba_479"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/HTFS. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_411",
+    "wiki_prueba_427",
+    "wiki_prueba_239",
+    "wiki_prueba_479"
+  ]
+}

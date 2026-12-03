@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_173",
+  "titulo": "Rally de La Coruña de 2001",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "rally",
+    "coruña",
+    "2001"
+  ],
+  "texto": "El Rally de La Coruña de 2001 fue la 19.ª edición, la cuarta ronda de la temporada 2001 del Campeonato de España de Rally y la décima octava ronda del Campeonato de Europa. Se celebró los días 25 y 27 de mayo, y contó con un itinerario de catorce tramos que sumaban un total de 225 km cronometrados.​",
+  "enlaces": [
+    "wiki_prueba_313",
+    "wiki_prueba_241",
+    "wiki_prueba_105",
+    "wiki_prueba_331"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Rally_de_La_Coru%C3%B1a_de_2001. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_313",
+    "wiki_prueba_241",
+    "wiki_prueba_105",
+    "wiki_prueba_331"
+  ]
+}

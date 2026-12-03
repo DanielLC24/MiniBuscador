@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_018",
+  "titulo": "Borislava Ivanova",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "borislava",
+    "ivanova"
+  ],
+  "texto": "Borislava Milkova Ivanova –en búlgaro, Борислава Милкова Иванова – (Vidin, 24 de noviembre de 1966) es una deportista búlgara que compitió en piragüismo en la modalidad de aguas tranquilas. Participó en los Juegos Olímpicos de Seúl 1988, obteniendo una medalla de bronce en la prueba de K4 500 m.​​",
+  "enlaces": [
+    "wiki_prueba_384",
+    "wiki_prueba_249",
+    "wiki_prueba_026",
+    "wiki_prueba_229"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Borislava_Ivanova. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_384",
+    "wiki_prueba_249",
+    "wiki_prueba_026",
+    "wiki_prueba_229"
+  ]
+}

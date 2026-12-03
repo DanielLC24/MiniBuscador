@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_223",
+  "titulo": "Liga de Béisbol Profesional de la República Dominicana 1999-2000",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "liga",
+    "béisbol",
+    "profesional",
+    "república",
+    "dominicana",
+    "1999-2000"
+  ],
+  "texto": "La temporada 1999-2000 de la Liga de Béisbol Profesional de la República Dominicana fue la 46.a edición de este campeonato. En esta temporada solamente se participó con solamente 5 equipos, marcando el regreso de las Estrellas Orientales y el continuo receso de los Azucareros del Este, debido a los daños causados a su estadio Francisco Micheli con el paso del Huracán Georges en septiembre de 1998. La temporada regular comenzó en octubre de 1999 y finalizó en diciembre de 1999. El Todos contra Todos o Round Robin inició a finales de diciembre de 1999 y finalizó en enero de 2000. La Serie Final se llevó a cabo, iniciando y concluyendo en el mismo mes de enero de 2000, cuando las Águilas Cibaeñas se coronaron campeones de la liga sobre las Estrellas Orientales.",
+  "enlaces": [
+    "wiki_prueba_362",
+    "wiki_prueba_420"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Liga_de_B%C3%A9isbol_Profesional_de_la_Rep%C3%BAblica_Dominicana_1999-2000. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_362",
+    "wiki_prueba_420"
+  ]
+}

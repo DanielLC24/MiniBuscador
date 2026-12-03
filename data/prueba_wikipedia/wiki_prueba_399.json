@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_399",
+  "titulo": "Reactor de membrana",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "reactor",
+    "membrana"
+  ],
+  "texto": "Un reactor de membrana es un dispositivo físico que combina un proceso de conversión química con un proceso de separación por membrana para añadir reactivos o eliminar productos de la reacción.​ Los reactores químicos que utilizan membranas suelen denominarse reactores de membrana. La membrana puede utilizarse para diferentes tareas​ Separación Extracción selectiva de productos Retención del catalizador Distribución/dosificación de un reactivo Soporte de catalizador (a menudo combinado con distribución de reactivos) Los reactores de membrana son un ejemplo de combinación de dos operaciones unitarias en un solo paso, por ejemplo, la filtración por membrana con la reacción química.​La integración de la sección de reacción con la extracción selectiva de un reactivo permite una mejora de las conversiones en comparación con el valor de equilibrio. Esta característica hace que los reactores de membrana sean adecuados para llevar a cabo reacciones endotérmicas limitadas por el equilibrio.​",
+  "enlaces": [
+    "wiki_prueba_492",
+    "wiki_prueba_312",
+    "wiki_prueba_338",
+    "wiki_prueba_102"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Reactor_de_membrana. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_492",
+    "wiki_prueba_312",
+    "wiki_prueba_338",
+    "wiki_prueba_102"
+  ]
+}

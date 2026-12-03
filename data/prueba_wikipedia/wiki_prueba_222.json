@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_222",
+  "titulo": "Concierto para piano n.º 1 (Balákirev)",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "concierto",
+    "para",
+    "piano",
+    "balákirev"
+  ],
+  "texto": "El Concierto para piano y orquesta n.º 1 en fa sostenido menor, Op.1 fue compuesto por Mili Balákirev entre el 1855 y el 1856, durante los estudios del compositor en la Universidad de Kazán. Fue estrenado por el propio compositor al piano en ocasión de un concierto universitario.",
+  "enlaces": [
+    "wiki_prueba_373",
+    "wiki_prueba_343",
+    "wiki_prueba_249"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Concierto_para_piano_n.%C2%BA_1_(Bal%C3%A1kirev). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_373",
+    "wiki_prueba_343",
+    "wiki_prueba_249"
+  ]
+}

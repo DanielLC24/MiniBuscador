@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_073",
+  "titulo": "Moguri",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "moguri"
+  ],
+  "texto": "Un Moguri (モーグリ, mōguri?, moogle o moglie en inglés) es una pequeña criatura ficticia que aparece en varios juegos de la compañía japonesa Square Soft. Su apariencia es similar a la de un gato humanoide, habitualmente de color blanco, con alas de pequeño tamaño y color rojo o púrpura y una antena sobre su cabeza que termina en una bola roja (pompón). Sus orejas son similares a las de un gato o un perro. Emplean habitualmente como coletilla la palabra «kupó» (クポー, kupō?). Su comida favorita son las nueces de kupó (Kupo Nut en inglés) y podría ser la razón por la cual continuamente usen la palabra «kupó» en sus diálogos. Muchos nombres de Moguris tienen el prefijo Mog- o Ku-, un ejemplo de lo que en juegos posteriores serían sus nombres. Junto con los chocobos, son considerados mascotas de la serie de juegos Final Fantasy.",
+  "enlaces": [
+    "wiki_prueba_240",
+    "wiki_prueba_205",
+    "wiki_prueba_262",
+    "wiki_prueba_311"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Moguri. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_240",
+    "wiki_prueba_205",
+    "wiki_prueba_262",
+    "wiki_prueba_311"
+  ]
+}

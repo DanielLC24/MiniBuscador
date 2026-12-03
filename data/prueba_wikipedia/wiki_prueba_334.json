@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_334",
+  "titulo": "Lanistes intortus",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "lanistes",
+    "intortus"
+  ],
+  "texto": "Lanistes intortus es una especie de molusco gasterópodo de la familia Ampullaridae en el orden de los Mesogastropoda.",
+  "enlaces": [
+    "wiki_prueba_467",
+    "wiki_prueba_012"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Lanistes_intortus. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_467",
+    "wiki_prueba_012"
+  ]
+}

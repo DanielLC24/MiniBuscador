@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_491",
+  "titulo": "Tineo",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "tineo"
+  ],
+  "texto": "Tineo (en asturiano: Tinéu) es un concejo de la comunidad autónoma del Principado de Asturias, en el norte de España; también es una parroquia y una villa de dicho concejo. El concejo se sitúa en el occidente de Asturias; está dividido en 44 parroquias que comprenden un total de 340 núcleos de población, aunque la gran mayoría no supera los 80 habitantes. Tiene una población de 8679 habitantes (INE 2025). La villa de Tineo, a 652 m de altitud y con 3480​ habitantes, es la capital administrativa del concejo. El territorio de Tineo tiene una superficie de 540,83 km² y una densidad de población de 16,05 hab/km²,​ siendo el segundo concejo más grande del Principado de Asturias y uno de los de más baja densidad de población. Linda con los concejos de Valdés al norte, Cangas del Narcea al sur, al oeste con Villayón y Allande/Ayande, y al este con Salas, Belmonte de Miranda/Balmonte y Somiedo. El concejo de Tineo es uno de los mayores productores de leche del Principado de Asturias, con un amplio sector agrario. Cuenta con varias celebraciones destacadas, como las fiestas de San Roque, San Pedro, la feria del Chosco, la Feria de Muestras de Tineo, o ferias ganaderas como la de San José.",
+  "enlaces": [
+    "wiki_prueba_414",
+    "wiki_prueba_406"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Tineo. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_414",
+    "wiki_prueba_406"
+  ]
+}

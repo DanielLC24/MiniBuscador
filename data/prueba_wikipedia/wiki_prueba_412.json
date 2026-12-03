@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_412",
+  "titulo": "Margarida Borràs",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "margarida",
+    "borràs"
+  ],
+  "texto": "Margarida Borràs (Mallorca – Valencia, 28 de julio de 1460) fue una mujer transexual de la Valencia del siglo XV, llamada originalmente Miquel. Fue ahorcada a consecuencia de su identidad de género, y actualmente es un icono para la defensa de los derechos LGBT en Valencia.​​",
+  "enlaces": [
+    "wiki_prueba_049",
+    "wiki_prueba_369",
+    "wiki_prueba_136",
+    "wiki_prueba_145"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Margarida_Borr%C3%A0s. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_049",
+    "wiki_prueba_369",
+    "wiki_prueba_136",
+    "wiki_prueba_145"
+  ]
+}

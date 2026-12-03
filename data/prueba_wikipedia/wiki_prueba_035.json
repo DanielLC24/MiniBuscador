@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_035",
+  "titulo": "Catedral de Cristo Rey",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "catedral",
+    "cristo",
+    "rey"
+  ],
+  "texto": "Catedral de Cristo Rey puede referirse a: Catedral de Cristo Rey (Gaborone) en Botsuana; Catedral de Cristo Rey (Belo Horizonte) en Brasil; Catedral de Cristo Rey (Toledo) en Brasil; Catedral de Cristo Rey (Gitega) en Burundi; Catedral de Cristo Rey (Gaspé) en Canadá; Catedral de Cristo Rey (Atlanta) en Estados Unidos; Catedral de Cristo Rey (Lexington) en Estados Unidos; Catedral de Cristo Rey (Lubbock) en Estados Unidos; Catedral de Cristo Rey (Superior) en Estados Unidos; Catedral de Cristo Rey (Ende) en Indonesia; Catedral de Cristo Rey (Sintang) en Indonesia; Catedral de Cristo Rey (Mullingar) en Irlanda; Catedral de Cristo Rey (Reikiavik) en Islandia; Catedral de Cristo Rey (Niigata) en Japón; Catedral de Cristo Rey (Panevėžys) en Lituania; Catedral de Cristo Rey (Aba) en Nigeria; Catedral de Cristo Rey (Katowice) en Polonia; Catedral de Cristo Rey (Liverpool) en Reino Unido; Concatedral de Cristo Rey (Belgrado) en Serbia; Catedral de Cristo Rey (Johannesburgo) en Sudáfrica; Catedral de Cristo Rey (Nha Trang) en Vietnam; Catedral de Cristo Rey (Ballarat) en Australia; Catedral de Cristo Rey (Grafton) en Australia; Catedral de Cristo Rey (Loikaw) en Birmania; Catedral Basílica…",
+  "enlaces": [
+    "wiki_prueba_041",
+    "wiki_prueba_447",
+    "wiki_prueba_045",
+    "wiki_prueba_415"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Catedral_de_Cristo_Rey. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_041",
+    "wiki_prueba_447",
+    "wiki_prueba_045",
+    "wiki_prueba_415"
+  ]
+}

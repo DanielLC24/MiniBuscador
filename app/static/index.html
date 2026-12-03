@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e35">
+  <title>Mini buscador BUAP</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">B</div>
+    <div>
+      <p class="eyebrow">Proyecto académico</p>
+      <h1>Buscador BUAP</h1>
+    </div>
+    <div class="corpus-status" id="corpus-status">Preparando corpus…</div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro">
+      <p class="eyebrow">Explora el corpus académico</p>
+      <h2>¿Qué tema quieres encontrar?</h2>
+      <p>Busca entre documentos de las facultades y explora sus relaciones.</p>
+    </section>
+
+    <section class="search-card" aria-label="Búsqueda">
+      <form id="search-form">
+        <label for="query">Consulta</label>
+        <div class="search-row">
+          <input id="query" name="q" type="search" placeholder="Ej. comunicación interpersonal" autocomplete="off">
+          <button class="primary-button" type="submit">Buscar</button>
+        </div>
+        <div class="toolbar-row">
+          <label class="filter-label" for="faculty-filter">Facultad</label>
+          <select id="faculty-filter">
+            <option value="">Todas las facultades</option>
+          </select>
+          <div class="view-actions">
+            <button class="quiet-button" type="button" data-panel="metrics-panel">Métricas</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="results-section" aria-live="polite">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Resultados</p>
+          <h2 id="results-heading">Documentos del corpus</h2>
+        </div>
+        <span id="result-count" class="result-count">0</span>
+      </div>
+    <div id="results" class="results-list">
+        <div class="empty-state">
+          <div class="empty-icon" aria-hidden="true">⌕</div>
+          <h3>El corpus aún no está cargado</h3>
+          <p>Cuando incorpores los archivos JSON, aquí aparecerán los documentos encontrados.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="metrics-panel" class="detail-dialog metrics-dialog">
+    <div class="dialog-head"><div><p class="eyebrow">Búsqueda y PageRank</p><h2>Métricas</h2></div><button class="close-button" aria-label="Cerrar">×</button></div>
+    <p class="dialog-note">Indicadores de recuperación de información y rendimiento del sistema.</p>
+    <p id="evaluation-note" class="pending-note">Calculando evaluación…</p>
+    <div class="metric-grid evaluation-grid" id="evaluation-cards"></div>
+    <p class="dialog-note">Precisión = relevantes recuperados / recuperados. Precisión@R = relevantes en los primeros R resultados / R, donde R es el total de relevantes identificados. Recall = relevantes recuperados / relevantes identificados. F1 es la media armónica de precisión y Recall. Colección recuperada = recuperados / documentos candidatos tras el filtro. MAP considera el orden completo.</p>
+    <section class="curve-wrap"><h3 id="recall-chart-title">Precisión y Recall</h3><svg id="recall-chart" viewBox="0 0 640 280" role="img" aria-label="Gráfica de precisión y recall"></svg></section>
+  </dialog>
+
+  <dialog id="document-panel" class="detail-dialog document-dialog">
+    <div class="dialog-head"><div><p class="eyebrow">Documento del corpus</p><h2 id="document-title">Lectura</h2></div><button class="close-button" aria-label="Cerrar">×</button></div>
+    <p id="document-meta" class="document-meta"></p>
+    <div id="document-keywords" class="document-keywords"></div>
+    <article id="document-text" class="document-text"></article>
+  </dialog>
+
+  <script src="/static/app.js?v=20261203-3" defer></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_025",
+  "titulo": "Aizumi (Tokushima)",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "aizumi",
+    "tokushima"
+  ],
+  "texto": "Aizumi (藍住町, Aizumi-chō?) es un pueblo localizado en la prefectura de Tokushima, Japón. En junio de 2019 tenía una población estimada de 35.054 habitantes y una densidad de población de 2.155 personas por km². Su área total es de 16,27 km².",
+  "enlaces": [
+    "wiki_prueba_440",
+    "wiki_prueba_340",
+    "wiki_prueba_287"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Aizumi_(Tokushima). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_440",
+    "wiki_prueba_340",
+    "wiki_prueba_287"
+  ]
+}

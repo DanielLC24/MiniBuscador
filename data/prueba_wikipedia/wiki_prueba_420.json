@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_420",
+  "titulo": "Peste pulmonar",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "peste",
+    "pulmonar"
+  ],
+  "texto": "La peste pulmonar o peste neumónica es una de las formas en que se presenta la enfermedad llamada peste, provocando afectación grave de los pulmones. Puede ocurrir de manera separada, o asociada a otras formas de la enfermedad, como la peste bubónica y la peste septicémica. Es una infección provocada por la bacteria Yersinia pestis, una bacteria zoonótica que suele encontrarse en pequeños mamíferos y en las pulgas que los parasitan.​",
+  "enlaces": [
+    "wiki_prueba_136",
+    "wiki_prueba_017",
+    "wiki_prueba_244",
+    "wiki_prueba_295"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Peste_pulmonar. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_136",
+    "wiki_prueba_017",
+    "wiki_prueba_244",
+    "wiki_prueba_295"
+  ]
+}

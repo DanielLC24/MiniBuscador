@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_232",
+  "titulo": "Literatura nicaragüense",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "literatura",
+    "nicaragüense"
+  ],
+  "texto": "La literatura nicaragüense comprende toda aquella expresión artística, escrita o hablada, elaborada en Nicaragua. La literatura nicaragüense se encuentra en constante crecimiento, y se remonta desde antes de la llegada de los españoles a América, pasando por distintas generaciones de escritores y poetas que ha sumado aportes importantes al resto de la literatura hispanoamericana. Sus registros culturales van desde Rubén Darío, pasando por los poetas Pablo Antonio Cuadra, José Coronel Urtecho, Manolo Cuadra, Joaquín Pasos, Ernesto Cardenal, Ernesto Mejía Sánchez y Carlos Martínez Rivas, y entre los narradores más destacados se encuentran Lizando Chávez Alfaro, Sergio Ramírez, Rosario Aguilar y Gioconda Belli.",
+  "enlaces": [
+    "wiki_prueba_026",
+    "wiki_prueba_217",
+    "wiki_prueba_487",
+    "wiki_prueba_099"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Literatura_nicarag%C3%BCense. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_026",
+    "wiki_prueba_217",
+    "wiki_prueba_487",
+    "wiki_prueba_099"
+  ]
+}

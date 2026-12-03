@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_269",
+  "titulo": "Axel Wahlberg",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "axel",
+    "wahlberg"
+  ],
+  "texto": "Axel Wahlberg fue un deportista sueco que compitió en esgrima, especialista en la modalidad de espada. Ganó una medalla de bronce en el Campeonato Mundial de Esgrima de 1961 en la prueba por equipos.​",
+  "enlaces": [
+    "wiki_prueba_296",
+    "wiki_prueba_195"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Axel_Wahlberg. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_296",
+    "wiki_prueba_195"
+  ]
+}

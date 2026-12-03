@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_300",
+  "titulo": "Harold Guskin",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "harold",
+    "guskin"
+  ],
+  "texto": "Harold Saul Guskin (Nueva York, 25 de mayo de 1941-Nueva Jersey, 10 de mayo de 2018) fue un actor y profesor de actuación estadounidense, reconocido por haber sido maestro de Glenn Close, James Gandolfini y Gabriel Macht.​​",
+  "enlaces": [
+    "wiki_prueba_354",
+    "wiki_prueba_016"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Harold_Guskin. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_354",
+    "wiki_prueba_016"
+  ]
+}

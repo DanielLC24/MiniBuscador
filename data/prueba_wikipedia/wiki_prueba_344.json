@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_344",
+  "titulo": "Fiestas de San Antón de Arquillos",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fiestas",
+    "san",
+    "antón",
+    "arquillos"
+  ],
+  "texto": "Las fiestas de San Antón de Arquillos son las fiestas patronales que el municipio de Arquillos (Jaén, España) dedica a san Antonio Abad del 16 al 18 de enero. Incluyen la renovación de un voto colectivo de ayuno y abstinencia, la hoguera, la procesión del santo y la figura del Pelotero, un personaje que persigue a los vecinos con una alpargata y del que no consta presencia en ninguna otra de las Nuevas Poblaciones de Sierra Morena.​ Desde 2024 están declaradas Fiesta de Interés Turístico de Andalucía.​",
+  "enlaces": [
+    "wiki_prueba_149",
+    "wiki_prueba_096"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fiestas_de_San_Ant%C3%B3n_de_Arquillos. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_149",
+    "wiki_prueba_096"
+  ]
+}

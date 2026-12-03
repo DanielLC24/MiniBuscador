@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_180",
+  "titulo": "Pabellón (arquitectura)",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "pabellón",
+    "arquitectura"
+  ],
+  "texto": "Un pabellón (pavilion en inglés y pavillon en francés) proviene del francés antiguo paveillun (siglo XII), y del latín papilio (mariposa = papillon en francés). Se designaba así a la tienda de campaña del señor. La analogía con el insecto vendría del aspecto suntuoso de las tiendas medievales. De ahí el concepto de una estructura ligera pero agradable creada sobre un espacio abierto y con una función secundaria.",
+  "enlaces": [
+    "wiki_prueba_292",
+    "wiki_prueba_283",
+    "wiki_prueba_206"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Pabell%C3%B3n_(arquitectura). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_292",
+    "wiki_prueba_283",
+    "wiki_prueba_206"
+  ]
+}

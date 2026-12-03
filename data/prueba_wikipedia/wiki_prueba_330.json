@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_330",
+  "titulo": "Jesús Soler",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "jesús",
+    "soler"
+  ],
+  "texto": "Jesús Miguel Soler Rodríguez (Monzón, Huesca, 1955) pintor español. Entre otros méritos, Soler tiene el premio Nacional de las Artes Alfonso IV, miembro de la Academia de Artes y Letras de Portugal, del Instituto Preste Joao de Etiopía, de la Academia Portuguesa Ex-Libris y doctor honoris causa de Bellas Artes por la Universidad de São Paulo.",
+  "enlaces": [
+    "wiki_prueba_446",
+    "wiki_prueba_267",
+    "wiki_prueba_116",
+    "wiki_prueba_401"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Jes%C3%BAs_Soler. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_446",
+    "wiki_prueba_267",
+    "wiki_prueba_116",
+    "wiki_prueba_401"
+  ]
+}

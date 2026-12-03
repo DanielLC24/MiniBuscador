@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_389",
+  "titulo": "Tarnabod",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "tarnabod"
+  ],
+  "texto": "Tarnabod es un pueblo en el distrito de Heves, en el condado de Heves, Hungría.​",
+  "enlaces": [
+    "wiki_prueba_089",
+    "wiki_prueba_045",
+    "wiki_prueba_015",
+    "wiki_prueba_147"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Tarnabod. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_089",
+    "wiki_prueba_045",
+    "wiki_prueba_015",
+    "wiki_prueba_147"
+  ]
+}

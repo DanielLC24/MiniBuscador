@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_091",
+  "titulo": "Cancelos (Taramundi)",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cancelos",
+    "taramundi"
+  ],
+  "texto": "Cancelos​ es una aldea de la parroquia de Taramundi, concejo de Taramundi, en la comarca del Eo-Navia, Principado de Asturias, España.​",
+  "enlaces": [
+    "wiki_prueba_311",
+    "wiki_prueba_129"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cancelos_(Taramundi). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_311",
+    "wiki_prueba_129"
+  ]
+}

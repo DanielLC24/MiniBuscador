@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_187",
+  "titulo": "Pobeda Plovdiv",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "pobeda",
+    "plovdiv"
+  ],
+  "texto": "El Sporten Klub Pobeda Plovdiv fue un club de fútbol búlgaro de la ciudad de Plovdiv, que alguna vez supo jugaron en las primeras ediciones del campeonato de fútbol búlgaro, en sus primeras ediciones. Sin embargo, desapareció en 1928, al fusionarse dentro del Trakijska Slava Plovdiv, quien cambió su nombre por el de Levski Plovdiv.",
+  "enlaces": [
+    "wiki_prueba_344",
+    "wiki_prueba_312"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Pobeda_Plovdiv. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_344",
+    "wiki_prueba_312"
+  ]
+}

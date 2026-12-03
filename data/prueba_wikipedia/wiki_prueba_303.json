@@ -1,0 +1,29 @@
+{
+  "id": "wiki_prueba_303",
+  "titulo": "Don't Stop 'Til You Get Enough",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "don",
+    "stop",
+    "til",
+    "you",
+    "get",
+    "enough"
+  ],
+  "texto": "«Don't Stop 'Til You Get Enough» (en español: «No pares hasta que tengas suficiente») es una canción del cantante y bailarín estadounidense Michael Jackson publicada como primer sencillo de Off the Wall, su primer álbum con Epic Records, el primer disco en solitario fuera de Motown y el quinto en general.​ Publicada el 10 de julio de 1979, la canción fue escrita y compuesta por el propio cantante a finales de 1978, con la producción de Quincy Jones y el mismo Michael, llegando a ser uno de los temas más exitosos del artista.",
+  "enlaces": [
+    "wiki_prueba_165",
+    "wiki_prueba_436",
+    "wiki_prueba_078",
+    "wiki_prueba_363"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Don%27t_Stop_%27Til_You_Get_Enough. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_165",
+    "wiki_prueba_436",
+    "wiki_prueba_078",
+    "wiki_prueba_363"
+  ]
+}

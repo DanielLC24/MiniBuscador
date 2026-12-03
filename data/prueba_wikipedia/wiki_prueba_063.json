@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_063",
+  "titulo": "Carretera de Saladino",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "carretera",
+    "saladino"
+  ],
+  "texto": "La carretera de Saladino (también conocida como la autopista de Saladino) es la principal carretera de la Franja de Gaza y se extiende a lo largo de 45 kilómetros, abarcando toda la longitud de la Franja desde el Paso de Rafah al sur hasta el Paso de Erez al norte.​ La carretera recibe el nombre de Saladino, un famoso general ayubí del siglo XII.​",
+  "enlaces": [
+    "wiki_prueba_413",
+    "wiki_prueba_373",
+    "wiki_prueba_020"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Carretera_de_Saladino. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_413",
+    "wiki_prueba_373",
+    "wiki_prueba_020"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_234",
+  "titulo": "Rix (Nièvre)",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "rix",
+    "nièvre"
+  ],
+  "texto": "Rix es una población y comuna francesa, situada en la región de Borgoña, departamento de Nièvre, en el distrito de Clamecy y cantón de Clamecy.",
+  "enlaces": [
+    "wiki_prueba_470",
+    "wiki_prueba_235",
+    "wiki_prueba_279",
+    "wiki_prueba_006"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Rix_(Ni%C3%A8vre). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_470",
+    "wiki_prueba_235",
+    "wiki_prueba_279",
+    "wiki_prueba_006"
+  ]
+}

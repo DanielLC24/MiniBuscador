@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_391",
+  "titulo": "Rafaela Spanoudaki-Chatziriga",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "rafaela",
+    "spanoudaki-chatziriga"
+  ],
+  "texto": "Rafaela Spanoudaki-Chatziriga (Rodas, 7 de junio de 1994) es una velocista griega especializada en las categorías de 60, 100 y 200 metros lisos.​ Ha sido campeona de Grecia en las modalidades de 60 metros (2016, 2018 y 2019) y 100 metros (2018 y 2019).",
+  "enlaces": [
+    "wiki_prueba_203",
+    "wiki_prueba_292",
+    "wiki_prueba_136",
+    "wiki_prueba_035"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Rafaela_Spanoudaki-Chatziriga. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_203",
+    "wiki_prueba_292",
+    "wiki_prueba_136",
+    "wiki_prueba_035"
+  ]
+}

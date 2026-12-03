@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_119",
+  "titulo": "Riverside (Maryland)",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "riverside",
+    "maryland"
+  ],
+  "texto": "Riverside es un lugar designado por el censo ubicado en el condado de Harford en el estado estadounidense de Maryland. En el año 2010 tenía una población de 6425 habitantes y una densidad poblacional de 1.036,29 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_123",
+    "wiki_prueba_046",
+    "wiki_prueba_010",
+    "wiki_prueba_414"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Riverside_(Maryland). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_123",
+    "wiki_prueba_046",
+    "wiki_prueba_010",
+    "wiki_prueba_414"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_009",
+  "titulo": "Charles-Henri Sanson",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "charles-henri",
+    "sanson"
+  ],
+  "texto": "Charles-Henri Sanson (15 de febrero de 1739 – 4 de julio de 1806) fue un verdugo francés durante el reinado de Luis XVI. Administró la pena de muerte en la ciudad de París durante cuarenta años, ejecutando a cerca de 3000 personas, entre ellas al propio rey.​",
+  "enlaces": [
+    "wiki_prueba_049",
+    "wiki_prueba_421"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Charles-Henri_Sanson. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_049",
+    "wiki_prueba_421"
+  ]
+}

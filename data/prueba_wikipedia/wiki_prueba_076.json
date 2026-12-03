@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_076",
+  "titulo": "Marvin Senaya",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "marvin",
+    "senaya"
+  ],
+  "texto": "Marvin Senaya (Saint-Louis, 28 de enero de 2001) es un futbolista ghanés. Juega de defensa en el A. J. Auxerre de la Ligue 1 y la selección de fútbol de Ghana. Es hijo del exfutbolista togoleño Yao Mawuko Sènaya.​",
+  "enlaces": [
+    "wiki_prueba_356",
+    "wiki_prueba_075"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Marvin_Senaya. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_356",
+    "wiki_prueba_075"
+  ]
+}

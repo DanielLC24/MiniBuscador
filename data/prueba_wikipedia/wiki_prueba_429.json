@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_429",
+  "titulo": "Wired (álbum)",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "wired",
+    "álbum"
+  ],
+  "texto": "Wired es el segundo álbum de estudio del guitarrista británico Jeff Beck, publicado por Epic Records en 1976. Este álbum instrumental alcanzó la posición n.º 16 en la lista Billboard 200 y logró la certificación de disco de platino por la RIAA.​​",
+  "enlaces": [
+    "wiki_prueba_142",
+    "wiki_prueba_340",
+    "wiki_prueba_053",
+    "wiki_prueba_334"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Wired_(%C3%A1lbum). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_142",
+    "wiki_prueba_340",
+    "wiki_prueba_053",
+    "wiki_prueba_334"
+  ]
+}

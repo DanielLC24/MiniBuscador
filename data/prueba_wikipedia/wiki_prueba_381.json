@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_381",
+  "titulo": "Alemania en los Juegos Olímpicos",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "alemania",
+    "los",
+    "juegos",
+    "olímpicos"
+  ],
+  "texto": "Alemania en los Juegos Olímpicos está representada por la Confederación Deportiva Olímpica Alemana, miembro del Comité Olímpico Internacional desde el año 1895.​ Antes de la Reunificación en 1990, los deportistas alemanes compitieron bajo diferentes códigos olímpicos: de 1896 a 1952 como Alemania (GER), de 1956 a 1964 como Equipo Alemán Unificado (EUA) y de 1968 a 1988 bajo las denominaciones de Alemania Occidental (FRG) y Alemania Oriental (GDR), correspondientes a los dos países soberanos de ese entonces. Ha participado en 18 ediciones de los Juegos Olímpicos de Verano, su primera presencia tuvo lugar en Atenas 1896. El país ha obtenido un total de 685 medallas en las ediciones de verano: 213 de oro, 218 de plata y 254 de bronce.​ En los Juegos Olímpicos de Invierno ha estado presente en 14 ediciones, siendo Sankt-Moritz 1928 su primera aparición en estos Juegos. El país ha conseguido un total de 293 medallas en las ediciones de invierno: 113 de oro, 107 de plata y 73 de bronce.​ Este país fue anfitrión de los Juegos Olímpicos de Verano en dos ocasiones: Berlín 1936 y Múnich 1972 (esta última vez como Alemania Occidental), y de los Juegos Olímpicos de Invierno una vez: Garmisch-Partenkirchen…",
+  "enlaces": [
+    "wiki_prueba_359",
+    "wiki_prueba_231",
+    "wiki_prueba_135"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Alemania_en_los_Juegos_Ol%C3%ADmpicos. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_359",
+    "wiki_prueba_231",
+    "wiki_prueba_135"
+  ]
+}

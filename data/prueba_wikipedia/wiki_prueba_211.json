@@ -1,0 +1,29 @@
+{
+  "id": "wiki_prueba_211",
+  "titulo": "Unión de Santa Catalina de Siena de las Misioneras de las Escuelas",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "unión",
+    "santa",
+    "catalina",
+    "siena",
+    "las",
+    "misioneras"
+  ],
+  "texto": "La Unión de Santa Catalina de Siena de las Misioneras de las Escuelas (en italiano: Unione di Santa Caterina da Siena delle missionarie della scuola) es una congregación religiosa católica femenina, de vida apostólica y de derecho pontificio, fundada por la religiosa italiana Luigia Tincani, en Roma, en 1917. A las religiosas de este instituto se les conoce como misioneras de las escuelas y posponen a sus nombres las siglas M.d.S.​",
+  "enlaces": [
+    "wiki_prueba_021",
+    "wiki_prueba_196",
+    "wiki_prueba_471",
+    "wiki_prueba_332"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Uni%C3%B3n_de_Santa_Catalina_de_Siena_de_las_Misioneras_de_las_Escuelas. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_021",
+    "wiki_prueba_196",
+    "wiki_prueba_471",
+    "wiki_prueba_332"
+  ]
+}

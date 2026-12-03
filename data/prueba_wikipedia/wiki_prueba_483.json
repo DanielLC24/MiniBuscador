@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_483",
+  "titulo": "Shannon Hills (Arkansas)",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "shannon",
+    "hills",
+    "arkansas"
+  ],
+  "texto": "Shannon Hills es una ciudad ubicada en el condado de Saline en el estado estadounidense de Arkansas. En el Censo de 2010 tenía una población de 3143 habitantes y una densidad poblacional de 542,23 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_481",
+    "wiki_prueba_326",
+    "wiki_prueba_406",
+    "wiki_prueba_461"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Shannon_Hills_(Arkansas). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_481",
+    "wiki_prueba_326",
+    "wiki_prueba_406",
+    "wiki_prueba_461"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_163",
+  "titulo": "Recabita",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "recabita"
+  ],
+  "texto": "Los recabitas o rekabitas eran un clan nómada fundado en tiempos del rey Jehú por Jonadab, hijo de Recab (o Rekab), cuya historia se cuenta en el libro de Jeremías.​ Según la narración bíblica los miembros de este clan se enfrentaron a los adoradores de Baal en la época del profeta Eliseo.​ Se caracterizaban por oponerse al sedentarismo de los agricultores, porque lo asociaban con la corrupción de la vida religiosa.​",
+  "enlaces": [
+    "wiki_prueba_214",
+    "wiki_prueba_345",
+    "wiki_prueba_310",
+    "wiki_prueba_176"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Recabita. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_214",
+    "wiki_prueba_345",
+    "wiki_prueba_310",
+    "wiki_prueba_176"
+  ]
+}

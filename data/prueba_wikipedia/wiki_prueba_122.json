@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_122",
+  "titulo": "Pantadenia adenanthera",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "pantadenia",
+    "adenanthera"
+  ],
+  "texto": "Pantadenia es un género monotípico perteneciente a la familia de las euforbiáceas. Su única especie: Pantadenia adenanthera es originaria del sudeste de Asia.​​",
+  "enlaces": [
+    "wiki_prueba_379",
+    "wiki_prueba_458"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Pantadenia_adenanthera. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_379",
+    "wiki_prueba_458"
+  ]
+}

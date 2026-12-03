@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_360",
+  "titulo": "La mordaza de la chismosa",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "mordaza",
+    "chismosa"
+  ],
+  "texto": "La mordaza de la chismosa (1994) es una novela de suspenso de la escritora inglesa Minette Walters. Es su tercera novela y ganó en 1994 el premio CWA Daga de Oro.",
+  "enlaces": [
+    "wiki_prueba_323",
+    "wiki_prueba_115",
+    "wiki_prueba_355"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/La_mordaza_de_la_chismosa. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_323",
+    "wiki_prueba_115",
+    "wiki_prueba_355"
+  ]
+}

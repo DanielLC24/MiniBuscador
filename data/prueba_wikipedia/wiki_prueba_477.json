@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_477",
+  "titulo": "Eva Röse",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "eva",
+    "röse"
+  ],
+  "texto": "Eva Röse (Vårberg, 16 de octubre de 1973) es una actriz y presentadora de televisión sueca. Es conocida internacionalmente por su papel como la siniestra androide Niska en la primera temporada de la serie de televisión de ciencia ficción Real Humans. Fue nombrada Embajadores de buena voluntad de Unicef en 2007.​",
+  "enlaces": [
+    "wiki_prueba_247",
+    "wiki_prueba_375",
+    "wiki_prueba_273",
+    "wiki_prueba_024"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Eva_R%C3%B6se. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_247",
+    "wiki_prueba_375",
+    "wiki_prueba_273",
+    "wiki_prueba_024"
+  ]
+}

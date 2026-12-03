@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_130",
+  "titulo": "Rick Sollo",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "rick",
+    "sollo"
+  ],
+  "texto": "Geraldo Antônio de Carvalho (Monte do Carmo, Goiás, 5 de diciembre de 1966 – Urubici, Santa Catarina, 21 de septiembre de 2026), más conocido como Rick Sollo o simplemente Rick, fue un cantante, compositor y productor brasileño de música sertaneja. Formó el dúo Rick & Renner junto al cantante Renner Reis, y sus exitosas composiciones fueron grabadas por diversos artistas del género sertanejo. Al formar el dúo, se destacó como uno de los pocos intérpretes negros en la música sertaneja moderna y como uno de los nombres más importantes en la historia del género.​ Sollo fue reportado como desaparecido luego de que un helicóptero que transportaba a cinco personas se estrellara cerca de Urubici, Brasil. Su muerte fue confirmada el 22 de septiembre de 2026.​​",
+  "enlaces": [
+    "wiki_prueba_133",
+    "wiki_prueba_321",
+    "wiki_prueba_235"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Rick_Sollo. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_133",
+    "wiki_prueba_321",
+    "wiki_prueba_235"
+  ]
+}

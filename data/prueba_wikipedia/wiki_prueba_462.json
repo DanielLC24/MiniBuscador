@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_462",
+  "titulo": "JTG Daugherty Racing",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "jtg",
+    "daugherty",
+    "racing"
+  ],
+  "texto": "JTG Daugherty Racing (anteriormente ST Motorsports y JTG Racing ) es un equipo de carreras de autos stock profesional estadounidense que actualmente compite en la NASCAR Cup Series. El equipo es propiedad del exejecutivo de publicidad Tad Geschickter y su esposa Jodi, junto con el actual analista de NBC Sports y Brad Daugherty. El equipo anteriormente tenía alianzas con Wood Brothers Racing, Michael Waltrip Racing y Richard Childress Racing. El equipo actualmente tiene una alianza técnica con Hendrick Motorsports.​​ JTG Daugherty actualmente tiene dos Chevrolet Camaro ZL1 1LE equipos a tiempo completo: el n.º 37 para Ryan Preece y el N.º 47 para Ricky Stenhouse Jr.",
+  "enlaces": [
+    "wiki_prueba_426",
+    "wiki_prueba_331",
+    "wiki_prueba_012",
+    "wiki_prueba_296"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/JTG_Daugherty_Racing. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_426",
+    "wiki_prueba_331",
+    "wiki_prueba_012",
+    "wiki_prueba_296"
+  ]
+}

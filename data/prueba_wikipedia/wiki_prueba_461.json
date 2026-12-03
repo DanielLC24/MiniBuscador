@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_461",
+  "titulo": "Vulpes chama",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "vulpes",
+    "chama"
+  ],
+  "texto": "El zorro del Cabo (Vulpes chama) es un pequeño mamífero carnívoro de la familia de los cánidos. Tiene un pelaje negro o gris plateado, con los flancos y la zona inferior de color amarillo claro. La punta de su cola es siempre negra. Esta especie tiende a medir entre 45 y 61 cm de largo, sin incluir la cola, que mide entre 30 y 40 cm; y de 28 a 33 cm de alto hasta la cruz. Suele pesar entre 3,6 y 5 kg.",
+  "enlaces": [
+    "wiki_prueba_336",
+    "wiki_prueba_249",
+    "wiki_prueba_347"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Vulpes_chama. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_336",
+    "wiki_prueba_249",
+    "wiki_prueba_347"
+  ]
+}

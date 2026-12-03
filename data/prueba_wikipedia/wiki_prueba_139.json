@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_139",
+  "titulo": "The Shade of Poison Trees",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "the",
+    "shade",
+    "poison",
+    "trees"
+  ],
+  "texto": "The Shade of Poison Trees es el quinto álbum grabado por la banda Dashboard Confessional. El álbum en su totalidad fue publicado en la página MySpace de la banda, el 28 de septiembre de 2007, y fue publicado el 2 de octubre de 2007, por Vagrant Records. Este álbum fue muy mantenida en secreto, sin noticias de su desarrollo. El anuncio oficial de Vagrant, fue publicado el 16 de agosto de 2007. Contó con el productor Don Gilmore, quien también tiene el crédito para la producción de los álbumes anteriores de Dashboard Confessional, Dusk and Summer The Shade of Poison Trees ha vuelto al sonido acústico por el que Carrabba fue previamente conocido. El disco viene un poco más de un año después de la grabación de Dusk and Summer.",
+  "enlaces": [
+    "wiki_prueba_319",
+    "wiki_prueba_071"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/The_Shade_of_Poison_Trees. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_319",
+    "wiki_prueba_071"
+  ]
+}

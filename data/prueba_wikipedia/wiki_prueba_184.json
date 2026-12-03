@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_184",
+  "titulo": "Live at Wembley '78",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "live",
+    "wembley"
+  ],
+  "texto": "Live at Wembley '78 es una grabación en vivo del grupo de rock inglés Electric Light Orchestra (ELO). Esta editado, tanto en duración como en lista de canciones, al igual que la versión en VHS/DVD.",
+  "enlaces": [
+    "wiki_prueba_330",
+    "wiki_prueba_103",
+    "wiki_prueba_380",
+    "wiki_prueba_255"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Live_at_Wembley_%2778. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_330",
+    "wiki_prueba_103",
+    "wiki_prueba_380",
+    "wiki_prueba_255"
+  ]
+}

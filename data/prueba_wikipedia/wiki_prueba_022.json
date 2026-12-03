@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_022",
+  "titulo": "Stjepan Bobek",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "stjepan",
+    "bobek"
+  ],
+  "texto": "Stjepan Bobek (pronunciación en croata: /stjêpaːn bǒbek/; Zagreb, Yugoslavia, 3 de diciembre de 1923 – Belgrado, Serbia, 22 de agosto de 2010)​ fue un futbolista y entrenador serbocroata que jugaba de delantero.​ Era reconocido por su técnica y su alta capacidad goleadora por lo que es habitualmente reconocido como uno de los mejores jugadores de la antigua Yugoslavia. Es según los portales expertos en estadísticas históricas de Rec.Sport.Soccer Statistics Foundation y Federación Internacional de Historia y Estadística de Fútbol (IFFHS) como el quinto máximo goleador en los campeonatos de Primera División de Europa, con 403 goles —mismo registro a nivel mundial.​ Los datos son reconocidos por la UEFA y la FIFA.​​​​ En 1995 fue proclamado el mejor futbolista de todos los tiempos del Fudbalski klub Partizan (es. Fútbol Club Partizán), club en el que logró sus mayores éxitos y registros. A nivel internacional es el máximo goleador de todos los tiempos del equipo nacional de Yugoslavia, con el que anotó 38 goles en 63 apariciones entre 1946 y 1956, y con los que ganó dos medallas de plata en los Juegos Olímpicos de Londres 1948 y Helsinki 1952, y con los que disputó dos Copas del Mundo…",
+  "enlaces": [
+    "wiki_prueba_095",
+    "wiki_prueba_305"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Stjepan_Bobek. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_095",
+    "wiki_prueba_305"
+  ]
+}

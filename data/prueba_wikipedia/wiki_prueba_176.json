@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_176",
+  "titulo": "The Web of Fear",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "the",
+    "web",
+    "fear"
+  ],
+  "texto": "The Web of Fear (La red del miedo) es el quinto serial de la quinta temporada de la serie británica de ciencia ficción Doctor Who, emitida originalmente en seis episodios semanales del 3 de febrero al 9 de marzo de 1968. Este serial, que marca el regreso del yeti, la Gran Inteligencia y el Profesor Edward Travers, es la secuela de The Abominable Snowmen. Marca la primera aparición del Coronel Alistair Lethbridge-Stewart, después conocido como el Brigadier, y es un precursor de los numerosos seriales posteriores con la organización UNIT.",
+  "enlaces": [
+    "wiki_prueba_375",
+    "wiki_prueba_392",
+    "wiki_prueba_010"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/The_Web_of_Fear. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_375",
+    "wiki_prueba_392",
+    "wiki_prueba_010"
+  ]
+}

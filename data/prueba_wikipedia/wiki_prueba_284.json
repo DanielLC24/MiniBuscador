@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_284",
+  "titulo": "Yanerit Morgan",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "yanerit",
+    "morgan"
+  ],
+  "texto": "Yanerit Cristina Morgan Sotomayor (Veracruz, 17 de enero de 1963) es una diplomática y académica mexicana. Actualmente es Jefa de Cancillería de la Embajada de México ante el Reino Unido e Irlanda del Norte. En 2020 y 2021 fungió como Secretaria Ejecutiva de México del Foro Generación Igualdad. En 2018 fue Jefa de Gabinete Adjunta de la Presidenta del 73° Periodo de Sesiones de la Asamblea General de las Naciones Unidas,​ cuya apertura del periodo ordinario fue el 18 de septiembre de 2018.​ Previamente se desempeñó como embajadora de México en Ecuador, desde noviembre de 2017 hasta agosto de 2018. Miembro del Servicio Exterior Mexicano (SEM) desde el 1 de abril de 1991.",
+  "enlaces": [
+    "wiki_prueba_283",
+    "wiki_prueba_431",
+    "wiki_prueba_108",
+    "wiki_prueba_257"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Yanerit_Morgan. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_283",
+    "wiki_prueba_431",
+    "wiki_prueba_108",
+    "wiki_prueba_257"
+  ]
+}

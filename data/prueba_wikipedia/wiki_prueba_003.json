@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_003",
+  "titulo": "Ada Boni",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ada",
+    "boni"
+  ],
+  "texto": "Ada Boni, de soltera Giaquinto, (Roma, 11 de octubre de 1881 - 2 de mayo de 1973) fue una chef, editora de revistas, escritora gastronómica y autora de libros italiana. Su libro más famoso, Il talismano della felicità ( El talismán de la felicidad), publicado en 1928, está considerado uno de los libros de cocina italianos clásicos y sigue siendo muy popular.",
+  "enlaces": [
+    "wiki_prueba_459",
+    "wiki_prueba_306"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ada_Boni. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_459",
+    "wiki_prueba_306"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_247",
+  "titulo": "Chrosno (Łódź)",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "chrosno",
+    "łódź"
+  ],
+  "texto": "Chrosno [pronunciación en polaco: /ˈxrɔsnɔ/] es un pueblo en el distrito administrativo de Gmina Łanięta, dentro del Distrito de Kutno, Voivodato de Łódź, en el centro de Polonia.​ Se encuentra aproximadamente 6 kilómetros al sudeste de Łanięta, 9 kilómetros al noroeste de Kutno, y 59 kilómetros al norte de la capital regional, Łódź.",
+  "enlaces": [
+    "wiki_prueba_219",
+    "wiki_prueba_425",
+    "wiki_prueba_319"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Chrosno_(%C5%81%C3%B3d%C5%BA). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_219",
+    "wiki_prueba_425",
+    "wiki_prueba_319"
+  ]
+}

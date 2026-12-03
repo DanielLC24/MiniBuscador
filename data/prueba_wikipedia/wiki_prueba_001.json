@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_001",
+  "titulo": "Euler Bentes Monteiro",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "euler",
+    "bentes",
+    "monteiro"
+  ],
+  "texto": "Euler Bentes Monteiro (Río de Janeiro, 15 de enero de 1917-Río de Janeiro, 23 de julio de 2002)​ fue un general brasileño.",
+  "enlaces": [
+    "wiki_prueba_309",
+    "wiki_prueba_259"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Euler_Bentes_Monteiro. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_309",
+    "wiki_prueba_259"
+  ]
+}

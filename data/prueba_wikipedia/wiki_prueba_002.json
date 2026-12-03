@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_002",
+  "titulo": "Cousinia grantii",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cousinia",
+    "grantii"
+  ],
+  "texto": "Cousinia grantii es una especie de planta vascular del género Cousinia, perteneciente a la familia Asteraceae.​",
+  "enlaces": [
+    "wiki_prueba_186",
+    "wiki_prueba_066",
+    "wiki_prueba_088"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cousinia_grantii. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_186",
+    "wiki_prueba_066",
+    "wiki_prueba_088"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_246",
+  "titulo": "Nora Achahbar",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "nora",
+    "achahbar"
+  ],
+  "texto": "Nora Achahbar (Sidi Slimane; 21 de junio de 1982) es una jurista, jueza y política neerlandesa de origen marroquí miembro del partido Nuevo Contrato Social (NSC). Se desempeñó como secretaria de estado de Beneficios y Aduanas en el Gabinete Schoof entre julio y noviembre de 2024.",
+  "enlaces": [
+    "wiki_prueba_477",
+    "wiki_prueba_450"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Nora_Achahbar. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_477",
+    "wiki_prueba_450"
+  ]
+}

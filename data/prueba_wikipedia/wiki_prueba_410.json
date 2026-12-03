@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_410",
+  "titulo": "Premonition (álbum de Tony MacAlpine)",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "premonition",
+    "álbum",
+    "tony",
+    "macalpine"
+  ],
+  "texto": "Premonition es el sexto álbum de estudio del guitarrista estadounidense Tony MacAlpine, publicado en 1994 a través de Shrapnel Records.",
+  "enlaces": [
+    "wiki_prueba_001",
+    "wiki_prueba_136",
+    "wiki_prueba_201",
+    "wiki_prueba_134"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Premonition_(%C3%A1lbum_de_Tony_MacAlpine). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_001",
+    "wiki_prueba_136",
+    "wiki_prueba_201",
+    "wiki_prueba_134"
+  ]
+}

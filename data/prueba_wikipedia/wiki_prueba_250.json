@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_250",
+  "titulo": "Charidotis terenosensis",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "charidotis",
+    "terenosensis"
+  ],
+  "texto": "Charidotis terenosensis es un coleóptero de la familia Chrysomelidae. Fue descrita científicamente en 2002 por Buzzi.​",
+  "enlaces": [
+    "wiki_prueba_416",
+    "wiki_prueba_236"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Charidotis_terenosensis. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_416",
+    "wiki_prueba_236"
+  ]
+}

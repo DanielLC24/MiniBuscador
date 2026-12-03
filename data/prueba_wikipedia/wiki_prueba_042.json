@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_042",
+  "titulo": "Elecciones locales de Bogotá de 2015",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "elecciones",
+    "locales",
+    "bogotá",
+    "2015"
+  ],
+  "texto": "Las elecciones locales de Bogotá de 2015 se llevaron a cabo el 25 de octubre de 2015 en la ciudad de Bogotá, donde fueron elegidos los siguientes cargos: Alcalde Mayor. Los 45 miembros del Concejo Distrital. Los miembros de las Juntas Administradoras Locales de las 20 localidades de la ciudad (entre 7 y 13 por localidad, según su población).",
+  "enlaces": [
+    "wiki_prueba_486",
+    "wiki_prueba_310",
+    "wiki_prueba_107"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Elecciones_locales_de_Bogot%C3%A1_de_2015. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_486",
+    "wiki_prueba_310",
+    "wiki_prueba_107"
+  ]
+}

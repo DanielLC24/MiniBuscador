@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_097",
+  "titulo": "Liga Departamental de Fútbol de Gualeguay",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "liga",
+    "departamental",
+    "fútbol",
+    "gualeguay"
+  ],
+  "texto": "La Liga Departamental de Fútbol de Gualeguay es una liga de fútbol fundada el 12 de febrero de 1942.​",
+  "enlaces": [
+    "wiki_prueba_478",
+    "wiki_prueba_237"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Liga_Departamental_de_F%C3%BAtbol_de_Gualeguay. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_478",
+    "wiki_prueba_237"
+  ]
+}

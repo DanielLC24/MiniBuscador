@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_077",
+  "titulo": "Fuente Anna Seiler",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fuente",
+    "anna",
+    "seiler"
+  ],
+  "texto": "La Fuente Anna Seiler (en alemán: Anna-Seiler-Brunnen)​ es una fuente en Marktgasse en la ciudad vieja de Berna, Suiza. Se trata de una propiedad cultural suiza de importancia nacional y es parte del Patrimonio de la Humanidad declarado por la UNESCO en la ciudad vieja de Berna. La fuente, que se encuentra en el extremo superior de Marktgasse conmemora a la fundadora del primer hospital de Berna. Anna Seiler está representada por una mujer en un vestido azul, vertiendo agua en un plato pequeño. Ella está de pie sobre un pilar traído de la ciudad romana de Aventicum (la moderna Avenches).",
+  "enlaces": [
+    "wiki_prueba_142",
+    "wiki_prueba_041",
+    "wiki_prueba_105",
+    "wiki_prueba_042"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fuente_Anna_Seiler. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_142",
+    "wiki_prueba_041",
+    "wiki_prueba_105",
+    "wiki_prueba_042"
+  ]
+}

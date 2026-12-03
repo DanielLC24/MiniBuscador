@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_266",
+  "titulo": "Davon Jefferson",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "davon",
+    "jefferson"
+  ],
+  "texto": "Jerry Davon Jefferson (Lynwood, California, 3 de noviembre de 1986) es un jugador de baloncesto estadounidense que actualmente forma parte de la plantilla de los Atléticos de San Germán de la BSN.​ Con 2,03 metros de estatura, juega en la posición de ala-pívot.",
+  "enlaces": [
+    "wiki_prueba_294",
+    "wiki_prueba_195",
+    "wiki_prueba_134"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Davon_Jefferson. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_294",
+    "wiki_prueba_195",
+    "wiki_prueba_134"
+  ]
+}

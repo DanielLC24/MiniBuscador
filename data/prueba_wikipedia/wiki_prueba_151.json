@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_151",
+  "titulo": "Canal de Panamá",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "canal",
+    "panamá"
+  ],
+  "texto": "El canal de Panamá​ es un canal de navegación ubicado entre el mar Caribe y el océano Pacífico. Atraviesa el punto más estrecho del istmo de Panamá (82 km).​ Considerado como una de las grandes obras de la ingeniería mundial del siglo XX,​​​​​​​ el canal funciona a través de esclusas en cada extremo que elevan los barcos hasta el lago Gatún, un lago artificial creado para reducir la cantidad de trabajo requerido para la excavación del canal, a 27,5 metros sobre el nivel del mar, para después descenderlos hasta el nivel del océano Pacífico o el Atlántico. Se utiliza un promedio de 200 millones de litros de agua dulce en el paso de un solo barco.​ Antes de su apertura, los pasos naturales utilizados entre los océanos Atlántico y Pacífico eran el estrecho de Magallanes y el cabo de Hornos, ubicados en el extremo austral de Chile.​ Colombia, Francia y más tarde Estados Unidos controlaron el territorio que rodeaba el canal durante su construcción. Francia inició las obras del canal en 1881, pero las detuvo en 1889 por falta de confianza de los inversores debido a problemas de ingeniería y a la elevada tasa de mortalidad de los trabajadores. Estados Unidos se hizo cargo del proyecto en 1904…",
+  "enlaces": [
+    "wiki_prueba_176",
+    "wiki_prueba_234",
+    "wiki_prueba_375"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Canal_de_Panam%C3%A1. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_176",
+    "wiki_prueba_234",
+    "wiki_prueba_375"
+  ]
+}

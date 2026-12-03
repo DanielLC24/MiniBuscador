@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_440",
+  "titulo": "Poder Judicial de la Federación (México)",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "poder",
+    "judicial",
+    "federación",
+    "méxico"
+  ],
+  "texto": "El Poder Judicial de la Federación (PJF) es el conjunto de organismos depositarios de dicha potestad en México, uno de los tres Poderes de la Unión que componen el sistema de gobierno en ese país. Está integrado por la Suprema Corte de Justicia de la Nación (SCJN) —su máximo tribunal—, el Tribunal de Disciplina Judicial, el Órgano de Administración Judicial, el Tribunal Electoral del Poder Judicial de la Federación, los plenos regionales, los tribunales colegiados de circuito y de apelación, y los juzgados de distrito. Sus fundamentos se encuentran en el Título III, Capítulo IV (abarcando catorce artículos) de la Constitución Política de los Estados Unidos Mexicanos y en la «Ley Orgánica del Poder Judicial de la Federación». Los tribunales de los Estados y de la Ciudad de México pueden actuar en auxilio de la Justicia Federal, en los casos previstos por la Carta magna y las leyes. La gestión del Poder Judicial de la Federación, con excepción de la Suprema Corte de Justicia, está a cargo del Órgano de Administración Judicial; en tanto la observancia y normatividad corresponde al Tribunal de Disciplina Judicial. En este poder y su conjunto de órganos se deposita la facultad de impartir…",
+  "enlaces": [
+    "wiki_prueba_009",
+    "wiki_prueba_322",
+    "wiki_prueba_364"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Poder_Judicial_de_la_Federaci%C3%B3n_(M%C3%A9xico). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_009",
+    "wiki_prueba_322",
+    "wiki_prueba_364"
+  ]
+}

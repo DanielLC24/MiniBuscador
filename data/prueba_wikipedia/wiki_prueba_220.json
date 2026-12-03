@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_220",
+  "titulo": "Flaming Gold",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "flaming",
+    "gold"
+  ],
+  "texto": "Oro en llamas es un drama americano de la era pre-code de 1933 dirigida por Ralph Ince y escrita por Malcolm Stuart Boylan y John F. Goodrich. Las estrellas de película son William Boyd, Pat O'Brien, Mae Clarke, Rollo Lloyd y Helen Ware. La película se estrenó el 29 de septiembre de 1933, por RKO Pictures.​​",
+  "enlaces": [
+    "wiki_prueba_017",
+    "wiki_prueba_299",
+    "wiki_prueba_380"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Flaming_Gold. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_017",
+    "wiki_prueba_299",
+    "wiki_prueba_380"
+  ]
+}

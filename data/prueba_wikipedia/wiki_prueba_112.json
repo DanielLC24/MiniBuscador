@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_112",
+  "titulo": "Ejército del Centro (1808)",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ejército",
+    "del",
+    "centro",
+    "1808"
+  ],
+  "texto": "El Ejército del Centro fue una agrupación de los ejércitos españoles formada en 1808, a comienzos de la guerra de la Independencia española. Fue formado por las cuatro divisiones de Andalucía bajo el mando de Castaños, junto con las divisiones de Castilla bajo el mando de Cuesta, las de Extremadura y las de Valencia y Murcia que entraron en Madrid bajo el mando de González Llamas.​ A fecha de 11 de enero de 1809, el Ejército del centro tenía disponible y efectiva a 20 505 tropa y oficiales, de una fuerza total de 30 097 hombres siendo sus mandos el mariscal de campo el duque de Albuquerque (al mando de la Vanguardia); el teniente general el marques de Coupigny, al mando de la 1ª División; el mariscal de campo, el conde de Orgaz, al mando de la 2ª División, y el teniente general Manuel de Lapeña al mando de la Reserva.​",
+  "enlaces": [
+    "wiki_prueba_380",
+    "wiki_prueba_421"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ej%C3%A9rcito_del_Centro_(1808). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_380",
+    "wiki_prueba_421"
+  ]
+}

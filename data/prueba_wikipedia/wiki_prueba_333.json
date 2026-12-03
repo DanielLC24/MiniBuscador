@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_333",
+  "titulo": "DocFetcher",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "docfetcher"
+  ],
+  "texto": "DocFetcher es un programa buscador de escritorio de código abierto que funciona en Microsoft Windows y Linux. Está escrito en Java y tiene una interfaz gráfica de usuario basada en SWT. A diferencia de los motores de búsqueda de escritorio prominentes, como Google Desktop, sólo indexa y busca documentos, y sólo en carpetas que han sido seleccionadas por el usuario.​",
+  "enlaces": [
+    "wiki_prueba_354",
+    "wiki_prueba_242",
+    "wiki_prueba_151"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/DocFetcher. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_354",
+    "wiki_prueba_242",
+    "wiki_prueba_151"
+  ]
+}

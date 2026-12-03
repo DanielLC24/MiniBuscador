@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_487",
+  "titulo": "Sierra Modorra",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "sierra",
+    "modorra"
+  ],
+  "texto": "La Sierra Modorra o sierra de Codos , es una sierra española situada en las comarcas de la Comunidad de Calatayud y Campo de Daroca, en Aragón, entre las serranías propias del sistema Ibérico. Sus montes forman parte del término municipal de Codos, Torralbilla y Langa del Castillo.",
+  "enlaces": [
+    "wiki_prueba_040",
+    "wiki_prueba_192",
+    "wiki_prueba_332",
+    "wiki_prueba_226"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Sierra_Modorra. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_040",
+    "wiki_prueba_192",
+    "wiki_prueba_332",
+    "wiki_prueba_226"
+  ]
+}

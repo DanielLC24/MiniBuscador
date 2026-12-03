@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_376",
+  "titulo": "Élise Turcotte",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "élise",
+    "turcotte"
+  ],
+  "texto": "Élise Turcotte (Sorel-Tracy, Quebec, Canadá; 26 de junio de 1957)​ es una escritora y poeta quebequense.",
+  "enlaces": [
+    "wiki_prueba_152",
+    "wiki_prueba_191",
+    "wiki_prueba_140",
+    "wiki_prueba_396"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/%C3%89lise_Turcotte. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_152",
+    "wiki_prueba_191",
+    "wiki_prueba_140",
+    "wiki_prueba_396"
+  ]
+}

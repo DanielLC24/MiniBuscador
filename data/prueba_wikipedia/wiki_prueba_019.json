@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_019",
+  "titulo": "John Bregar",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "john",
+    "bregar"
+  ],
+  "texto": "John Francis Bregar (North York, Ontario; 1 de marzo de 1985) es un actor y fotógrafo canadiense,​ más conocido por haber interpretado a Dylan Michalchuk en la serie canadiense Degrassi: The Next Generation.​​",
+  "enlaces": [
+    "wiki_prueba_337",
+    "wiki_prueba_191",
+    "wiki_prueba_300"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/John_Bregar. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_337",
+    "wiki_prueba_191",
+    "wiki_prueba_300"
+  ]
+}

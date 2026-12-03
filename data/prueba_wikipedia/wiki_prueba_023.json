@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_023",
+  "titulo": "North Quincy (Metro de Boston)",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "north",
+    "quincy",
+    "metro",
+    "boston"
+  ],
+  "texto": "North Quincy es una estación en la línea Roja del Metro de Boston. La estación se encuentra localizada en East Squantum Street entre Newport Avenue y Hancock Street en Quincy, Massachusetts.​ La estación North Quincy fue inaugurada el 1 de septiembre de 1972. La Autoridad de Transporte de la Bahía de Massachusetts es la encargada por el mantenimiento y administración de la estación.",
+  "enlaces": [
+    "wiki_prueba_042",
+    "wiki_prueba_279",
+    "wiki_prueba_180"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/North_Quincy_(Metro_de_Boston). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_042",
+    "wiki_prueba_279",
+    "wiki_prueba_180"
+  ]
+}

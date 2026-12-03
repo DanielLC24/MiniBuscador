@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_500",
+  "titulo": "Ptychotrema usambarense",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ptychotrema",
+    "usambarense"
+  ],
+  "texto": "Ptychotrema usambarense es una especie de molusco gasterópodo de la familia Streptaxidae en el orden de los Stylommatophora.",
+  "enlaces": [
+    "wiki_prueba_305",
+    "wiki_prueba_380",
+    "wiki_prueba_089",
+    "wiki_prueba_413"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ptychotrema_usambarense. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_305",
+    "wiki_prueba_380",
+    "wiki_prueba_089",
+    "wiki_prueba_413"
+  ]
+}

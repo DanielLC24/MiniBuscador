@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_128",
+  "titulo": "Tarawera",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "tarawera"
+  ],
+  "texto": "El monte Tarawera es un volcán activo al sureste de Rotorua en isla Norte (Te-Ika-a-Maui en idioma maorí) en Nueva Zelanda. Está constituido por tres domos de lava riolítica (Wahanga, Ruawahia y Tarawera) que se formaron a partir de una erupción en torno a 1314. El volcán situado en la región de Bay of Plenty mantiene su actividad ya que su última erupción tuvo lugar durante junio y agosto de 1886 y el flujo de lava creó un desfiladero de 17 km de largo y destruyó el monumento natural de las Terrazas Rosas y Blancas. Se encuadra entre los volcanes del centro volcánico de Okataina que han mantenido actividad hasta 1981.​",
+  "enlaces": [
+    "wiki_prueba_087",
+    "wiki_prueba_031",
+    "wiki_prueba_273"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Tarawera. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_087",
+    "wiki_prueba_031",
+    "wiki_prueba_273"
+  ]
+}

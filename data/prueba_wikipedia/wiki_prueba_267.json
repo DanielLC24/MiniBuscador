@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_267",
+  "titulo": "Orden de la Corona de Wurtemberg",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "orden",
+    "corona",
+    "wurtemberg"
+  ],
+  "texto": "La Orden de la Corona de Württemberg, también conocida como Orden de la Corona württemburguesa fue una orden de caballería de Wurtemberg.​",
+  "enlaces": [
+    "wiki_prueba_053",
+    "wiki_prueba_347"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Orden_de_la_Corona_de_Wurtemberg. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_053",
+    "wiki_prueba_347"
+  ]
+}

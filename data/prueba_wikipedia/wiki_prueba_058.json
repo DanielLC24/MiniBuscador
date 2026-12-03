@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_058",
+  "titulo": "Hancock",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hancock"
+  ],
+  "texto": "Hancock es una película estadounidense de acción y superhéroes de 2008 dirigida por Peter Berg. Producida por Columbia Pictures y distribuida por Sony Pictures, está protagonizada por Will Smith con un reparto que incluye a Charlize Theron y Jason Bateman. La historia gira alrededor de John Hancock (Smith), un superhéroe odiado por la gente por su forma poco ortodoxa de heroísmo, con problemas de alcoholismo y que se encuentra con un experto en relaciones públicas, Ray Embrey (Bateman), quien le ayudará a intentar reconciliarse con la sociedad y a ser el superhéroe que todos esperan. La historia fue escrita originalmente por Vincent Ngo en 1996, y la película permaneció en infierno de desarrollo durante años con varios posibles ayudantes de dirección, incluidos Tony Scott, Michael Mann, Jonathan Mostow y Gabriele Muccino antes de entrar en producción en 2007. Hancock se rodó en Los Ángeles con un presupuesto de 150 millones de dólares. La película fue estrenada el 2 de julio de 2008 en los Estados Unidos y el Reino Unido por Columbia Pictures. Hancock recibió críticas mixtas de los críticos de cine y recaudó $624 386 746 en los cines de todo el mundo.",
+  "enlaces": [
+    "wiki_prueba_103",
+    "wiki_prueba_152",
+    "wiki_prueba_492",
+    "wiki_prueba_179"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Hancock. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_103",
+    "wiki_prueba_152",
+    "wiki_prueba_492",
+    "wiki_prueba_179"
+  ]
+}

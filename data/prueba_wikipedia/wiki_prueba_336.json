@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_336",
+  "titulo": "Estatua de Guillermo el silencioso",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "estatua",
+    "guillermo",
+    "silencioso"
+  ],
+  "texto": "La estatua de Guillermo el silencioso es un monumento de la Universidad de Rutgers en la ciudad de Nuevo Brunswick, en el estado de Nueva Jersey (Estados Unidos). Fue construida en 1928 y está instalada en la sección Voorhees Mall del campus de College Avenue, a lo largo de Seminary Place, una calle en el extremo occidental del Voorhees Mall. Se encuentra cerca de varios edificios académicos, incluida la Escuela de Graduados en Educación de la universidad, Van Dyke Hall y Milledoler Hall. La estatua representa a Guillermo de Orange, uno de los primeros líderes de la revuelta holandesa contra la España de los Habsburgo que condujo a la independencia de los Países Bajos en 1648. Fue donada por Fenton B. Turck para conmemorar la herencia holandesa de la universidad. Turck, con la ayuda de la ejecutiva ferroviaria y exalumna de Rutgers, Leonor F. Loree, organizó la donación anónima a través de la Sociedad Holandesa de Nueva York. La estatua ha seguido siendo parte de la vida estudiantil, ya que el centro comercial Voorhees Mall había sido el lugar de eventos estudiantiles y comunitarios, incluidas ceremonias de graduación, reuniones de motivación, festivales y protestas. Ocasionalmente…",
+  "enlaces": [
+    "wiki_prueba_263",
+    "wiki_prueba_386"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Estatua_de_Guillermo_el_silencioso. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_263",
+    "wiki_prueba_386"
+  ]
+}

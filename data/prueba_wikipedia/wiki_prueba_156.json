@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_156",
+  "titulo": "Fabricación farmacéutica",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fabricación",
+    "farmacéutica"
+  ],
+  "texto": "La fabricación de medicamentos es el proceso de síntesis a escala industrial de medicamentos farmacéuticos como parte de la industria farmacéutica. El proceso de fabricación de medicamentos se puede dividir en una serie de operaciones unitarias, como molienda, granulación, recubrimiento, prensado de tabletas y otros.",
+  "enlaces": [
+    "wiki_prueba_117",
+    "wiki_prueba_022"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fabricaci%C3%B3n_farmac%C3%A9utica. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_117",
+    "wiki_prueba_022"
+  ]
+}

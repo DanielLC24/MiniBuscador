@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_497",
+  "titulo": "Percival Proctor",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "percival",
+    "proctor"
+  ],
+  "texto": "El Percival Proctor fue un avión de comunicaciones y de entrenamiento de radio británico de la Segunda Guerra Mundial. Era un monoplano de ala baja monomotor con acomodo para tres o cuatro ocupantes, dependiendo del modelo.",
+  "enlaces": [
+    "wiki_prueba_220",
+    "wiki_prueba_172"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Percival_Proctor. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_220",
+    "wiki_prueba_172"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_048",
+  "titulo": "Zhang Yan (tenista)",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "zhang",
+    "yan",
+    "tenista"
+  ],
+  "texto": "Zhang Yan (nacido el 25 de julio de 1967​ ) es un jugador de tenis de mesa chino. Ha ganado cinco medallas en tres Juegos Paralímpicos (2004, 2008 y 2012).​",
+  "enlaces": [
+    "wiki_prueba_448",
+    "wiki_prueba_487",
+    "wiki_prueba_270"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Zhang_Yan_(tenista). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_448",
+    "wiki_prueba_487",
+    "wiki_prueba_270"
+  ]
+}

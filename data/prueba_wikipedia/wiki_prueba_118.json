@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_118",
+  "titulo": "Ercilla",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ercilla"
+  ],
+  "texto": "Ercilla es una comuna de la zona sur de Chile, de la provincia de Malleco en la región de la Araucanía. Debe su nombre al español Alonso de Ercilla y Zúñiga, autor de La Araucana. Integra junto a las comunas de Angol, Collipulli, Curacautín, Lonquimay, Los Sauces, Lumaco, Purén, Renaico, Traiguén y Victoria (de la provincia de Malleco); Galvarino, Lautaro, Melipeuco, Perquenco y Vilcún (de la provincia de Cautín); el distrito electoral N.º 22 que elige a cuatro diputados. Así mismo, pertenece a la XI circunscripción senatorial que comprende a la región de La Araucanía que cuenta con cinco escaños en el Senado.​ Dentro de esta comuna se encuentran las localidades de Pailahueque y Pidima. Los principales sectores económicos de la comuna están asociados a la actividad agrícola y forestal. En este sentido, a pesar de que predominan los suelos con capacidad de uso agrícola, la actividad forestal ha ido ganando espacio en los últimos años. Los principales atractivos turísticos de esta comuna son la plaza de la ciudad y el balneario municipal. Estos funcionan en verano, época en que se realizan diversos concursos. Una de las principales características de la ciudad es su legado prehispánico…",
+  "enlaces": [
+    "wiki_prueba_177",
+    "wiki_prueba_146"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ercilla. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_177",
+    "wiki_prueba_146"
+  ]
+}

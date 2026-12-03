@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_480",
+  "titulo": "Eucanthus alutaceus",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "eucanthus",
+    "alutaceus"
+  ],
+  "texto": "Eucanthus alutaceus es una especie de coleóptero de la familia Geotrupidae.",
+  "enlaces": [
+    "wiki_prueba_199",
+    "wiki_prueba_029"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Eucanthus_alutaceus. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_199",
+    "wiki_prueba_029"
+  ]
+}

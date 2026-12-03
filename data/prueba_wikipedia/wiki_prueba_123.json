@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_123",
+  "titulo": "Armando Ayala Anguiano",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "armando",
+    "ayala",
+    "anguiano"
+  ],
+  "texto": "Armando Ayala Anguiano (León,​ Guanajuato, 27 de mayo de 1928-Malinalco, 15 de noviembre de 2013) fue periodista independiente, historiador, editor, empresario y novelista.",
+  "enlaces": [
+    "wiki_prueba_179",
+    "wiki_prueba_087",
+    "wiki_prueba_447",
+    "wiki_prueba_253"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Armando_Ayala_Anguiano. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_179",
+    "wiki_prueba_087",
+    "wiki_prueba_447",
+    "wiki_prueba_253"
+  ]
+}

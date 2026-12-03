@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_272",
+  "titulo": "Línea 183 (Interurbanos Madrid)",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "línea",
+    "183",
+    "interurbanos",
+    "madrid"
+  ],
+  "texto": "La línea 183 de la red de autobuses interurbanos de Madrid une la terminal subterránea de autobuses del intercambiador de plaza de Castilla con Algete pasando por Cobeña.",
+  "enlaces": [
+    "wiki_prueba_233",
+    "wiki_prueba_314",
+    "wiki_prueba_195"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/L%C3%ADnea_183_(Interurbanos_Madrid). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_233",
+    "wiki_prueba_314",
+    "wiki_prueba_195"
+  ]
+}

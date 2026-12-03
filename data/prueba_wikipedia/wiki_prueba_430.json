@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_430",
+  "titulo": "Estrecho de Surigao",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "estrecho",
+    "surigao"
+  ],
+  "texto": "El estrecho de Surigao (en inglés, Surigao Strait) es un estrecho marino, localizado en el archipiélago filipino, que separa las islas de Dinágat, Leyte y Mindanao. Conecta al mar de Bohol con el golfo de Leyte, con el mar de Filipinas.",
+  "enlaces": [
+    "wiki_prueba_352",
+    "wiki_prueba_128"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Estrecho_de_Surigao. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_352",
+    "wiki_prueba_128"
+  ]
+}

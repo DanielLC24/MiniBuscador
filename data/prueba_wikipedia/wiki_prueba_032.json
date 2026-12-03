@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_032",
+  "titulo": "Lago Günzer",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "lago",
+    "günzer"
+  ],
+  "texto": "El lago Günzer (en alemán: Günzersee) es un lago situado en el distrito de Pomerania Occidental-Rügen —junto a la costa del mar Báltico—, en el estado de Mecklemburgo-Pomerania Occidental (Alemania), a una altitud de 0.3 metros; tiene un área de 15.7 hectáreas.​​",
+  "enlaces": [
+    "wiki_prueba_166",
+    "wiki_prueba_420"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Lago_G%C3%BCnzer. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_166",
+    "wiki_prueba_420"
+  ]
+}

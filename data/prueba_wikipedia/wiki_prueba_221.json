@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_221",
+  "titulo": "(5502) Brashear",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "5502",
+    "brashear"
+  ],
+  "texto": "(5502) Brashear es un asteroide perteneciente al cinturón de asteroides, descubierto el 1 de marzo de 1984 por Edward Bowell desde la Estación Anderson Mesa, en Arizona, Estados Unidos.",
+  "enlaces": [
+    "wiki_prueba_406",
+    "wiki_prueba_290"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/(5502)_Brashear. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_406",
+    "wiki_prueba_290"
+  ]
+}

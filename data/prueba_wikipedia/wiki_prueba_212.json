@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_212",
+  "titulo": "Una Navidad con Samantha Hudson",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "una",
+    "navidad",
+    "con",
+    "samantha",
+    "hudson"
+  ],
+  "texto": "Una Navidad con Samantha Hudson es una película musical y cómica española de 2021, dirigida por Alejandro Marín.​",
+  "enlaces": [
+    "wiki_prueba_109",
+    "wiki_prueba_253"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Una_Navidad_con_Samantha_Hudson. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_109",
+    "wiki_prueba_253"
+  ]
+}

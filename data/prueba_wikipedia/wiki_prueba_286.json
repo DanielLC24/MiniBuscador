@@ -1,0 +1,29 @@
+{
+  "id": "wiki_prueba_286",
+  "titulo": "Resolución 97 del Consejo de Seguridad de las Naciones Unidas",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "resolución",
+    "del",
+    "consejo",
+    "seguridad",
+    "las",
+    "naciones"
+  ],
+  "texto": "La resolución 97 del Consejo de Seguridad de las Naciones Unidas, adoptada 30 de enero de 1952, disolvió la Comisión de Armamentos de Tipo Corriente. No se ofrecieron detalles de la aprobación de la resolución.",
+  "enlaces": [
+    "wiki_prueba_376",
+    "wiki_prueba_463",
+    "wiki_prueba_224",
+    "wiki_prueba_085"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Resoluci%C3%B3n_97_del_Consejo_de_Seguridad_de_las_Naciones_Unidas. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_376",
+    "wiki_prueba_463",
+    "wiki_prueba_224",
+    "wiki_prueba_085"
+  ]
+}

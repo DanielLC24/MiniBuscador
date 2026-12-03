@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_257",
+  "titulo": "Dune (película de 1984)",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "dune",
+    "película",
+    "1984"
+  ],
+  "texto": "Dune es una película de ciencia ficción estadounidense de 1984 dirigida por David Lynch y basada en la novela homónima de Frank Herbert. Está protagonizada por Kyle MacLachlan, Silvana Mangano, Brad Dourif y José Ferrer, entre otros, y la producción corrió a cargo de Dino y Raffaella De Laurentiis. Fue filmada en los Estudios Churubusco de la Ciudad de México así como en las Dunas de Samalayuca.",
+  "enlaces": [
+    "wiki_prueba_267",
+    "wiki_prueba_217",
+    "wiki_prueba_167",
+    "wiki_prueba_278"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Dune_(pel%C3%ADcula_de_1984). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_267",
+    "wiki_prueba_217",
+    "wiki_prueba_167",
+    "wiki_prueba_278"
+  ]
+}

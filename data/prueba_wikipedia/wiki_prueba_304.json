@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_304",
+  "titulo": "Marsippospermum",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "marsippospermum"
+  ],
+  "texto": "Marsippospermum es un género con cuatro especies de plantas herbáceas perteneciente a la familia de las juncáceas. Es originario de Nueva Zelanda y el sur de Sudamérica hasta las Islas Malvinas.​",
+  "enlaces": [
+    "wiki_prueba_328",
+    "wiki_prueba_490",
+    "wiki_prueba_485"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Marsippospermum. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_328",
+    "wiki_prueba_490",
+    "wiki_prueba_485"
+  ]
+}

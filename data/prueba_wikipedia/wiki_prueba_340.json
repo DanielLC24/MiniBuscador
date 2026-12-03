@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_340",
+  "titulo": "Heilbad Heiligenstadt",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "heilbad",
+    "heiligenstadt"
+  ],
+  "texto": "Heilbad Heiligenstadt es una ciudad en el noroeste de Turingia, Alemania. Heiligenstadt tiene 16.610 habitantes (2010) y es la ciudad capital del Distrito de Eichsfeld. Heiligenstadt es una ciudad antigua con un centro medieval y varias iglesias. La región «Eichsfeld» tiene una población mayoritariamente católica mientras que el resto de Turingia es mayoritariamente luterano o ateísta.",
+  "enlaces": [
+    "wiki_prueba_174",
+    "wiki_prueba_123"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Heilbad_Heiligenstadt. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_174",
+    "wiki_prueba_123"
+  ]
+}

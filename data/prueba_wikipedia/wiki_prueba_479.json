@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_479",
+  "titulo": "Bloober Team",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "bloober",
+    "team"
+  ],
+  "texto": "Bloober Team S.A. es una empresa polaca de desarrollo de videojuegos fundada en noviembre de 2008 por Piotr Babieno y Piotr Bielatowicz. Es conocida por haber editado y desarrollado algunos títulos como Layers of Fear, Observer, Blair Witch y el remake de Silent Hill 2. En enero de 2018, Bloober Team recibió el premio Paszport Polityki en la categoría \"Cultura digital\".",
+  "enlaces": [
+    "wiki_prueba_398",
+    "wiki_prueba_125",
+    "wiki_prueba_203",
+    "wiki_prueba_042"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Bloober_Team. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_398",
+    "wiki_prueba_125",
+    "wiki_prueba_203",
+    "wiki_prueba_042"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_368",
+  "titulo": "Partido Libre Estonio",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "partido",
+    "libre",
+    "estonio"
+  ],
+  "texto": "El Partido Libre Estonio (en estonio: Eesti Vabaerakond) fue un partido político centroderechista estonio fundado en 2014. El presidente del partido fue Heiki Lill.​ El partido ganó 8 escaños después de pasar el umbral del 5 por ciento en las elecciones parlamentarias de Estonia de 2015. El partido recibió 6.461 votos en las elecciones parlamentarias de Estonia de 2019, quedando fuera del parlamento. El 20 de agosto de 2020, el partido se fusionó con el Partido de la Biodiversidad para formar el Partido por el Futuro de Estonia.​",
+  "enlaces": [
+    "wiki_prueba_127",
+    "wiki_prueba_219",
+    "wiki_prueba_152",
+    "wiki_prueba_287"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Partido_Libre_Estonio. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_127",
+    "wiki_prueba_219",
+    "wiki_prueba_152",
+    "wiki_prueba_287"
+  ]
+}

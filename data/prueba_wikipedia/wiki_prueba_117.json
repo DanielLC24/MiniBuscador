@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_117",
+  "titulo": "María Luisa Algarra",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "maría",
+    "luisa",
+    "algarra"
+  ],
+  "texto": "María Luisa Algarra (Barcelona, 1916 - Ciudad de México, 1957), autora teatral española exiliada tras la Guerra Civil en México, desde su llegada a Veracruz en abril de 1939.​ Su obra alcanzó un importante reconocimiento en el teatro mexicano hasta su temprana muerte. María Luisa Algarra fue una de las pocas dramaturgas españolas exiliadas que lograron una presencia frecuente y exitosa en los escenarios mexicanos. Fue además la primera jueza española.​",
+  "enlaces": [
+    "wiki_prueba_074",
+    "wiki_prueba_412",
+    "wiki_prueba_132",
+    "wiki_prueba_278"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Mar%C3%ADa_Luisa_Algarra. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_074",
+    "wiki_prueba_412",
+    "wiki_prueba_132",
+    "wiki_prueba_278"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_013",
+  "titulo": "Protomédico",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "protomédico"
+  ],
+  "texto": "Se llaman protomédicos a los físicos o médicos principales que tenían el cargo de habilitar para el ejercicio de la ciencia médica a los que lo solicitaran. De muy antiguo se conoció la necesidad de poner algún orden y exigir algunas pruebas de suficiencia en el importante negocio de conferir la facultad autorizada u oficial de asistir a los enfermos. A falta de maestros públicos y de una enseñanza oficial, se encomendó a los protomédicos, dando en un previo examen pruebas de estar medianamente instruidos. De ahí: los Protomedicatos, compuestos de los protomédicos o médicos principales que solían ser los del monarca el Protobarberato, que examinaba a los ministrantes o sangradores el Protoalbeitarato, que examinaba a los albéitares, etc. La institución de las Juntas de protomédicos no fue más que una imitación de las de los archîalros (voz compuesta de dos griegas que equivalen a príncipes, principales de los que curan, de los médicos) de Roma, donde los hubo de tres tipos: palatinos (de palacio, de cámara) condes de primer orden populares, que asistían a todo el pueblo, retribuidos por el erario público.",
+  "enlaces": [
+    "wiki_prueba_447",
+    "wiki_prueba_024",
+    "wiki_prueba_461"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Protom%C3%A9dico. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_447",
+    "wiki_prueba_024",
+    "wiki_prueba_461"
+  ]
+}

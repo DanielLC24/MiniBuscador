@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_394",
+  "titulo": "Súper W 2021",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "súper",
+    "2021"
+  ],
+  "texto": "El Super W 2021 fue la cuarta edición del torneo profesional de rugby femenino de Australia.​",
+  "enlaces": [
+    "wiki_prueba_477",
+    "wiki_prueba_209",
+    "wiki_prueba_361"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/S%C3%BAper_W_2021. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_477",
+    "wiki_prueba_209",
+    "wiki_prueba_361"
+  ]
+}

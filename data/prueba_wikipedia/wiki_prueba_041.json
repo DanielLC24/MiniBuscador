@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_041",
+  "titulo": "Étienne Antoine Boulogne",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "étienne",
+    "antoine",
+    "boulogne"
+  ],
+  "texto": "Étienne Antoine Boulogne fue obispo de Troyes y par de Francia, nació en Aviñón en 1747 y murió en 1825. Habiendo adoptado desde la infancia el estado eclesiástico se dio a conocer primeramente por un discurso con el cual ganó el premio de la academia en Moutalvan en 1772 sobre esta cuestión: No hay mejor garantía de la probidad que la religión. Pasó a París y siendo capellán de la iglesia de Santa Margarita, empezó a adquirir gran reputación, siendo nombrado arcediano, vicario general y predicador del rey. En tiempo de la revolución perdió todos los empleos debidos a su mérito y se negó al cumplimiento de los decretos de la asamblea constituyente sobre el clero; pero desde el mismo instante en que se abrieron los templos mostró su celo en los púlpitos de la capital y se sometió sin titubear al concordato. Le nombró Napoleón primeramente vicario general en Versalles, después su capellán en 1805 y le dio el obispado de Troyes en 1809. Su reconocimiento a tantos beneficios obligó en varías ocasiones al nuevo prelado a hacer algunos elogios de su protector, los cuales se le han echado en cara muchas veces. Decía en una de sus pastorales del primer año de su obispado: Esto no obstante…",
+  "enlaces": [
+    "wiki_prueba_309",
+    "wiki_prueba_042",
+    "wiki_prueba_253",
+    "wiki_prueba_400"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/%C3%89tienne_Antoine_Boulogne. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_309",
+    "wiki_prueba_042",
+    "wiki_prueba_253",
+    "wiki_prueba_400"
+  ]
+}

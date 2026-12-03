@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_090",
+  "titulo": "Émile Chevé",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "émile",
+    "chevé"
+  ],
+  "texto": "Émile-Joseph-Maurice Chevé (Douarnenez, 1 de junio de 1804 - Fontenay-le-Comte, 25 de agosto de 1864) fue un profesor de música francés​​ y uno de los fundadores del método Galin-Paris-Chevé, un sistema de notación musical basado en números que aún se utiliza en Japón y China con el nombre de sistema Jianpu.",
+  "enlaces": [
+    "wiki_prueba_293",
+    "wiki_prueba_467",
+    "wiki_prueba_044"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/%C3%89mile_Chev%C3%A9. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_293",
+    "wiki_prueba_467",
+    "wiki_prueba_044"
+  ]
+}

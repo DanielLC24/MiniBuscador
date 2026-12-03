@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_342",
+  "titulo": "Alix Bidstrup",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "alix",
+    "bidstrup"
+  ],
+  "texto": "Alix Bidstrup es una actriz australiana, más conocida por haber interpretado a Amy Fielding en la serie All Saints.",
+  "enlaces": [
+    "wiki_prueba_194",
+    "wiki_prueba_198"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Alix_Bidstrup. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_194",
+    "wiki_prueba_198"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_283",
+  "titulo": "Ensamblado (informática)",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ensamblado",
+    "informática"
+  ],
+  "texto": "Ensamblado (en inglés: Assembly), en programación de sistemas informáticos o software de programación , un ensamblado o assembly, es una colección de uno o más archivos o ficheros, agrupados juntos para formar una unidad lógica.",
+  "enlaces": [
+    "wiki_prueba_065",
+    "wiki_prueba_195",
+    "wiki_prueba_234"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ensamblado_(inform%C3%A1tica). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_065",
+    "wiki_prueba_195",
+    "wiki_prueba_234"
+  ]
+}

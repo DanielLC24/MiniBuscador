@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_017",
+  "titulo": "Keith Campbell (motociclista)",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "keith",
+    "campbell",
+    "motociclista"
+  ],
+  "texto": "Keith Ronald Campbell (Melbourne, Australia, 2 de octubre de 1931 - Cadours, Francia, 13 de julio de 1958) fue un piloto de motociclismo profesional australiano.​​ Keith Campbell creció en el suburbio de Melbourne de Prahran con la ambición de ser un campeón de motociclismo. Se convirtió en el primer campeón del mundo de motociclismo de Australia cuando ganó el Campeonato Mundial FIM de 350cc de 1957 como miembro del equipo de carreras de fábrica de Moto Guzzi. Se casó con Geraldine, la cuñada del piloto británico Geoff Duke y volvió a Australia en su luna de miel en diciembre de 1957. Regresó a Europa como piloto estrella en el Gran Premio de Cadours de 500cc, cerca de Toulouse, en Francia. Según un informe de un periódico, en los entrenamientos había batido todos los récords del circuito, rodando a 71.5 millas por hora.​ Él estaba liderando la carrera cuando no pudo dar la vuelta a una curva conocida como Cox's Corner, se estrelló y murió al instante.​​ Se decía que su causa de muerte era una fractura de cráneo. Esta misma curva se cobró la vida del francés Raymond Sommer en 1950 y el circuito se nombra en su honor. La esposa de Campbell, Geraldine, estaba observando la carrera desde…",
+  "enlaces": [
+    "wiki_prueba_051",
+    "wiki_prueba_480",
+    "wiki_prueba_211"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Keith_Campbell_(motociclista). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_051",
+    "wiki_prueba_480",
+    "wiki_prueba_211"
+  ]
+}

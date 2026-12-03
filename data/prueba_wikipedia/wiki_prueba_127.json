@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_127",
+  "titulo": "Playa de El Bajondillo",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "playa",
+    "bajondillo"
+  ],
+  "texto": "La Playa de El Bajondillo es una playa de Torremolinos, en la Costa del Sol de la provincia de Málaga, Andalucía, España. Se trata de una playa urbana de arena oscura situada en el centro norte de la ciudad, entre la Punta de Torremolinos, que la separa de la playa de La Carihuela al sur, y la playa de Playamar, al norte. Tiene unos 1.100 metros de longitud y unos 40 metros de anchura media. Es una playa muy frecuentada y con toda clase de servicios.​",
+  "enlaces": [
+    "wiki_prueba_450",
+    "wiki_prueba_147",
+    "wiki_prueba_468",
+    "wiki_prueba_052"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Playa_de_El_Bajondillo. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_450",
+    "wiki_prueba_147",
+    "wiki_prueba_468",
+    "wiki_prueba_052"
+  ]
+}

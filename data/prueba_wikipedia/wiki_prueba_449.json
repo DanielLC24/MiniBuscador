@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_449",
+  "titulo": "Luis Barjau",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "luis",
+    "barjau"
+  ],
+  "texto": "Luis Barjau (Jalpa de Méndez, 1 de octubre de 1943) es un etnólogo, escritor, ensayista y novelista mexicano.​​",
+  "enlaces": [
+    "wiki_prueba_421",
+    "wiki_prueba_412"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Luis_Barjau. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_421",
+    "wiki_prueba_412"
+  ]
+}

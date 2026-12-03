@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_321",
+  "titulo": "Svante Stockselius",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "svante",
+    "stockselius"
+  ],
+  "texto": "Stig Svante Stockselius (Hudiksvall, 31 de diciembre de 1955) es un periodista sueco y ejecutivo de televisión, que fue supervisor jefe de dos festivales musicales de la Unión Europea de Radiodifusión (UER): el Festival de Eurovisión (ESC) y el Festival de Eurovisión Junior (JESC), desde 2003 hasta 2010.",
+  "enlaces": [
+    "wiki_prueba_052",
+    "wiki_prueba_053"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Svante_Stockselius. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_052",
+    "wiki_prueba_053"
+  ]
+}

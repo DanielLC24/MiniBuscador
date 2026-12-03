@@ -1,0 +1,29 @@
+{
+  "id": "wiki_prueba_108",
+  "titulo": "Novi Commentarii Academiae Scientiarum Instituti Bononiensis",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "novi",
+    "commentarii",
+    "academiae",
+    "scientiarum",
+    "instituti",
+    "bononiensis"
+  ],
+  "texto": "Novi Commentarii Academiae Scientiarum Instituti Bononiensis (abreviado Novi Comment. Acad. Sci. Inst. Bononiensis)​ fue una revista con ilustraciones y descripciones botánicas que fue editada en Bolonia. Se publicaron 10 números desde el año 1834 hasta 1849.",
+  "enlaces": [
+    "wiki_prueba_127",
+    "wiki_prueba_201",
+    "wiki_prueba_378",
+    "wiki_prueba_047"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Novi_Commentarii_Academiae_Scientiarum_Instituti_Bononiensis. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_127",
+    "wiki_prueba_201",
+    "wiki_prueba_378",
+    "wiki_prueba_047"
+  ]
+}

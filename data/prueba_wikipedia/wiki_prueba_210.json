@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_210",
+  "titulo": "¡Y... a Dios que me perdone!",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "dios",
+    "que",
+    "perdone"
+  ],
+  "texto": "¡Y... a Dios que me perdone! es una película dramática dominicana del año 2017 escrita y dirigida por Ángel Muñíz. La película es una crítica social y trata acerca de un agente de la policía dominicana de escasos ingresos, que por su bajo salario, tiene que cometer actos delictivos para poder financiar los gastos médicos de su esposa, que padece leucemia postparto.",
+  "enlaces": [
+    "wiki_prueba_091",
+    "wiki_prueba_212"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/%C2%A1Y..._a_Dios_que_me_perdone%21. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_091",
+    "wiki_prueba_212"
+  ]
+}

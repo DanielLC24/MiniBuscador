@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_417",
+  "titulo": "Formica planipilis",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "formica",
+    "planipilis"
+  ],
+  "texto": "Formica planipilis es una especie de hormiga del género Formica, familia Formicidae.​ Fue descrita científicamente por Creighton en 1940.​ Se distribuye por Canadá y los Estados Unidos.​ Se ha encontrado a elevaciones de hasta 3658 metros.​ Vive en microhábitats como madera muerta y montículos de paja.​",
+  "enlaces": [
+    "wiki_prueba_482",
+    "wiki_prueba_136",
+    "wiki_prueba_076"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Formica_planipilis. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_482",
+    "wiki_prueba_136",
+    "wiki_prueba_076"
+  ]
+}

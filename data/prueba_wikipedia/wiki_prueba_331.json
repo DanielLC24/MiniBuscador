@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_331",
+  "titulo": "Lester R. Brown",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "lester",
+    "brown"
+  ],
+  "texto": "Lester Russel Brown (Nacido el 28 de marzo de 1934) es un analista de ecosistemas naturales, fundador del Worldwatch Instituto, y fundador y presidente del Earth Policy Institute, una organización de investigación ubicada en Washington. El comentarista de la BBC, Peter Day lo ha considerado como \"un importante pionero en el estudio y la protección del medio ambiente.\" Brown es el autor o coautor de más de 50 libros en los ámbito de los sistemas medioambientales globales y las políticas para la producción de alimentos. Sus trabajos han sido traducidos a más de cuarenta idiomas. En su libro La Gran Transición: de los combustibles fósiles y hacia las energías solar y eólica (2015), explica que la economía global a principios del siglo XX está experimentando una importantísima e imprescindible transición desde los combustibles fósiles y la energía nuclear hacia energías verdes como la solar, el viento, y otras fuentes renovables.​ Anteriormente, en el 2012, publicó \"Planeta Lleno, Platos Vacíos: La Nueva Geopolítica y la Escasez de Alimentos\" (2012).​ Brown destaca los efectos geopolíticos del rápido aumento del precio de los cereales, observando que \"la amenaza más grande a la estabilidad…",
+  "enlaces": [
+    "wiki_prueba_002",
+    "wiki_prueba_029",
+    "wiki_prueba_327"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Lester_R._Brown. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_002",
+    "wiki_prueba_029",
+    "wiki_prueba_327"
+  ]
+}

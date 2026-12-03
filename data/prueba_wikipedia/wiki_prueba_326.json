@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_326",
+  "titulo": "Jaime Perelló Borrás",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "jaime",
+    "perelló",
+    "borrás"
+  ],
+  "texto": "Jaime R. Perelló Borrás (14 de septiembre de 1973) es un político, puertorriqueño. Perelló está afiliado al Partido Popular Democrático de Puerto Rico y el Partido Demócrata de los Estados Unidos.",
+  "enlaces": [
+    "wiki_prueba_216",
+    "wiki_prueba_213",
+    "wiki_prueba_198",
+    "wiki_prueba_088"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Jaime_Perell%C3%B3_Borr%C3%A1s. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_216",
+    "wiki_prueba_213",
+    "wiki_prueba_198",
+    "wiki_prueba_088"
+  ]
+}

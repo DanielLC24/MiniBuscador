@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_137",
+  "titulo": "Prahúa",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "prahúa"
+  ],
+  "texto": "Prahúa (en asturiano: Praúa y oficialmente) es una parroquia del concejo de Candamo, en el Principado de Asturias (España). Alberga una población de 111 habitantes (INE 2011)​ en 74 viviendas. Ocupa una extensión de 7,77 km². Está situada en el extremo suroccidental del concejo. Limita al norte con las parroquias de Aces y San Tirso; al noroeste con la de Grullos; al este con la de Murias; al sur, con el concejo de Grado, concretamente, con las parroquias de Castañedo y Cabruñana; y al oeste, con el concejo de Salas, con la parroquia de San Esteban de las Dorigas. La iglesia parroquial, dedicada a San Andrés consta de ábside cuadrado y nave única, precedida de un vestíbulo cerrado, con espadaña de tres arcos. Existen evidencias de la existencia de un castro en esta parroquia.",
+  "enlaces": [
+    "wiki_prueba_471",
+    "wiki_prueba_144"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Prah%C3%BAa. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_471",
+    "wiki_prueba_144"
+  ]
+}

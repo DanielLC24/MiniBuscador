@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_386",
+  "titulo": "Samar Amer Ibrahim Hamza",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "samar",
+    "amer",
+    "ibrahim",
+    "hamza"
+  ],
+  "texto": "Samar Amer Ibrahim Hamza – (Alejandría; 4 de abril de 1995) es una luchadora egipcia que compite en la disciplina de lucha libre olímpica. Ganó una medalla de oro en el Campeonato Africano de Lucha de 2016, en la categoría de 75 kg.​",
+  "enlaces": [
+    "wiki_prueba_039",
+    "wiki_prueba_173"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Samar_Amer_Ibrahim_Hamza. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_039",
+    "wiki_prueba_173"
+  ]
+}

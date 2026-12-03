@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_413",
+  "titulo": "Iglesia de los Dominicos (Vilna)",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "iglesia",
+    "los",
+    "dominicos",
+    "vilna"
+  ],
+  "texto": "La iglesia del Espíritu Santo (en lituano: Šv. Dvasios bažnyčia; en polaco: Kościół Świętego Ducha w Wilnie), también conocida como iglesia de los Dominicos, es un edificio religioso católico que se localiza en Vilna, Lituania. Coronada por una cúpula, destaca en el panorama del casco antiguo y se puede ver desde las calles circundantes.",
+  "enlaces": [
+    "wiki_prueba_470",
+    "wiki_prueba_136"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Iglesia_de_los_Dominicos_(Vilna). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_470",
+    "wiki_prueba_136"
+  ]
+}

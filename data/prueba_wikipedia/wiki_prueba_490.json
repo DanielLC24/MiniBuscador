@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_490",
+  "titulo": "Diócesis de Jalpaiguri",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "diócesis",
+    "jalpaiguri"
+  ],
+  "texto": "La diócesis de Jalpaiguri (en latín: Dioecesis Ialpaiguriensis, en inglés: Roman Catholic Diocese of Jalpaiguri y en bengalí: जलपाईगुड़ी के सूबा) es una circunscripción eclesiástica de la Iglesia católica en India. Se trata de una diócesis latina, sufragánea de la arquidiócesis de Calcuta. Desde el 8 de febrero de 2025 su obispo es Fabian Toppo.",
+  "enlaces": [
+    "wiki_prueba_484",
+    "wiki_prueba_173",
+    "wiki_prueba_271"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Di%C3%B3cesis_de_Jalpaiguri. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_484",
+    "wiki_prueba_173",
+    "wiki_prueba_271"
+  ]
+}

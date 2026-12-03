@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_043",
+  "titulo": "Catherine Chalier",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "catherine",
+    "chalier"
+  ],
+  "texto": "Catherine Chalier (2 de octubre de 1947)​ es una filósofa y traductora francesa, autora de varias obras sobre los vínculos entre el pensamiento hébreo y la filosofía. Es especialista en la obra de Emmanuel Levinas, editora junto a Rodolphe Calin de dos volúmenes de la edición crítica a la IMEC,​ y también de Franz Rosenzweig y Baruch Spinoza.",
+  "enlaces": [
+    "wiki_prueba_399",
+    "wiki_prueba_184"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Catherine_Chalier. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_399",
+    "wiki_prueba_184"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_418",
+  "titulo": "Guiding Light",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "guiding",
+    "light"
+  ],
+  "texto": "Guiding Light es una radionovela estadounidense creada por Irna Phillips que se retrasmitió en radio por NBC Radio y CBS Radio del 25 de enero de 1937 al 29 de junio de 1956, y en televisión por la cadena CBS del 30 de junio de 1952 al 18 de septiembre de 2009.​ Tiene el récord Guiness por ser la serie dramática de mayor duración de todos los tiempos, y con más de 18.000 episodios producidos.​",
+  "enlaces": [
+    "wiki_prueba_193",
+    "wiki_prueba_136",
+    "wiki_prueba_186",
+    "wiki_prueba_468"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Guiding_Light. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_193",
+    "wiki_prueba_136",
+    "wiki_prueba_186",
+    "wiki_prueba_468"
+  ]
+}

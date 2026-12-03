@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_205",
+  "titulo": "Derivado del petróleo",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "derivado",
+    "del",
+    "petróleo"
+  ],
+  "texto": "Un derivado del petróleo es un producto procesado en una refinería que usa como materia prima el petróleo. Según la composición del crudo y la demanda, las refinerías pueden producir distintos productos derivados del petróleo. La mayor parte del crudo es usado como materia prima para obtener energía, por ejemplo la gasolina. También producen sustancias químicas, que se pueden utilizar en procesos químicos para producir plástico y/u otros materiales útiles. Debido a que el petróleo contiene un 2 % de azufre, también se obtiene grandes cantidades de este. Hidrógeno y carbón en forma de coque de petróleo pueden ser producidos también como derivados del petróleo. El hidrógeno producido es normalmente usado como producto intermedio para otros procesos como el hidrocraqueo o la hidrodesulfuración.",
+  "enlaces": [
+    "wiki_prueba_156",
+    "wiki_prueba_327",
+    "wiki_prueba_210"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Derivado_del_petr%C3%B3leo. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_156",
+    "wiki_prueba_327",
+    "wiki_prueba_210"
+  ]
+}

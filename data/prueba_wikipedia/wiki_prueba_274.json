@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_274",
+  "titulo": "Matilde Real de González",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "matilde",
+    "real",
+    "gonzález"
+  ],
+  "texto": "Matilde Real de González (Boquete, Chiriquí, 12 de septiembre de 1926 (100 años) es una escritora y educadora panameña. Obtuvo un doctorado en filología románica en la Universidad Complutense de Madrid, y ha hecho estudios especiales sobre lingüística y dialectología. Ha sido representante de Panamá en la Unesco en París en 1982. Ha publicado numerosos ensayos entre los cuales se destacan: Octavio Méndez Pereira, su vida y su obra, Estudios lingüísticos y dialectológicos de la ciudad de Panamá, El andalucismo dialectal de América, El adverbio en el español coloquial, Fonética articulatoria, Principios fundamentales de la métrica española, Estructura del español, entre otros. También destaca por ser la autora del himno del Instituto José Dolores Moscote, el cual destaca por ser uno de los colegios más importantes de Panamá. Como poetisa se inició cuando era maestra; su poesía está llena de metáforas e imágenes.",
+  "enlaces": [
+    "wiki_prueba_195",
+    "wiki_prueba_462",
+    "wiki_prueba_319",
+    "wiki_prueba_267"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Matilde_Real_de_Gonz%C3%A1lez. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_195",
+    "wiki_prueba_462",
+    "wiki_prueba_319",
+    "wiki_prueba_267"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_316",
+  "titulo": "Amaro Flores Sienra",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "amaro",
+    "flores",
+    "sienra"
+  ],
+  "texto": "Amaro Flores Sienra (Trinidad, 6 de octubre de 1928 - Montevideo, 9 de noviembre de 2002) fue un rematador, profesor, escritor y periodista uruguayo dedicado a la investigación histórica de la evolución de la subasta o almoneda y a la docencia en el curso de Rematador Público que dicta la Universidad del Trabajo del Uruguay, para el que escribió libros de texto.",
+  "enlaces": [
+    "wiki_prueba_093",
+    "wiki_prueba_007",
+    "wiki_prueba_161"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Amaro_Flores_Sienra. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_093",
+    "wiki_prueba_007",
+    "wiki_prueba_161"
+  ]
+}

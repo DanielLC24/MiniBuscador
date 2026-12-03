@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_322",
+  "titulo": "Gholamhossein Saheb Divani",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "gholamhossein",
+    "saheb",
+    "divani"
+  ],
+  "texto": "Gholamhossein Saheb Divani (en persa: غلامحسین صاحب دیوانی‎; 15 de abril de 1902 – enero de 1986) fue un político y terrateniente iraní, miembro de la Asamblea Nacional Consultiva de Irán durante la XV legislatura. Representó al distrito de Fasá, en la provincia de Fars.​​",
+  "enlaces": [
+    "wiki_prueba_240",
+    "wiki_prueba_074",
+    "wiki_prueba_392",
+    "wiki_prueba_155"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Gholamhossein_Saheb_Divani. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_240",
+    "wiki_prueba_074",
+    "wiki_prueba_392",
+    "wiki_prueba_155"
+  ]
+}

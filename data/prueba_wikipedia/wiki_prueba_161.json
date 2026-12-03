@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_161",
+  "titulo": "Manuel Ordovás González",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "manuel",
+    "ordovás",
+    "gonzález"
+  ],
+  "texto": "Manuel Ordovás González (9 de diciembre de 1912, Madrid - 16 de abril de 1999, Madrid) fue un militar español de caballería que ostentó el grado de general de división. Participó en los juegos olímpicos de Helsinki de 1952 en la categoría de saltos, obteniendo la décima posición. En 1970 presidió el Consejo de guerra de Burgos contra miembros de ETA por el asesinato del policía Melitón Manzanas. Forma parte, como teniente, de los llamados Jinetes de Alcalá, un grupo de 29 militares del arma de Caballería adscritos al Regimiento de cazadores Villarrobledo, destinado en Alcalá de Henares que, a finales de junio de 1936, fueron confinados en el Fuerte de San Carlos de Palma de Mallorca. El Gobierno de la Segunda República con motivo de unos incidentes entre militares y miembros de partidos izquierdistas hizo una depuración de este regimiento y del de Calatrava. En el Castillo coincide con el jefe de la Falange Española en Mallorca, Alfonso de Zayas, que también estaba encarcelado y que le pone en contacto con otros militares que conspiraban contra la República. Cuando se produce el Golpe de Estado del 18 de julio, dichos militares se ponen a las órdenes de los rebeldes. Tras unos meses…",
+  "enlaces": [
+    "wiki_prueba_493",
+    "wiki_prueba_344",
+    "wiki_prueba_151"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Manuel_Ordov%C3%A1s_Gonz%C3%A1lez. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_493",
+    "wiki_prueba_344",
+    "wiki_prueba_151"
+  ]
+}

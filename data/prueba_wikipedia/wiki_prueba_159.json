@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_159",
+  "titulo": "Nadezhda Shcherbak",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "nadezhda",
+    "shcherbak"
+  ],
+  "texto": "Nadezhda Shcherbak (en ruso: Надежда Щербак) es una deportista soviética que compitió en remo. Ganó dos medallas de bronce en el Campeonato Mundial de Remo, en los años 1974 y 1975.​",
+  "enlaces": [
+    "wiki_prueba_070",
+    "wiki_prueba_429",
+    "wiki_prueba_023"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Nadezhda_Shcherbak. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_070",
+    "wiki_prueba_429",
+    "wiki_prueba_023"
+  ]
+}

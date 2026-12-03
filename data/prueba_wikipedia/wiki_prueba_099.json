@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_099",
+  "titulo": "Carlos II de Estiria",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "carlos",
+    "estiria"
+  ],
+  "texto": "Carlos II de Estiria (Viena, 3 de junio de 1540-Graz, 10 de julio de 1590), fue un miembro de la Casa de Habsburgo el cual poseyó los títulos de archiduque de Austria, duque de Estiria, de Carintia y de Carniola y conde de Gorizia.",
+  "enlaces": [
+    "wiki_prueba_092",
+    "wiki_prueba_425"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Carlos_II_de_Estiria. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_092",
+    "wiki_prueba_425"
+  ]
+}

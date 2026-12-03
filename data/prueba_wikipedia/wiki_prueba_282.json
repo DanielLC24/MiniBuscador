@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_282",
+  "titulo": "Kildysart",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "kildysart"
+  ],
+  "texto": "Kildysart es una localidad situada en el condado de Clare de la provincia de Munster (República de Irlanda), con una población en 2016 de 386 habitantes.​ Se encuentra ubicada al oeste del país, cerca de los acantilados de Moher y de la costa del océano Atlántico.",
+  "enlaces": [
+    "wiki_prueba_217",
+    "wiki_prueba_173",
+    "wiki_prueba_320",
+    "wiki_prueba_456"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Kildysart. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_217",
+    "wiki_prueba_173",
+    "wiki_prueba_320",
+    "wiki_prueba_456"
+  ]
+}

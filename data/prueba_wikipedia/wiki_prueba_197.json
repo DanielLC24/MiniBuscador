@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_197",
+  "titulo": "Método de Louvain",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "método",
+    "louvain"
+  ],
+  "texto": "El método de Louvain para detección de comunidades permite extraer comunidades de redes grandes. Fue creado por Blondel et al.​ y toma su nombre de la filiación de los autores, la Universidad Católica de Lovaina (Bélgica). Se trata de un algoritmo de optimización codicioso cuyo tiempo de ejecución está dado por O(n∗log(n)).",
+  "enlaces": [
+    "wiki_prueba_100",
+    "wiki_prueba_265",
+    "wiki_prueba_068"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/M%C3%A9todo_de_Louvain. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_100",
+    "wiki_prueba_265",
+    "wiki_prueba_068"
+  ]
+}

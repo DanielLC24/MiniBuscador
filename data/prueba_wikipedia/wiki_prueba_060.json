@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_060",
+  "titulo": "Gran Premio Bradlo",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "gran",
+    "premio",
+    "bradlo"
+  ],
+  "texto": "El Gran Premio Bradlo (oficialmente: Grand Prix Bradlo) fue una carrera ciclista profesional eslovaca que se llevó a cabo en la ciudad de Bradlo y sus alrededores, durante el mes de julio. Se empezó a disputar como carrera amateur en 2000 hasta que en el 2003 se convirtió en profesional en la categoría 1.5. Desde la creación de los Circuitos Continentales UCI en 2005 se integró en el UCI Europe Tour dentro de la categoría 1.2 (última categoría de lprofesionalismo), primero en la 1.2U (limitada a corredores sub-23) y en el 2009 2.2. Casi todas las ediciones se han disputado en una sola etapa, hasta 2009, año de su última edición, que se disputó en dos.",
+  "enlaces": [
+    "wiki_prueba_099",
+    "wiki_prueba_217",
+    "wiki_prueba_366",
+    "wiki_prueba_197"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Gran_Premio_Bradlo. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_099",
+    "wiki_prueba_217",
+    "wiki_prueba_366",
+    "wiki_prueba_197"
+  ]
+}

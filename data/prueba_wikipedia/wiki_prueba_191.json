@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_191",
+  "titulo": "Game Boy Micro",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "game",
+    "boy",
+    "micro"
+  ],
+  "texto": "La Game Boy Micro (en japonés: ゲームボーイミクロ, Gēmu Bōi Mikuro) es una videoconsola portátil de 32 bits desarrollada y fabricada por la compañía japonesa Nintendo. Game Boy Micro es el segundo rediseño de la Game Boy Advance después de la Game Boy Advance SP, con nuevas características añadidas en la versión japonesa para hacerla compatible con la primera versión de la Nintendo DS. La Micro es la más pequeña y liviana de todos los modelos de Game Boy, y es la última consola portátil que se lanzó con este nombre. La ejecutiva de Nintendo of America, Perrin Kaplan dijo que antes de Micro, esta nueva versión tenía como nombre provisional \"Oxy\".",
+  "enlaces": [
+    "wiki_prueba_271",
+    "wiki_prueba_372"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Game_Boy_Micro. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_271",
+    "wiki_prueba_372"
+  ]
+}

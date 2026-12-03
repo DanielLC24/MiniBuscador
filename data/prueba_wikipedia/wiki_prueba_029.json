@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_029",
+  "titulo": "Ignaz von Seyfried",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ignaz",
+    "von",
+    "seyfried"
+  ],
+  "texto": "Ignaz Xaver Ritter von Seyfried (15 de agosto de 1776 - † 27 de agosto de 1841) fue un músico, director de orquesta y compositor austríaco. Nació en Viena. Fue alumno tanto de Wolfgang Amadeus Mozart como de Johann Albrechtsberger. Publicó las obras escritas completas de Albrechtsberger después de su muerte. Entre sus alumnos estaba Franz von Suppé. En 1805, von Seyfried dirigió el estreno de la versión original de la ópera Fidelio de Beethoven.​",
+  "enlaces": [
+    "wiki_prueba_260",
+    "wiki_prueba_261",
+    "wiki_prueba_287",
+    "wiki_prueba_007"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ignaz_von_Seyfried. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_260",
+    "wiki_prueba_261",
+    "wiki_prueba_287",
+    "wiki_prueba_007"
+  ]
+}

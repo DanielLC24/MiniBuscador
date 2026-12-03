@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_218",
+  "titulo": "Inter (empresa)",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "inter",
+    "empresa"
+  ],
+  "texto": "Inter (anteriormente Intercable), oficialmente conocida como Corporación Telemic C.A., es una empresa venezolana de telecomunicaciones fundada en 1996 en Barquisimeto. Con más de 29 años de trayectoria, Inter ofrece servicios de internet, televisión y telefonía, principalmente a través de su extensa red de fibra óptica en todo el país, y también provee televisión satelital. El principal accionista de la compañía es el fondo de inversión HM Capital Partners.​​",
+  "enlaces": [
+    "wiki_prueba_229",
+    "wiki_prueba_356",
+    "wiki_prueba_008"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Inter_(empresa). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_229",
+    "wiki_prueba_356",
+    "wiki_prueba_008"
+  ]
+}

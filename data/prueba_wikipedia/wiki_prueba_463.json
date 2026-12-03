@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_463",
+  "titulo": "Iglesia de Nuestra Señora de la Salud (Kotor)",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "iglesia",
+    "nuestra",
+    "señora",
+    "salud",
+    "kotor"
+  ],
+  "texto": "La Iglesia de Nuestra Señora de la Salud (en serbio: Црква Госпе од здравља) es una iglesia ortodoxa situada en Kotor (Montenegro).​ Esta iglesia se alza en la ladera de la montaña de San Juan. La Iglesia de Nuestra Señora de la Salud data de 1518. La iglesia sólo es accesible a pie. Las rocas y las escaleras que conducen a las estructuras de la pendiente hacen a esta iglesia un punto de difícil acceso, ya que se necesita mucho tiempo para ello. Sin embargo, muchos turistas y ciudadanos locales diariamente visitan esta iglesia.",
+  "enlaces": [
+    "wiki_prueba_184",
+    "wiki_prueba_472",
+    "wiki_prueba_063"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Salud_(Kotor). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_184",
+    "wiki_prueba_472",
+    "wiki_prueba_063"
+  ]
+}

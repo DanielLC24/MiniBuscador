@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_021",
+  "titulo": "Santa Ponsa",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "santa",
+    "ponsa"
+  ],
+  "texto": "Santa Ponsa​​​​​ (en catalán y oficialmente Santa Ponça) es una localidad española perteneciente al municipio de Calviá, en Mallorca, la mayor de las Islas Baleares. Con un censo de 10 736 habitantes, es el núcleo más poblado del municipio. Contiene una playa de medio kilómetro de largo, conocida como «la Playa Grande», y otra de treinta metros de largo denominada «Caló de'n Pellicer», o «la Playa Pequeña», un puerto deportivo, una centena de hoteles, apartamentos, tiendas, bares, clubes nocturnos, restaurantes y actividades de todo tipo, tanto culturales como de ocio, así como artes escénicas multiculturales.​ Es colindante al este con la zona residencial conocida como Nova Santa Ponsa y con el complejo turístico Paguera al oeste. También forma parte del entramado del Paseo Calviá, un paseo peatonal conocido como el pulmón verde del municipio. Es un núcleo de población reconocido internacionalmente por la gran afluencia de turistas que cada año lo visitan. Cuenta también con varios yacimientos arqueológicos, siendo uno de los principales el denominado Puig de Sa Morisca.​",
+  "enlaces": [
+    "wiki_prueba_309",
+    "wiki_prueba_007",
+    "wiki_prueba_369"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Santa_Ponsa. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_309",
+    "wiki_prueba_007",
+    "wiki_prueba_369"
+  ]
+}

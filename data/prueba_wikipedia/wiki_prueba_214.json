@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_214",
+  "titulo": "National Rugby League 1991",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "national",
+    "rugby",
+    "league",
+    "1991"
+  ],
+  "texto": "La New South Wales Rugby Football League de 1991 fue la 84.ª edición del torneo de rugby league más importante de Australia.​",
+  "enlaces": [
+    "wiki_prueba_057",
+    "wiki_prueba_075",
+    "wiki_prueba_203"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/National_Rugby_League_1991. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_057",
+    "wiki_prueba_075",
+    "wiki_prueba_203"
+  ]
+}

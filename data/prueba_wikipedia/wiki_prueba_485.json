@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_485",
+  "titulo": "Naves (Llanes)",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "naves",
+    "llanes"
+  ],
+  "texto": "Naves es una pequeña aldea y una parroquia del concejo asturiano de Llanes. Con una superficie de 4,48 km²,​ en 2020 tienen censados 162 habitantes (87 mujeres y 75 hombres), lo que supone el 1,36 % de los 13 184 habitantes de Llanes, y 128 casas, de las que se encuentran habitadas 58.​",
+  "enlaces": [
+    "wiki_prueba_234",
+    "wiki_prueba_231",
+    "wiki_prueba_001",
+    "wiki_prueba_063"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Naves_(Llanes). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_234",
+    "wiki_prueba_231",
+    "wiki_prueba_001",
+    "wiki_prueba_063"
+  ]
+}

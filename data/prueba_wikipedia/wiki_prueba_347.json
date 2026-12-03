@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_347",
+  "titulo": "Integración a muy gran escala",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "integración",
+    "muy",
+    "gran",
+    "escala"
+  ],
+  "texto": "La integración a escala muy grande o VLSI (sigla en inglés de very large-scale integration) es el proceso de crear un circuito integrado compuesto por millones de transistores en un único chip. VLSI comenzó a usarse en los años 70, como parte de las tecnologías de semiconductores y comunicación que se estaban desarrollando. Los primeros chip semiconductores contenían solo un transistor cada uno. A medida que la tecnología de fabricación fue avanzando, se añadieron más y más transistores y, debido a ello, más y más funciones fueron integradas en un mismo chip. El microprocesador es un dispositivo VLSI. La primera generación de computadoras dependía de válvulas de vacío. Luego vinieron los semiconductores discretos, seguidos de circuitos integrados. Los primeros circuitos integrados contenían un pequeño número de dispositivos, como diodos, transistores, resistencias y condensadores (aunque no inductores), haciendo posible la fabricación de compuertas lógicas en un solo chip. La cuarta generación (LSI) consistía de sistemas con al menos mil compuertas lógicas. El sucesor natural del LSI fue VLSI (varias decenas de miles de compuertas en un solo chip). Hoy en día, los microprocesadores…",
+  "enlaces": [
+    "wiki_prueba_293",
+    "wiki_prueba_215",
+    "wiki_prueba_114",
+    "wiki_prueba_445"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Integraci%C3%B3n_a_muy_gran_escala. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_293",
+    "wiki_prueba_215",
+    "wiki_prueba_114",
+    "wiki_prueba_445"
+  ]
+}

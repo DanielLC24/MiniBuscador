@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_398",
+  "titulo": "Concots",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "concots"
+  ],
+  "texto": "Concots (en occitano Concòts) es una población y comuna francesa, situada en la región de Mediodía-Pirineos, departamento de Lot, en el distrito de Cahors y cantón de Limogne-en-Quercy.",
+  "enlaces": [
+    "wiki_prueba_450",
+    "wiki_prueba_328",
+    "wiki_prueba_048"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Concots. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_450",
+    "wiki_prueba_328",
+    "wiki_prueba_048"
+  ]
+}

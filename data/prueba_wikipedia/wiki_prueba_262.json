@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_262",
+  "titulo": "Juan Luis Oblitas",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "juan",
+    "luis",
+    "oblitas"
+  ],
+  "texto": "Juan Luis Oblitas fue un político peruano. Tuvo el cargo de recaudador fiscal de la provincia de Chumbivilcas luego del reconocimiento de la independencia de esta provincia realizada en 1825 por el Simón Bolívar.​ Fue diputado de la República del Perú por la provincia de Chumbivilcas en 1832​ durante el primer gobierno del Mariscal Agustín Gamarra.",
+  "enlaces": [
+    "wiki_prueba_397",
+    "wiki_prueba_323",
+    "wiki_prueba_070"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Juan_Luis_Oblitas. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_397",
+    "wiki_prueba_323",
+    "wiki_prueba_070"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_471",
+  "titulo": "Selección de rugby league de Malta",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "selección",
+    "rugby",
+    "league",
+    "malta"
+  ],
+  "texto": "La Selección de rugby league de Malta representa a Malta en competiciones de selecciones nacionales de rugby league. Está afiliado a la Rugby League European Federation.",
+  "enlaces": [
+    "wiki_prueba_240",
+    "wiki_prueba_263",
+    "wiki_prueba_058"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_league_de_Malta. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_240",
+    "wiki_prueba_263",
+    "wiki_prueba_058"
+  ]
+}

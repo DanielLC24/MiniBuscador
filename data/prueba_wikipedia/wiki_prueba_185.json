@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_185",
+  "titulo": "Distrito de Tomata",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "distrito",
+    "tomata"
+  ],
+  "texto": "El distrito de Tomata (苫田郡, Tomata-gun?) es un distrito localizado en la prefectura de Okayama, Japón. En junio de 2019 tenía una población estimada de 12.128 habitantes y una densidad de población de 28,9 personas por km². Su área total es de 419,68 km².​",
+  "enlaces": [
+    "wiki_prueba_078",
+    "wiki_prueba_235"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Distrito_de_Tomata. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_078",
+    "wiki_prueba_235"
+  ]
+}

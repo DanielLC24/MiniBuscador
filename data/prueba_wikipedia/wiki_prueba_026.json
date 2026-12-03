@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_026",
+  "titulo": "The Sea (película de 2025)",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "the",
+    "sea",
+    "película",
+    "2025"
+  ],
+  "texto": "The Sea (en árabe البحر; en hebreo: הים y en español: El mar) es una película dramática israelí de 2025 escrita y dirigida por Shai Carmeli-Pollak. Protagonizada por Muhammad Gazawi como Khaled, la película sigue a un niño palestino de 12 años que intenta llegar al mar Mediterráneo por primera vez en su vida. La película tuvo su estreno mundial en el Festival de Cine de Jerusalén el 21 de julio de 2025. Ganó cinco premios Ophir, incluido el de Mejor Película en la ceremonia de 2025, ​ y fue seleccionada como la candidatura israelí para el premio al Mejor Largometraje Internacional en los 98.º Premios de la Academia, pero no fue nominada. ​",
+  "enlaces": [
+    "wiki_prueba_287",
+    "wiki_prueba_150"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/The_Sea_(pel%C3%ADcula_de_2025). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_287",
+    "wiki_prueba_150"
+  ]
+}

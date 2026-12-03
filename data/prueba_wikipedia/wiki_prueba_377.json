@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_377",
+  "titulo": "Línea 25 (Dbus)",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "línea",
+    "dbus"
+  ],
+  "texto": "La línea 25 de Dbus conecta el centro de San Sebastián, El Antiguo, Añorga y Errekalde. Anteriormente, solo algunos autobuses entraban a Belartza, pero hoy día todos entran en la zona, y con recorrido ampliado.",
+  "enlaces": [
+    "wiki_prueba_128",
+    "wiki_prueba_117",
+    "wiki_prueba_005"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/L%C3%ADnea_25_(Dbus). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_128",
+    "wiki_prueba_117",
+    "wiki_prueba_005"
+  ]
+}

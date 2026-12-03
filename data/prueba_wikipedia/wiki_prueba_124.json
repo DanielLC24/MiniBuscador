@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_124",
+  "titulo": "Joe Brooks",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "joe",
+    "brooks"
+  ],
+  "texto": "Joe Brooks (n. 18 de mayo de 1987) es un cantautor y músico británico. Brooks comenzó como un músico de Myspace cuando tenía 17 años y ganó popularidad en el sitio, mientras que lanzó de dos EP independientes. En 2008 fue llamado el \"Artista número 1 sin firma\" del Reino Unido en MySpace y había acumulado 11 millones de reproducciones de la canción.​ En 2009 firmó con Lava Records de Jason Flom y Universal Republic Records, donde lanzó su primer álbum y de grandes discográficas, Constellation Me, en 2010.​ Después de su salida de lava/Universal en 2011, él lanzó un EP independiente fan-financiado, A Reason To Swim, más tarde ese año.",
+  "enlaces": [
+    "wiki_prueba_149",
+    "wiki_prueba_475"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Joe_Brooks. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_149",
+    "wiki_prueba_475"
+  ]
+}

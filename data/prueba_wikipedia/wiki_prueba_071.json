@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_071",
+  "titulo": "Rallus tenuirostris",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "rallus",
+    "tenuirostris"
+  ],
+  "texto": "El rascón azteca o rascón mexicano (Rallus tenuirostris)​​ es una especie de ave gruiforme de la familia Rallidae endémica de México.",
+  "enlaces": [
+    "wiki_prueba_057",
+    "wiki_prueba_439",
+    "wiki_prueba_060"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Rallus_tenuirostris. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_057",
+    "wiki_prueba_439",
+    "wiki_prueba_060"
+  ]
+}

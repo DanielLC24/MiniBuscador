@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_061",
+  "titulo": "Flaín Éctaz",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "flaín",
+    "éctaz"
+  ],
+  "texto": "Flaín Éctaz (fl. 932-c. 950) fue comandante del ejército de Ramiro II de León, tatarabuelo por la rama paterna del Cid, y cuarto abuelo de su esposa Jimena Díaz. Luchó al frente de las tropas de Ramiro II durante la rebelión de los Banu Gómez y los Ansúrez, que apoyaban a su hermano Alfonso IV. Según el historiador hispanomusulmán Ibn Hayyan: En 950, su hijo Fernando aparece en la documentación de la Catedral de Astorga, como hijo de Flaín Éctaz, cuando dona un molino a Santa María de Camarzana.​",
+  "enlaces": [
+    "wiki_prueba_156",
+    "wiki_prueba_438",
+    "wiki_prueba_231"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fla%C3%ADn_%C3%89ctaz. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_156",
+    "wiki_prueba_438",
+    "wiki_prueba_231"
+  ]
+}

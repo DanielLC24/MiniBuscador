@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_116",
+  "titulo": "José de la Serna",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "josé",
+    "serna"
+  ],
+  "texto": "José de la Serna y Martínez de Hinojosa, I conde de los Andes (Jerez de la Frontera, 1 de mayo de 1770 - Cádiz, 6 de julio de 1832), fue un noble, militar y administrador virreinal español que ostentó el cargo de virrey del Perú en la etapa final del Imperio español en América del Sur.",
+  "enlaces": [
+    "wiki_prueba_190",
+    "wiki_prueba_091"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Jos%C3%A9_de_la_Serna. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_190",
+    "wiki_prueba_091"
+  ]
+}

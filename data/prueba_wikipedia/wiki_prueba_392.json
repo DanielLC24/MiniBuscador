@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_392",
+  "titulo": "Oja Kodar",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "oja",
+    "kodar"
+  ],
+  "texto": "Oja Kodar (Zagreb, Reino de Yugoslavia, 1941) nacida Olga Palinkaš es una actriz, guionista y directora croata, compartió vida con Orson Welles desde 1962 durante los últimos años de la vida del director.​",
+  "enlaces": [
+    "wiki_prueba_345",
+    "wiki_prueba_344",
+    "wiki_prueba_459"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Oja_Kodar. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_345",
+    "wiki_prueba_344",
+    "wiki_prueba_459"
+  ]
+}

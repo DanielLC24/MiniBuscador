@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_275",
+  "titulo": "Funduq Kettanine",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "funduq",
+    "kettanine"
+  ],
+  "texto": "El Funduq Kettanin (en árabe: فندق الكتانين), Foundouk Kettanine o Funduq Jdid, es un funduq situado en Fes el Bali, la antigua medina de Fez. Fue construido a finales del siglo XIX por Haj Houssein Bennani, el funcionario a cargo de los bienes habices durante el reinado de Hasán I (1873-1894). Fue utilizado principalmente como alojamiento para los comerciantes que visitaban la ciudad. En 2016, el funduq fue restaurado, como parte de un programa de rehabilitación, que abarcó 26 monumentos de la ciudad.​​​​",
+  "enlaces": [
+    "wiki_prueba_438",
+    "wiki_prueba_195"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Funduq_Kettanine. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_438",
+    "wiki_prueba_195"
+  ]
+}

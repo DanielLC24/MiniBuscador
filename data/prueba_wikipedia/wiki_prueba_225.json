@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_225",
+  "titulo": "Diócesis de Kalisz",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "diócesis",
+    "kalisz"
+  ],
+  "texto": "La diócesis de Kalisz (en latín: Dioecesis Calissiensis y en polaco: Diecezja kaliska) es una circunscripción eclesiástica de la Iglesia católica en Polonia. Se trata de una diócesis latina, sufragánea de la arquidiócesis de Poznan. Desde el 25 de enero de 2021 su obispo es Damian Bryl.",
+  "enlaces": [
+    "wiki_prueba_220",
+    "wiki_prueba_028"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Di%C3%B3cesis_de_Kalisz. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_220",
+    "wiki_prueba_028"
+  ]
+}

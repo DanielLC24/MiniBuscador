@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_436",
+  "titulo": "Milton (condado de Chittenden)",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "milton",
+    "condado",
+    "chittenden"
+  ],
+  "texto": "Milton es un lugar designado por el censo ubicado en el condado de Chittenden en el estado estadounidense de Vermont. En el año 2010 tenía una población de 1.861 habitantes y una densidad poblacional de 422,95 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_130",
+    "wiki_prueba_137"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Milton_(condado_de_Chittenden). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_130",
+    "wiki_prueba_137"
+  ]
+}

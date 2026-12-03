@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_482",
+  "titulo": "Niña de Antequera",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "niña",
+    "antequera"
+  ],
+  "texto": "María Barruz Martínez (Málaga, 1 de marzo de 1921​ - Sevilla, 28 de agosto de 1972) fue una cantaora española de flamenco, conocida con el nombre artístico de Niña de Antequera o La Niña de Antequera.",
+  "enlaces": [
+    "wiki_prueba_272",
+    "wiki_prueba_374",
+    "wiki_prueba_189"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ni%C3%B1a_de_Antequera. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_272",
+    "wiki_prueba_374",
+    "wiki_prueba_189"
+  ]
+}

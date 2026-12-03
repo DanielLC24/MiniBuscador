@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_354",
+  "titulo": "Jeanne de Vietinghoff",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "jeanne",
+    "vietinghoff"
+  ],
+  "texto": "Jeanne de Vietinghoff (31 de diciembre de 1875 – 15 de junio de 1926) fue una escritora belga que publicó varios libros sobre ética, mística y temas religiosos. Fue la madre del pintor y filósofo Egon von Vietinghoff.",
+  "enlaces": [
+    "wiki_prueba_280",
+    "wiki_prueba_393",
+    "wiki_prueba_043"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Jeanne_de_Vietinghoff. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_280",
+    "wiki_prueba_393",
+    "wiki_prueba_043"
+  ]
+}

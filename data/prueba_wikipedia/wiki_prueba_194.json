@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_194",
+  "titulo": "Dominik Eulberg",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "dominik",
+    "eulberg"
+  ],
+  "texto": "Dominik Eulberg, nació en 1978 en Westerwald, Alemania. Es un artista de música electrónica y DJ quien ha lanzado numerosos sencillos, así como también álbumes de larga duración en sellos tales como Cocoon Records y Traum Schallplatten. Ocasionalmente ha trabajado como guardabosques en parques nacionales en Alemania, una ocupación que planea seguir de tiempo completo en un futuro próximo después de retirarse de la música.",
+  "enlaces": [
+    "wiki_prueba_317",
+    "wiki_prueba_011",
+    "wiki_prueba_057",
+    "wiki_prueba_034"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Dominik_Eulberg. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_317",
+    "wiki_prueba_011",
+    "wiki_prueba_057",
+    "wiki_prueba_034"
+  ]
+}

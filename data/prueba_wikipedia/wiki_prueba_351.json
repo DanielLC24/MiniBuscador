@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_351",
+  "titulo": "Clara Solovera",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "clara",
+    "solovera"
+  ],
+  "texto": "Clara Irma Solovera Cortés (Santiago, 15 de mayo de 1909-Santiago, 27 de enero de 1992) fue una escritora, poetisa y pedagoga chilena. Es esencialmente recordada como compositora de música de raíz folclórica o popular chilena y como autora de rondas infantiles. Ganó la competición folclórica del Festival Internacional de la Canción de Viña del Mar en 1963 con la canción «Álamo huacho», interpretada por Los Huasos Quincheros. Algunos la consideran folclorista dado que su obra se amalgama hermosamente asimilándose al folclore, especialmente con la tonada, de la que pobló el patrimonio musical chileno, y puesto que algunas de sus melodías están en franco proceso de folclorización. Ella misma hacía hincapié en el hecho de que sus creaciones no provenían de la recopilación del saber popular sino de su propia imaginación y corazón. Fue, sin grado ni título formal, una musicóloga chilena.​",
+  "enlaces": [
+    "wiki_prueba_482",
+    "wiki_prueba_322",
+    "wiki_prueba_368",
+    "wiki_prueba_244"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Clara_Solovera. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_482",
+    "wiki_prueba_322",
+    "wiki_prueba_368",
+    "wiki_prueba_244"
+  ]
+}

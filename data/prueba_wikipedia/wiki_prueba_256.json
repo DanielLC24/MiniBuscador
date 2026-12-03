@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_256",
+  "titulo": "Jakop Gapp",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "jakop",
+    "gapp"
+  ],
+  "texto": "Jakop Gapp (Wattens, Tirol, 26 de julio de 1897 - Berlín-Plötzensee, 13 de agosto de 1943), también conocido como Jacobo Gapp o Santiago Gapp, fue un sacerdote católico austriaco, miembro de la Compañía de María. Conocido por su actividad contra el nazismo, fue perseguido y finalmente torturado y guillotinado en una de las cárceles de la Gestapo. El papa Juan Pablo II lo beatificó el 24 de noviembre de 1996. Su memoria litúrgica se celebra el 13 de agosto.",
+  "enlaces": [
+    "wiki_prueba_253",
+    "wiki_prueba_411"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Jakop_Gapp. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_253",
+    "wiki_prueba_411"
+  ]
+}

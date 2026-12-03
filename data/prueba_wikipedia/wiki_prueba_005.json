@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_005",
+  "titulo": "Silvia Penas",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "silvia",
+    "penas"
+  ],
+  "texto": "Silvia Penas Estévez (Vigo, 6 de octubre de 1980) es una escritora gallega.",
+  "enlaces": [
+    "wiki_prueba_394",
+    "wiki_prueba_038"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Silvia_Penas. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_394",
+    "wiki_prueba_038"
+  ]
+}

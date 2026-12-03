@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_448",
+  "titulo": "Jardín Botánico del Instituto Forestal de Leópolis",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "jardín",
+    "botánico",
+    "del",
+    "instituto",
+    "forestal",
+    "leópolis"
+  ],
+  "texto": "El Jardín Botánico del Instituto Forestal de Leópolis es un arboreto y jardín botánico de unas 10,8 hectáreas de extensión, de importancia nacional, que es propiedad del Instituto Forestal de Leópolis (nombre actual, Universidad Nacional Forestal de Ucrania). Situado en Leópolis Ucrania. Es miembro del BGCI y presenta trabajos para la Agenda Internacional para la Conservación en los Jardines Botánicos. Su código de identificación internacional como institución botánica, así como las siglas de su herbario es LVOP.",
+  "enlaces": [
+    "wiki_prueba_140",
+    "wiki_prueba_493",
+    "wiki_prueba_262"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_del_Instituto_Forestal_de_Le%C3%B3polis. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_140",
+    "wiki_prueba_493",
+    "wiki_prueba_262"
+  ]
+}

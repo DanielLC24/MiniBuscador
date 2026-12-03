@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_488",
+  "titulo": "Fuerza Arequipeña",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fuerza",
+    "arequipeña"
+  ],
+  "texto": "El Movimiento Regional Fuerza Arequipeña (FA) es una organización política inscrita oficialmente el 14 de junio de 2010 ante el Registro de Organizaciones Políticas (ROP). Es una de las instituciones políticas con mayor longevidad en el Departamento de Arequipa, habiendo mantenido su vigencia legal y participación activa de manera ininterrumpida desde su fundación. ​",
+  "enlaces": [
+    "wiki_prueba_270",
+    "wiki_prueba_059",
+    "wiki_prueba_210"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fuerza_Arequipe%C3%B1a. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_270",
+    "wiki_prueba_059",
+    "wiki_prueba_210"
+  ]
+}

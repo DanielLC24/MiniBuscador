@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_054",
+  "titulo": "Susan Misner",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "susan",
+    "misner"
+  ],
+  "texto": "Susan Misner (Paterson, Nueva Jersey; 8 de febrero de 1971) es una actriz de cine y televisión y bailarina estadounidense.",
+  "enlaces": [
+    "wiki_prueba_151",
+    "wiki_prueba_288",
+    "wiki_prueba_230",
+    "wiki_prueba_476"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Susan_Misner. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_151",
+    "wiki_prueba_288",
+    "wiki_prueba_230",
+    "wiki_prueba_476"
+  ]
+}

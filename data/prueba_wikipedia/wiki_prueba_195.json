@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_195",
+  "titulo": "Shanagarry",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "shanagarry"
+  ],
+  "texto": "Shanagarry es una localidad situada en el condado de Cork de la provincia de Munster (República de Irlanda), con una población en 2016 de 538 habitantes.​ Se encuentra ubicada al suroeste del país, a poca distancia de la ciudad de Cork y de la costa del océano Atlántico.",
+  "enlaces": [
+    "wiki_prueba_010",
+    "wiki_prueba_475",
+    "wiki_prueba_205"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Shanagarry. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_010",
+    "wiki_prueba_475",
+    "wiki_prueba_205"
+  ]
+}

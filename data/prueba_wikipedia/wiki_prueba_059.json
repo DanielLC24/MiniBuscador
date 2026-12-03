@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_059",
+  "titulo": "Darnell Harris",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "darnell",
+    "harris"
+  ],
+  "texto": "Darnell Harris (Milwaukee, Wisconsin, 2 de febrero de 1992) es un exbaloncestista estadounidense que jugó como profesional durante cuatro temporadas, todas ellas en Europa. Con 2,03 metros de estatura, jugaba en la posición de alero.",
+  "enlaces": [
+    "wiki_prueba_368",
+    "wiki_prueba_041",
+    "wiki_prueba_153"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Darnell_Harris. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_368",
+    "wiki_prueba_041",
+    "wiki_prueba_153"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_113",
+  "titulo": "Severiano de Almeida",
+  "facultad_id": "ciencias_biologicas",
+  "facultad": "Facultad de Ciencias Biológicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "severiano",
+    "almeida"
+  ],
+  "texto": "Severiano de Almeida, antiguamente Nova Itália, es un municipio brasileño del estado de Rio Grande do Sul. Pertenece a la Mesorregión del Noroeste Rio-Grandense y a la Microrregión de Erechim. Discurren por el municipio las aguas del Río Uruguay, y limita con los municipios de Santa Catarina, Mariano Moro, Três Arroios, Viadutos y Marcelino Ramos. Se encuentra ubicado a una latitud de 27º 26' Sur y una longitud de 52º 8' Oeste, estando a una altitud de 606 metros sobre el nivel del mar. Su población aproximada el año 2010 era de 3.842 habitantes. Ocupa una superficie de 167,6 km².​",
+  "enlaces": [
+    "wiki_prueba_116",
+    "wiki_prueba_041",
+    "wiki_prueba_077"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Severiano_de_Almeida. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_116",
+    "wiki_prueba_041",
+    "wiki_prueba_077"
+  ]
+}

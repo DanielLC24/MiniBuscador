@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_433",
+  "titulo": "Chano Scotty",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "chano",
+    "scotty"
+  ],
+  "texto": "Chano Scotty fue un músico y director de orquesta argentino. Fue el fundador de una orquesta que tuvo repercusión tanto en su país como el exterior El Combo Latino.",
+  "enlaces": [
+    "wiki_prueba_304",
+    "wiki_prueba_065",
+    "wiki_prueba_148",
+    "wiki_prueba_298"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Chano_Scotty. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_304",
+    "wiki_prueba_065",
+    "wiki_prueba_148",
+    "wiki_prueba_298"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_020",
+  "titulo": "Caleb Wilson",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "caleb",
+    "wilson"
+  ],
+  "texto": "Caleb Noah Sheldon Wilson (Atlanta, Georgia, 18 de julio de 2006) es un jugador de baloncesto estadounidense que pertenece a la plantilla de los Chicago Bulls de la NBA. Mide 2,08 metros y juega en la posición de ala-pívot.",
+  "enlaces": [
+    "wiki_prueba_017",
+    "wiki_prueba_285",
+    "wiki_prueba_184",
+    "wiki_prueba_004"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Caleb_Wilson. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_017",
+    "wiki_prueba_285",
+    "wiki_prueba_184",
+    "wiki_prueba_004"
+  ]
+}

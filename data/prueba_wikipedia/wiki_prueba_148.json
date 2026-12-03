@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_148",
+  "titulo": "Tyrone (Pensilvania)",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "tyrone",
+    "pensilvania"
+  ],
+  "texto": "Tyrone es un borough ubicado en el condado de Blair en el estado estadounidense de Pensilvania. En el año 2000 tenía una población de 5,528 habitantes y una densidad poblacional de 1,056.6 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_275",
+    "wiki_prueba_156",
+    "wiki_prueba_131",
+    "wiki_prueba_464"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Tyrone_(Pensilvania). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_275",
+    "wiki_prueba_156",
+    "wiki_prueba_131",
+    "wiki_prueba_464"
+  ]
+}

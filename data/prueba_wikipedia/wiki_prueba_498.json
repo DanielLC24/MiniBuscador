@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_498",
+  "titulo": "Manuel Santiago Aguirre",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "manuel",
+    "santiago",
+    "aguirre"
+  ],
+  "texto": "Manuel Santiago Aguirre (Ablitas, Navarrra, España, 14 de mayo de 1715-Magdalena, Jalisco, Nueva España el 25 de septiembre de 1768), más conocido como el P. Manuel Aguirre, fue un sacerdote, misionero, jesuita, visitador provincial y traductor en el noroeste de la Nueva España, que ejerció gran parte de su ministerio de evangelización desde Bacadéhuachi, apoyando a su superior en principalmente en lo que hoy es el Estado de Sonora,​ que fue de los expulsados en 1767 y falleció camino al exilio.",
+  "enlaces": [
+    "wiki_prueba_357",
+    "wiki_prueba_167",
+    "wiki_prueba_174",
+    "wiki_prueba_263"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Manuel_Santiago_Aguirre. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_357",
+    "wiki_prueba_167",
+    "wiki_prueba_174",
+    "wiki_prueba_263"
+  ]
+}

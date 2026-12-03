@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_143",
+  "titulo": "Coësmes",
+  "facultad_id": "ciencias_comunicacion",
+  "facultad": "Facultad de Ciencias de la Comunicación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "coësmes"
+  ],
+  "texto": "Coësmes es una población y comuna francesa, situada en la región de Bretaña, departamento de Ille y Vilaine, en el distrito de Rennes y cantón de Retiers.",
+  "enlaces": [
+    "wiki_prueba_095",
+    "wiki_prueba_401"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Co%C3%ABsmes. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_095",
+    "wiki_prueba_401"
+  ]
+}

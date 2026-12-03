@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_089",
+  "titulo": "Sonabia",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "sonabia"
+  ],
+  "texto": "Sonabia es una localidad española del municipio de Castro-Urdiales, en la comunidad autónoma de Cantabria. En 2008 contaba con una población de 49 habitantes (INE).",
+  "enlaces": [
+    "wiki_prueba_452",
+    "wiki_prueba_325"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Sonabia. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_452",
+    "wiki_prueba_325"
+  ]
+}

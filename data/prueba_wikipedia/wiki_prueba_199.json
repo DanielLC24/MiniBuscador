@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_199",
+  "titulo": "Friedrich Ohmann",
+  "facultad_id": "ciencias_fisico_matematicas",
+  "facultad": "Facultad de Ciencias Físico Matemáticas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "friedrich",
+    "ohmann"
+  ],
+  "texto": "Friedrich Ohmann (Lviv, Ucrania, 21 de diciembre de 1858-Viena, 6 de abril de 1927) fue un arquitecto y profesor austríaco considerado como uno de los más importantes de su tiempo.​",
+  "enlaces": [
+    "wiki_prueba_347",
+    "wiki_prueba_237",
+    "wiki_prueba_122"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Friedrich_Ohmann. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_347",
+    "wiki_prueba_237",
+    "wiki_prueba_122"
+  ]
+}

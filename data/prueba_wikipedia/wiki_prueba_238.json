@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_238",
+  "titulo": "Hieracium reversidens",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hieracium",
+    "reversidens"
+  ],
+  "texto": "Hieracium reversidens es una especie​​​ de planta con flor del género Hieracium, de la familia Asteraceae, orden Asterales.",
+  "enlaces": [
+    "wiki_prueba_192",
+    "wiki_prueba_394",
+    "wiki_prueba_049",
+    "wiki_prueba_189"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Hieracium_reversidens. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_192",
+    "wiki_prueba_394",
+    "wiki_prueba_049",
+    "wiki_prueba_189"
+  ]
+}

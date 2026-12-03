@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_240",
+  "titulo": "Bandera de Wisconsin",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "bandera",
+    "wisconsin"
+  ],
+  "texto": "La bandera del estado de Wisconsin tiene un fondo azul cargado con el escudo de armas del estado. Oficialmente diseñado en 1863 (debido a los regimientos de Wisconsin quería una bandera para el uso del campo de batalla), la bandera fue modificada para añadir \"Wisconsin\" y \"1848\" en 1981. El año 1848 es cuando Wisconsin fue admitido en los Estados Unidos como un estado.​​",
+  "enlaces": [
+    "wiki_prueba_367",
+    "wiki_prueba_063",
+    "wiki_prueba_377",
+    "wiki_prueba_300"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Bandera_de_Wisconsin. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_367",
+    "wiki_prueba_063",
+    "wiki_prueba_377",
+    "wiki_prueba_300"
+  ]
+}

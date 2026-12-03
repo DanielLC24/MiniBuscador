@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_405",
+  "titulo": "Telescopio MAGIC",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "telescopio",
+    "magic"
+  ],
+  "texto": "MAGIC significa Major Atmospheric Gamma-ray Imaging Cherenkov Telescope, o sea \"Telescopio de rayos gamma por emisión de radiación Cherenkov en la atmósfera\". Está localizado en el Observatorio del Roque de los Muchachos en La Palma (Islas Canarias). Tras su construcción en 2004, MAGIC era un solo telescopio Cherenkov con un espejo segmentado de 17 metros de diámetro y un área de 240 metros cuadrados, capaz de detectar los destellos de luz producidos en la atmósfera por rayos cósmicos. En 2008 se le unió un segundo telescopio, un clon del anterior, apodado MAGIC-II.​ Operado junto al primero, mejora sustancialmente su resolución angular y su sensibilidad.",
+  "enlaces": [
+    "wiki_prueba_496",
+    "wiki_prueba_135"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Telescopio_MAGIC. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_496",
+    "wiki_prueba_135"
+  ]
+}

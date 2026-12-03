@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_465",
+  "titulo": "Luis Dyer",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "luis",
+    "dyer"
+  ],
+  "texto": "Luis Williams Dyer Fernández (Lima, 3 de julio de 1976)​ es un empresario y político peruano.​ Actualmente es el ministro de Salud en el gobierno de Keiko Fujimori.",
+  "enlaces": [
+    "wiki_prueba_042",
+    "wiki_prueba_098",
+    "wiki_prueba_049"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Luis_Dyer. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_042",
+    "wiki_prueba_098",
+    "wiki_prueba_049"
+  ]
+}

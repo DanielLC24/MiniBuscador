@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_402",
+  "titulo": "Iglesia de Santa Eugenia (Santa Eugènia de Nerellà)",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "iglesia",
+    "santa",
+    "eugenia",
+    "eugènia",
+    "nerellà"
+  ],
+  "texto": "La iglesia de Santa Eugenia es una iglesia románica localizada en la entidad de población de Santa Eugènia de Nerellà perteneciente al municipio de Bellver de Cerdaña en la comarca de la Cerdaña.",
+  "enlaces": [
+    "wiki_prueba_151",
+    "wiki_prueba_210",
+    "wiki_prueba_481"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Iglesia_de_Santa_Eugenia_(Santa_Eug%C3%A8nia_de_Nerell%C3%A0). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_151",
+    "wiki_prueba_210",
+    "wiki_prueba_481"
+  ]
+}

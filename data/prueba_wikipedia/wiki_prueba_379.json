@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_379",
+  "titulo": "Altura (Castellón)",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "altura",
+    "castellón"
+  ],
+  "texto": "Altura es un municipio español ubicado en la Comunidad Valenciana. Localizado en la comarca del Alto Palancia, el término municipal forma el límite entre las provincias de Castellón —a la que pertenece— y de Valencia. Está situada en el valle del río Palancia, el camino natural que une Aragón con la costa mediterránea. Se trata de un municipio de interior enclavado en plena Sierra Calderona cuyo mayor pico, el Montmayor, se encuentra en el Altura. El término municipal ocupa una extensión de 129,47 km²​ y cuenta con una población de 3849 habitantes (INE 2025).​ En Altura se sitúa la Cartuja de Vall de Cristo, uno de los centros religiosos más importantes del antiguo Reino de Valencia en funcionamiento durante 6 siglos, que además ostentaba señorío temporal y eclesiástico sobre diversas poblaciones y mantenía el control económico del lugar. Relacionado con ella, el santuario de la Cueva Santa es un importante foco de peregrinaciones procedentes de la propia comarca y otras cercanas por la devoción a la Virgen de la Cueva Santa.",
+  "enlaces": [
+    "wiki_prueba_278",
+    "wiki_prueba_239",
+    "wiki_prueba_431"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Altura_(Castell%C3%B3n). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_278",
+    "wiki_prueba_239",
+    "wiki_prueba_431"
+  ]
+}

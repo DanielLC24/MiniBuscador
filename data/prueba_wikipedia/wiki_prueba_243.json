@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_243",
+  "titulo": "Fernando Ortuño Blasco",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fernando",
+    "ortuño",
+    "blasco"
+  ],
+  "texto": "Fernando Ortuño Blasco (Granollers, Barcelona, 12 de octubre de 1945-ibídem, 13 de julio de 2015) fue un futbolista español que jugaba en la demarcación de delantero.",
+  "enlaces": [
+    "wiki_prueba_348",
+    "wiki_prueba_177",
+    "wiki_prueba_475"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fernando_Ortu%C3%B1o_Blasco. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_348",
+    "wiki_prueba_177",
+    "wiki_prueba_475"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_464",
+  "titulo": "AOC Chablis",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "aoc",
+    "chablis"
+  ],
+  "texto": "El chablis es un vino blanco producido en Borgoña, dentro del municipio de Chablis (Yonne). El reconocimiento del Chablis como appellation d'origine contrôlée (AOC) data de 1935.​ A partir de 1973, es una denominación de origen protegida (PDO) ante la Unión Europea.​",
+  "enlaces": [
+    "wiki_prueba_418",
+    "wiki_prueba_066",
+    "wiki_prueba_382",
+    "wiki_prueba_036"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/AOC_Chablis. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_418",
+    "wiki_prueba_066",
+    "wiki_prueba_382",
+    "wiki_prueba_036"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_255",
+  "titulo": "Atentado de Villavicencio de 2026",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "atentado",
+    "villavicencio",
+    "2026"
+  ],
+  "texto": "El atentado de Villavicencio de 2026 fue un atentado terrorista ocurrido el 23 de noviembre de 2026 en Villavicencio, Colombia.​ En el ataque se utilizó un camioneta bomba que estalló en la zona comercial en las inmediaciones de la Gobernación del Meta, donde las autoridades locales entregaron el balance de 23 heridos entre los incluidos están seis de estado de gravedad.​​",
+  "enlaces": [
+    "wiki_prueba_283",
+    "wiki_prueba_094",
+    "wiki_prueba_240",
+    "wiki_prueba_260"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Atentado_de_Villavicencio_de_2026. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_283",
+    "wiki_prueba_094",
+    "wiki_prueba_240",
+    "wiki_prueba_260"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_132",
+  "titulo": "Crimen y castigo (película de 1935)",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "crimen",
+    "castigo",
+    "película",
+    "1935"
+  ],
+  "texto": "Crimen y castigo (título original Crime and Punishment) es una película dramática estadounidense dirigida por Josef von Sternberg, y estrenada en 1935.",
+  "enlaces": [
+    "wiki_prueba_419",
+    "wiki_prueba_170",
+    "wiki_prueba_474"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Crimen_y_castigo_(pel%C3%ADcula_de_1935). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_419",
+    "wiki_prueba_170",
+    "wiki_prueba_474"
+  ]
+}

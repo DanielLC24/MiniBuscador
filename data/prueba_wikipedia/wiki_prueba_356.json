@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_356",
+  "titulo": "Eostaffella",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "eostaffella"
+  ],
+  "texto": "Eostaffella es un género de foraminífero bentónico de la subfamilia Pseudostaffellinae, de la familia Ozawainellidae, de la superfamilia Fusulinoidea, del suborden Fusulinina​ y del orden Fusulinida.​ Su especie tipo es Staffella (Eostaffella) parastruvei. Su rango cronoestratigráfico abarca desde el Viseense (Carbonífero inferior) hasta el Moscoviense (Carbonífero superior).",
+  "enlaces": [
+    "wiki_prueba_129",
+    "wiki_prueba_182",
+    "wiki_prueba_405"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Eostaffella. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_129",
+    "wiki_prueba_182",
+    "wiki_prueba_405"
+  ]
+}

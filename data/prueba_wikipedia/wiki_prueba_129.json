@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_129",
+  "titulo": "Wintersburg",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "wintersburg"
+  ],
+  "texto": "Wintersburg es un lugar designado por el censo ubicado en el condado de Maricopa en el estado estadounidense de Arizona. En el Censo de 2010 tenía una población de 136 habitantes y una densidad poblacional de 106,08 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_341",
+    "wiki_prueba_135",
+    "wiki_prueba_442",
+    "wiki_prueba_050"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Wintersburg. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_341",
+    "wiki_prueba_135",
+    "wiki_prueba_442",
+    "wiki_prueba_050"
+  ]
+}

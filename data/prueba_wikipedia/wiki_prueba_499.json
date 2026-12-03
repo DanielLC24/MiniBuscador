@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_499",
+  "titulo": "Hawker Duiker",
+  "facultad_id": "psicologia",
+  "facultad": "Facultad de Psicología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hawker",
+    "duiker"
+  ],
+  "texto": "El Hawker Duiker fue un avión inusual y sin éxito. Fue el primer diseño en Hawker bajo la dirección de un nuevo diseñador jefe, el Capitán Thomson, en 1922. Gran parte del equipo y las piezas eran propiedad de otra compañía aeronáutica, Vickers, que compartía el aeródromo de Brooklands con Hawker. El Duiker era un monoplano con ala en parasol en una época en la que predominaba el biplano.",
+  "enlaces": [
+    "wiki_prueba_228",
+    "wiki_prueba_406"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Hawker_Duiker. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_228",
+    "wiki_prueba_406"
+  ]
+}

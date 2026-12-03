@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_317",
+  "titulo": "Leon Narbey",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "leon",
+    "narbey"
+  ],
+  "texto": "Leon Gordon Alexander Narbey (2 de agosto de 1947) es un director de fotografía de Nueva Zelanda.",
+  "enlaces": [
+    "wiki_prueba_365",
+    "wiki_prueba_073"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Leon_Narbey. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_365",
+    "wiki_prueba_073"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_298",
+  "titulo": "Volcán Arizaro",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "volcán",
+    "arizaro"
+  ],
+  "texto": "El volcán Arizaro es un estratovolcán considerado extinto, que se encuentra en la provincia de Salta (Argentina), más precisamente en el departamento de Los Andes y dentro de la puna de Atacama, a pocos kilómetros de la frontera de Chile. Su altitud es de 5754 m s. n. m. y es desconocida la fecha de su última erupción.",
+  "enlaces": [
+    "wiki_prueba_419",
+    "wiki_prueba_439"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Volc%C3%A1n_Arizaro. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_419",
+    "wiki_prueba_439"
+  ]
+}

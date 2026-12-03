@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_049",
+  "titulo": "Anstey (Hertfordshire)",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "anstey",
+    "hertfordshire"
+  ],
+  "texto": "Anstey es una parroquia civil y un pueblo del distrito de East Hertfordshire, en el condado de Hertfordshire (Inglaterra).",
+  "enlaces": [
+    "wiki_prueba_418",
+    "wiki_prueba_473"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Anstey_(Hertfordshire). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_418",
+    "wiki_prueba_473"
+  ]
+}

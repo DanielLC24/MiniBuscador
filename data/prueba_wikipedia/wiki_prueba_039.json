@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_039",
+  "titulo": "Roberto Angelini",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "roberto",
+    "angelini"
+  ],
+  "texto": "Roberto Angelini Rossi (Ferrara, 30 de julio de 1948) es un ingeniero y empresario italiano nacionalizado chileno, líder del grupo Angelini, uno de los mayores grupos económicos del país sudamericano.",
+  "enlaces": [
+    "wiki_prueba_107",
+    "wiki_prueba_178",
+    "wiki_prueba_497",
+    "wiki_prueba_154"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Roberto_Angelini. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_107",
+    "wiki_prueba_178",
+    "wiki_prueba_497",
+    "wiki_prueba_154"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_080",
+  "titulo": "Salzburgarena",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "salzburgarena"
+  ],
+  "texto": "El Salzburgarena es una sala multiusos situada en el distrito de Liefering en la ciudad de Salzburgo, Austria. El recinto diseñado con una impresionante cúpula de madera fue inaugurado el 7 de diciembre de 2003 con un concierto de la Orquesta Filarmónica de Viena. Dependiendo de la configuración de sus asientos y tribunas alcanza una capacidad aproximada para 6.700 espectadores.​ El lugar es apto para las más variadas actividades como sala de eventos, convenciones, ferias de muestras, conciertos y espectáculos. De igual manera para la práctica de eventos deportivos bajo techo. Cada año, unos 65 eventos tienen lugar en el Salzburgarena y atraen a más de 100.000 visitantes.",
+  "enlaces": [
+    "wiki_prueba_011",
+    "wiki_prueba_173",
+    "wiki_prueba_308"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Salzburgarena. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_011",
+    "wiki_prueba_173",
+    "wiki_prueba_308"
+  ]
+}

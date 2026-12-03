@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_319",
+  "titulo": "Biblioteca Municipal Galo Sepúlveda Fuentes",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "biblioteca",
+    "municipal",
+    "galo",
+    "sepúlveda",
+    "fuentes"
+  ],
+  "texto": "La Biblioteca Municipal Galo Sepúlveda Fuentes (también llamada Centro Cultural Municipal Galo Sepúlveda,​ o simplemente Biblioteca Galo Sepúlveda)​​ es un centro bibliográfico de la ciudad de Temuco, Chile, ubicado en avenida Arturo Prat 42.​ Es una de las bibliotecas que dependen de la Municipalidad de Temuco,​ la más grande de la Región de La Araucanía.​ Fue fundada el 20 de mayo de 1922, durante la administración municipal del alcalde Juan Cabezas Foster.​​ Fue establecida por el profesor y filántropo Galo Sepúlveda Fuentes,quien fue su director entre 1947 y 1972.​ Anualmente, brinda más de cuatrocientos mil servicios a la comunidad, entre los que se consideran los préstamos de diarios, revistas y libros, las clases de computación y las actividades de extensión cultural. Cuenta con dos salas de lectura, Pablo Neruda (con servicio gratuito de Internet) y Gabriela Mistral (con los libros de ciencias y humanidades, enciclopedias completas y la colección personal de don Galo Sepúlveda).​ En total, poseen veintisiete mil textos.​ La biblioteca posee, además, una hemeroteca con películas en VHS y una colección del diario El Austral que va desde 1932 a la fecha (aunque solamente se prestan…",
+  "enlaces": [
+    "wiki_prueba_004",
+    "wiki_prueba_339"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Biblioteca_Municipal_Galo_Sep%C3%BAlveda_Fuentes. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_004",
+    "wiki_prueba_339"
+  ]
+}

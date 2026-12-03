@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_404",
+  "titulo": "Chilly Gonzales",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "chilly",
+    "gonzales"
+  ],
+  "texto": "Chilly Gonzales (nacido como Jason Charles Beck, 20 de marzo de 1972) es un músico, compositor, cantante y productor musical canadiense que ha vivido en Berlín y París y ahora vive en Colonia en Alemania.​",
+  "enlaces": [
+    "wiki_prueba_287",
+    "wiki_prueba_110",
+    "wiki_prueba_376"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Chilly_Gonzales. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_287",
+    "wiki_prueba_110",
+    "wiki_prueba_376"
+  ]
+}

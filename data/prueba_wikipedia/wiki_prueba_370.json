@@ -1,0 +1,29 @@
+{
+  "id": "wiki_prueba_370",
+  "titulo": "Did You Hear About the Morgans?",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "did",
+    "you",
+    "hear",
+    "about",
+    "the",
+    "morgans"
+  ],
+  "texto": "Did You Hear About The Morgans? (titulada:¿Qué fue de los Morgan? en España y ¿Y dónde están los Morgan? en Hispanoamérica), es una comedia romántica estrenada el 18 de diciembre de 2009 en Estados Unidos y el 8 y 18 de enero de 2010 en España y México, respectivamente. Protagonizada por Hugh Grant y Sarah Jessica Parker. Dirigida por Marc Lawrence.",
+  "enlaces": [
+    "wiki_prueba_017",
+    "wiki_prueba_080",
+    "wiki_prueba_307",
+    "wiki_prueba_283"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Did_You_Hear_About_the_Morgans%3F. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_017",
+    "wiki_prueba_080",
+    "wiki_prueba_307",
+    "wiki_prueba_283"
+  ]
+}

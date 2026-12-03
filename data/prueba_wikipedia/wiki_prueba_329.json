@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_329",
+  "titulo": "Acueducto Mathur",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "acueducto",
+    "mathur"
+  ],
+  "texto": "El Acueducto Mathur​ (en tamil: மாத்தூர் தொட்டிப் பாலம) es un acueducto en el sur de la India, en el distrito de Kanyakumari del estado de Tamil Nadu. Construido sobre el río Pahrali (también llamado Parazhiyar), que toma su nombre de Mathur, una aldea cerca del acueducto, el cual está a una distancia de unos 3 kilómetros de la ciudad Thiruvattar y a unos 60 km del Kanyakumari, la ciudad más al sur de la India. Es uno de los acueductos más largos y más altos en el sur de Asia], y también es un lugar turístico popular en el distrito de Kanyakumari. La estación de tren más cercana es la estación de tren Kullithurai que está a unos 15 kilómetros y el aeropuerto más cercano es el Aeropuerto Internacional de Trivandrum, que es de unos 70 kilómetros.",
+  "enlaces": [
+    "wiki_prueba_384",
+    "wiki_prueba_061",
+    "wiki_prueba_150"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Acueducto_Mathur. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_384",
+    "wiki_prueba_061",
+    "wiki_prueba_150"
+  ]
+}

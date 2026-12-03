@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_133",
+  "titulo": "Hexagonal de Ascenso o Permanencia de 2017",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hexagonal",
+    "ascenso",
+    "permanencia",
+    "2017"
+  ],
+  "texto": "El Hexagonal de Ascenso o Permanencia permitirá a los 6 equipos participantes enfrentarse para quedar entre los dos primeros del torneo y así participar en la Liga Nacional Superior de Voleibol Femenino 2017-18. Participan los tres últimos de la Liga Nacional Superior de Voleibol Femenino 2016-17 (Túpac Amaru, Sport Performance Volleyball y Deportivo Alianza) y los tres primeros de la Liga Nacional Intermedia (Divino Maestro, Rebaza Acosta y Star Net).",
+  "enlaces": [
+    "wiki_prueba_043",
+    "wiki_prueba_443"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Hexagonal_de_Ascenso_o_Permanencia_de_2017. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_043",
+    "wiki_prueba_443"
+  ]
+}

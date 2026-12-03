@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_458",
+  "titulo": "Luis María Otiñano",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "luis",
+    "maría",
+    "otiñano"
+  ],
+  "texto": "Luis María Otiñano Sáenz (Llodio, Álava, España, 18 de mayo de 1943 — Málaga, España, 27 de mayo de 1997) fue un futbolista español que se desempeñaba como delantero. Falleció con cincuenta y cuatro años de edad en un accidente de motocicleta.​​ Desde 1998, el Real Club el Candado de Málaga entrega un trofeo con su nombre y en su memoria a los valores humanos en el deporte, trofeo que han recibido Vicente del Bosque, Sergio Scariolo, Dana Cervantes o Miguel Ángel Jimenez entre otros deportistas.",
+  "enlaces": [
+    "wiki_prueba_025",
+    "wiki_prueba_179",
+    "wiki_prueba_437",
+    "wiki_prueba_306"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Luis_Mar%C3%ADa_Oti%C3%B1ano. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_025",
+    "wiki_prueba_179",
+    "wiki_prueba_437",
+    "wiki_prueba_306"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_036",
+  "titulo": "Vietnam National Tobacco Corporation",
+  "facultad_id": "arquitectura",
+  "facultad": "Facultad de Arquitectura",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "vietnam",
+    "national",
+    "tobacco",
+    "corporation"
+  ],
+  "texto": "Vietnam National Tobacco Corporation o Vinataba es la única empresa tabacalera de Vietnam, con sede en Hanói.",
+  "enlaces": [
+    "wiki_prueba_314",
+    "wiki_prueba_231",
+    "wiki_prueba_317"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Vietnam_National_Tobacco_Corporation. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_314",
+    "wiki_prueba_231",
+    "wiki_prueba_317"
+  ]
+}

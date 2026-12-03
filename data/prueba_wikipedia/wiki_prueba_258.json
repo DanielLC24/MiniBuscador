@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_258",
+  "titulo": "Toadfish Rebecchi",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "toadfish",
+    "rebecchi"
+  ],
+  "texto": "Jarrod Vincenzo \"Toadfish\" Rebecchi (también conocido como: \"Toadie\") es un personaje ficticio de la serie de televisión australiana Neighbours, interpretado por el actor australiano Ryan Moloney desde el 8 de febrero de 1995, hasta ahora.",
+  "enlaces": [
+    "wiki_prueba_050",
+    "wiki_prueba_092"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Toadfish_Rebecchi. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_050",
+    "wiki_prueba_092"
+  ]
+}

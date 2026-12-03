@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_396",
+  "titulo": "Estación de Calafell",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "estación",
+    "calafell"
+  ],
+  "texto": "Calafell es una estación ferroviaria situada en el municipio español de Calafell en la provincia de Tarragona, comunidad autónoma de Cataluña. Dispone de servicios de Media Distancia. Forma parte también de la línea R2 Sur de Cercanías Barcelona.",
+  "enlaces": [
+    "wiki_prueba_026",
+    "wiki_prueba_136",
+    "wiki_prueba_162"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Calafell. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_026",
+    "wiki_prueba_136",
+    "wiki_prueba_162"
+  ]
+}

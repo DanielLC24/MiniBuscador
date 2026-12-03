@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_268",
+  "titulo": "Ryan Patrick Nolan",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ryan",
+    "patrick",
+    "nolan"
+  ],
+  "texto": "Ryan Patrick Nolan (Condado de Clare, 17 de febrero de 1999) es un futbolista irlandés que juega de defensa central en el Linfield de la NIFL Premiership de Irlanda del Norte.",
+  "enlaces": [
+    "wiki_prueba_039",
+    "wiki_prueba_195",
+    "wiki_prueba_072"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ryan_Patrick_Nolan. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_039",
+    "wiki_prueba_195",
+    "wiki_prueba_072"
+  ]
+}

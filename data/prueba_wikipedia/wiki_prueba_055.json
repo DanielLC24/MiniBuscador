@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_055",
+  "titulo": "Altair (São Paulo)",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "altair",
+    "são",
+    "paulo"
+  ],
+  "texto": "Altair es un municipio brasilero del estado de São Paulo. Se localiza a una latitud 20,31 Sur y a una longitud 49,03 Oeste. La ciudad tiene una población estimada de 4211 habitantes.​ Altair pertenece a la Microrregión de São José do Río Preto.",
+  "enlaces": [
+    "wiki_prueba_190",
+    "wiki_prueba_296"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Altair_(S%C3%A3o_Paulo). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_190",
+    "wiki_prueba_296"
+  ]
+}

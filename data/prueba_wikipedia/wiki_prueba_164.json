@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_164",
+  "titulo": "El hotel New Hampshire",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "hotel",
+    "new",
+    "hampshire"
+  ],
+  "texto": "El Hotel New Hampshire es una novela del escritor John Irving escrita en 1981.​​ La novela es narrada por John Berry, quien es testigo durante tres décadas de la búsqueda inalcanzable de su padre por recrear un paraíso perdido que parece irrecuperable.",
+  "enlaces": [
+    "wiki_prueba_433",
+    "wiki_prueba_303"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/El_hotel_New_Hampshire. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_433",
+    "wiki_prueba_303"
+  ]
+}

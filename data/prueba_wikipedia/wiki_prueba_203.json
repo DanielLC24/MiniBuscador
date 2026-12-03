@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_203",
+  "titulo": "Ceroctis delogoensis",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ceroctis",
+    "delogoensis"
+  ],
+  "texto": "Ceroctis delogoensis es una especie de coleóptero de la familia Meloidae.",
+  "enlaces": [
+    "wiki_prueba_254",
+    "wiki_prueba_391",
+    "wiki_prueba_041"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ceroctis_delogoensis. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_254",
+    "wiki_prueba_391",
+    "wiki_prueba_041"
+  ]
+}

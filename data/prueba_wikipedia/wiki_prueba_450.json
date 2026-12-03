@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_450",
+  "titulo": "Arena primera sección",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "arena",
+    "primera",
+    "sección"
+  ],
+  "texto": "Arena primera sección es una localidad del estado mexicano de Tabasco. Es parte del municipio de Comalcalco.​",
+  "enlaces": [
+    "wiki_prueba_482",
+    "wiki_prueba_055",
+    "wiki_prueba_366"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Arena_primera_secci%C3%B3n. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_482",
+    "wiki_prueba_055",
+    "wiki_prueba_366"
+  ]
+}

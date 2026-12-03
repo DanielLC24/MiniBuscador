@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_278",
+  "titulo": "Quinto postulado de Euclides",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "quinto",
+    "postulado",
+    "euclides"
+  ],
+  "texto": "El postulado de las paralelas o quinto postulado de Euclides es el postulado número cinco del libro Los Elementos (300 a. C.), elaborado por el matemático griego Euclides. La geometría euclidiana es el estudio de la geometría que satisface todos los axiomas de Euclides, incluyendo entre éstos el quinto postulado, que es por su importancia, su proposición distintiva. Una geometría en la que el quinto postulado no se satisface, recibe el nombre de geometría no euclidiana. La geometría que es independiente del quinto postulado (i. e., asume los primeros cuatro) es conocida como geometría absoluta.",
+  "enlaces": [
+    "wiki_prueba_032",
+    "wiki_prueba_195",
+    "wiki_prueba_498",
+    "wiki_prueba_400"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Quinto_postulado_de_Euclides. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_032",
+    "wiki_prueba_195",
+    "wiki_prueba_498",
+    "wiki_prueba_400"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_215",
+  "titulo": "Trumbauersville (Pensilvania)",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "trumbauersville",
+    "pensilvania"
+  ],
+  "texto": "Trumbauersville es un borough ubicado en el condado de Bucks en el estado estadounidense de Pensilvania. En el año 2000 tenía una población de 1,059 habitantes y una densidad poblacional de 956 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_439",
+    "wiki_prueba_295",
+    "wiki_prueba_050",
+    "wiki_prueba_233"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Trumbauersville_(Pensilvania). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_439",
+    "wiki_prueba_295",
+    "wiki_prueba_050",
+    "wiki_prueba_233"
+  ]
+}

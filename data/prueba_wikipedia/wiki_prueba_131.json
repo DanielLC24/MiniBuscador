@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_131",
+  "titulo": "Fairview Park (Ohio)",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fairview",
+    "park",
+    "ohio"
+  ],
+  "texto": "Fairview Park es una ciudad ubicada en el condado de Cuyahoga en el estado estadounidense de Ohio. En el Censo de 2010 tenía una población de 16826 habitantes y una densidad poblacional de 1.388,75 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_479",
+    "wiki_prueba_446",
+    "wiki_prueba_116",
+    "wiki_prueba_041"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fairview_Park_(Ohio). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_479",
+    "wiki_prueba_446",
+    "wiki_prueba_116",
+    "wiki_prueba_041"
+  ]
+}

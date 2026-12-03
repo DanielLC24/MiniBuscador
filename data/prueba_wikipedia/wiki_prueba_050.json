@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_050",
+  "titulo": "Ramona (serie de televisión)",
+  "facultad_id": "artes",
+  "facultad": "Facultad de Artes",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ramona",
+    "serie",
+    "televisión"
+  ],
+  "texto": "Ramona es una serie de televisión chilena transmitida por Televisión Nacional de Chile y producida por Wood Producciones. Fue creada por Guillermo Calderón y dirigida por Andrés Wood. Es protagonizada por Giannina Fruttero, Paola Lattus y Belén Herrera. Con las actuaciones de Daniel Muñoz, Francisca Lewin, Roberto Farías, Andrea Freund, Roxana Naranjo, entre otros. La serie se adjudicó en el 2013 los fondos del Consejo Nacional de Televisión, evaluados en $513.362.073, para su realización.​ Las grabaciones finalizaron el 24 de octubre de 2015.",
+  "enlaces": [
+    "wiki_prueba_443",
+    "wiki_prueba_299",
+    "wiki_prueba_459",
+    "wiki_prueba_461"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ramona_(serie_de_televisi%C3%B3n). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_443",
+    "wiki_prueba_299",
+    "wiki_prueba_459",
+    "wiki_prueba_461"
+  ]
+}

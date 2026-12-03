@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_288",
+  "titulo": "Heliangelus micraster",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "heliangelus",
+    "micraster"
+  ],
+  "texto": "El colibrí lucero,​ (Heliangelus micraster), también llamado ángel del sol bronceado, ángel-del-sol chico (en Perú) o solángel chico (en Ecuador),​ es una especie de ave apodiforme de la familia Trochilidae, perteneciente al género Heliangelus. Es nativo de regiones andinas del noroeste de América del Sur.",
+  "enlaces": [
+    "wiki_prueba_213",
+    "wiki_prueba_390"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Heliangelus_micraster. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_213",
+    "wiki_prueba_390"
+  ]
+}

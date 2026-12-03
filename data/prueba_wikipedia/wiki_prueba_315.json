@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_315",
+  "titulo": "Página de memoria",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "página",
+    "memoria"
+  ],
+  "texto": "Una página, página de memoria o página virtual es un bloque contiguo de memoria virtual de longitud fija, descrito por una sola entrada en la tabla de paginación. Es la unidad de datos más pequeña para la administración de memoria en un sistema operativo de memoria virtual. De manera similar, un marco de página es el bloque contiguo de memoria física de longitud fija más pequeño en el que el sistema operativo asigna las páginas de memoria.​​​ Una transferencia de páginas entre la memoria principal y un almacenamiento auxiliar, tal como una unidad de disco duro, se denomina paginación o intercambio.​",
+  "enlaces": [
+    "wiki_prueba_163",
+    "wiki_prueba_476"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/P%C3%A1gina_de_memoria. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_163",
+    "wiki_prueba_476"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "wiki_prueba_075",
+  "titulo": "Catedral basílica del Dulce Nombre de María",
+  "facultad_id": "artes_plasticas_audiovisuales",
+  "facultad": "Facultad de Artes Plásticas y Audiovisuales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "catedral",
+    "basílica",
+    "del",
+    "dulce",
+    "nombre",
+    "maría"
+  ],
+  "texto": "La Catedral Basílica del Dulce Nombre de María (en inglés Dulce Nombre de Maria Cathedral Basilica​) es una catedral y basílica menor guameña localizada en donde estuvo la primera iglesia en Guam, construida en 1669 bajo la dirección de Diego Luis de San Vitores, enfrente de la Plaza España en Agaña, la capital. La edificación actual, construida y dedicada el 20 de abril de 1959, se asoma por encima de las palmeras y es un sitio de referencia del centro de la ciudad.",
+  "enlaces": [
+    "wiki_prueba_188",
+    "wiki_prueba_473",
+    "wiki_prueba_297",
+    "wiki_prueba_403"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_del_Dulce_Nombre_de_Mar%C3%ADa. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_188",
+    "wiki_prueba_473",
+    "wiki_prueba_297",
+    "wiki_prueba_403"
+  ]
+}

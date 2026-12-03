@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_273",
+  "titulo": "Elena Sánchez Valenzuela",
+  "facultad_id": "cultura_fisica",
+  "facultad": "Facultad de Cultura Física",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "elena",
+    "sánchez",
+    "valenzuela"
+  ],
+  "texto": "Elena Sánchez Valenzuela​ (Ciudad de México, 2 de marzo de 1900 - 30 de septiembre de 1950) fue una actriz mexicanas de cine mudo, periodista, feminista y sufragista. Valenzuela trabajó para la creación de un archivo de cine mexicano, que derivó en la Filmoteca de la UNAM. ​",
+  "enlaces": [
+    "wiki_prueba_195",
+    "wiki_prueba_248"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Elena_S%C3%A1nchez_Valenzuela. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_195",
+    "wiki_prueba_248"
+  ]
+}

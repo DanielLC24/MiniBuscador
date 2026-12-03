@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_259",
+  "titulo": "Madre de todas las marchas",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "madre",
+    "todas",
+    "las",
+    "marchas"
+  ],
+  "texto": "La Madre de todas las marchas fue una jornada de protestas celebrada el miércoles 19 de abril de 2017 en Venezuela contra el gobierno de Nicolás Maduro.​ Las protestas comenzaron después de que el Tribunal Supremo de Justicia de Venezuela disolviera la Asamblea Nacional y asumiera sus poderes legislativos el 29 de marzo de 2017 en lo que se llamó un autogolpe de Estado.​ La disolución de la Asamblea Nacional fue revocada poco después, el 1 de abril de 2017.​ Los manifestantes de la oposición originalmente marcharon pacíficamente hasta que las autoridades venezolanas bloquearon su camino, lo que provocó algunos saqueos y enfrentamientos después del enfrentamiento.​ Al final de ese día, tres venezolanos fueron asesinados, dos manifestantes y un guardia nacional, y más de 500 fueron arrestados.​",
+  "enlaces": [
+    "wiki_prueba_067",
+    "wiki_prueba_434",
+    "wiki_prueba_500",
+    "wiki_prueba_025"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Madre_de_todas_las_marchas. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_067",
+    "wiki_prueba_434",
+    "wiki_prueba_500",
+    "wiki_prueba_025"
+  ]
+}

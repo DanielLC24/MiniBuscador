@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_138",
+  "titulo": "María Galiana",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "maría",
+    "galiana"
+  ],
+  "texto": "María Galiana Medina (Sevilla, 31 de mayo de 1935) es una actriz española de teatro, televisión y cine. Antes de su salto a la actuación fue profesora de instituto. Su papel más reconocido es el de Herminia López en la serie de televisión Cuéntame cómo pasó (2001-2023). También destaca su papel de reparto en la película dramática Solas (1999) por el que ganó el Premio Goya. Ha trabajado, como actriz, bajo las órdenes de José Luis García Sánchez, Fernando Trueba, Jaime de Armiñán, José Luis Cuerda o Vicente Aranda. En 2022 recibió el Premio 'Carmen de Honor' del cine andaluz en reconocimiento a su trayectoria. Es Hija Predilecta de Andalucía y Medalla de Andalucía.",
+  "enlaces": [
+    "wiki_prueba_164",
+    "wiki_prueba_308",
+    "wiki_prueba_052"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Mar%C3%ADa_Galiana. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_164",
+    "wiki_prueba_308",
+    "wiki_prueba_052"
+  ]
+}

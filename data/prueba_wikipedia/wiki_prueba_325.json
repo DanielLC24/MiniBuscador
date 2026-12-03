@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_325",
+  "titulo": "Enumeratio plantarum quas in Novae Hollandiae ora austro-occidentali ad fluvium Cygnorum et in sinu Regis Georgii collegit Carolus Liber Baro de Hügel",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "enumeratio",
+    "plantarum",
+    "quas",
+    "novae",
+    "hollandiae",
+    "ora"
+  ],
+  "texto": "Enumeratio plantarum quas in Novae Hollandiæ ora austro-occidentali ad fluvium Cygnorum et in sinu Regis Georgii collegit Carolus Liber Baro de Hügel es una descripción de las plantas recolectadas en la colonia del Río Swan y King George Sound en Australia Occidental.",
+  "enlaces": [
+    "wiki_prueba_381",
+    "wiki_prueba_170",
+    "wiki_prueba_109"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Enumeratio_plantarum_quas_in_Novae_Hollandiae_ora_austro-occidentali_ad_fluvium_Cygnorum_et_in_sinu_Regis_Georgii_collegit_Carolus_Liber_Baro_de_H%C3%BCgel. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_381",
+    "wiki_prueba_170",
+    "wiki_prueba_109"
+  ]
+}

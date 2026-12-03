@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_324",
+  "titulo": "Aeródromo de Amapala",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "aeródromo",
+    "amapala"
+  ],
+  "texto": "El aeródromo de Amapala (OACI: MHAM) era un aeródromo que servía a la ciudad de Amapala, Honduras en la isla de El Tigre, una isla volcánica en el Golfo de Fonseca.​​ El aeródromo tenía una pista de aterrizaje de césped con una longitud de 585 metros. La pista se ubicaba sobre el pie del volcán, en el lado nordeste de la isla a 3,2 kilómetros al este de Amapala. El VOR-DME de Toncontín (Ident: TNT) está ubicado a 92,8 kilómetros al norte-nordeste del antiguo aeródromo.​",
+  "enlaces": [
+    "wiki_prueba_154",
+    "wiki_prueba_386",
+    "wiki_prueba_248",
+    "wiki_prueba_095"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Aer%C3%B3dromo_de_Amapala. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_154",
+    "wiki_prueba_386",
+    "wiki_prueba_248",
+    "wiki_prueba_095"
+  ]
+}

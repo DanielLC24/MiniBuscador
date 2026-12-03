@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_387",
+  "titulo": "El Tejocote (Guanajuato)",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "tejocote",
+    "guanajuato"
+  ],
+  "texto": "El Tejocote es una localidad del estado mexicano de Guanajuato. Es parte del municipio de San Felipe.​",
+  "enlaces": [
+    "wiki_prueba_483",
+    "wiki_prueba_264",
+    "wiki_prueba_179",
+    "wiki_prueba_348"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/El_Tejocote_(Guanajuato). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_483",
+    "wiki_prueba_264",
+    "wiki_prueba_179",
+    "wiki_prueba_348"
+  ]
+}

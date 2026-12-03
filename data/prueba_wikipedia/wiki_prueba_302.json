@@ -1,0 +1,20 @@
+{
+  "id": "wiki_prueba_302",
+  "titulo": "Pelagiidae",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "pelagiidae"
+  ],
+  "texto": "Los pelágidos (Pelagiidae) son una familia de escifozoos del orden Semaeostomeae.",
+  "enlaces": [
+    "wiki_prueba_142",
+    "wiki_prueba_488"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Pelagiidae. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_142",
+    "wiki_prueba_488"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "wiki_prueba_318",
+  "titulo": "Club Deportivo Universidad Católica (Ecuador)",
+  "facultad_id": "economia",
+  "facultad": "Facultad de Economía",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "club",
+    "deportivo",
+    "universidad",
+    "católica",
+    "ecuador"
+  ],
+  "texto": "El Club Deportivo Universidad Católica, más conocido como Universidad Católica, es una entidad deportiva ecuatoriana con sede en la ciudad de Quito. Fue fundado el 15 de mayo de 1963, como un equipo deportivo estudiantil de la Pontificia Universidad Católica del Ecuador.​ Actualmente participa en fútbol masculino y femenino: su plantel masculino se desempeña en la Serie A, y su plantel femenino, en la Súperliga Femenina. El equipo ha recibido curiosos apodos a través de su historia. Su primer apelativo «Camaratta», surgió debido a que un sacerdote italiano, llamado Virgilio Camaratta, fue uno de los precursores del plantel. Posteriormente, recibió el apodo de «Trencito Azul», gracias a un hincha que, en la primera participación del club en Copa Libertadores, dio la vuelta a la cancha portando una locomotora azul. También se le conoce como «Chatoleí», dicho vocablo es una derivación del grito de los jugadores de la Universidad Católica de Chile, antes de un partido.​ En cuanto a los logros deportivos, sus mayores logros son, la Copa Ecuador 2025 y los subcampeonatos del Campeonato Ecuatoriano de Fútbol en 1973 y en 1979. No obstante, ha logrado varios títulos en divisiones menores. Su…",
+  "enlaces": [
+    "wiki_prueba_482",
+    "wiki_prueba_366",
+    "wiki_prueba_007",
+    "wiki_prueba_274"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_Cat%C3%B3lica_(Ecuador). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_482",
+    "wiki_prueba_366",
+    "wiki_prueba_007",
+    "wiki_prueba_274"
+  ]
+}

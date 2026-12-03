@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_172",
+  "titulo": "Engelbert",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "engelbert"
+  ],
+  "texto": "Engelbert hace referencia a: Engelbert Dollfuss, estadista austríaco; Engelbert Humperdinck, compositor de ópera alemán; Engelbert Humperdinck, cantante de música pop; Engelbert un barrio de la ciudad neerlandesa de Groninga.",
+  "enlaces": [
+    "wiki_prueba_242",
+    "wiki_prueba_096",
+    "wiki_prueba_097"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Engelbert. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_242",
+    "wiki_prueba_096",
+    "wiki_prueba_097"
+  ]
+}

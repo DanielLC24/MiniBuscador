@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_174",
+  "titulo": "Ana Barreto",
+  "facultad_id": "ciencias_electronica",
+  "facultad": "Facultad de Ciencias de la Electrónica",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ana",
+    "barreto"
+  ],
+  "texto": "Ana Barreto (Acapulco, Guerrero, 12 de febrero de 1956) o Ana Luisa Barreto o Ana Barreto Sánchez es una artista cuya obra comprende gráfica de historieta feminista, de la que es una de las pioneras en México, pintura mural para espacios públicos, el storyboard, así como pintura de caballete y pequeño formato que ha dedicado a proyectos sobre mujeres, corazones y la identidad acapulqueña. Es parte de las artistas feministas que provienen de una vocación político-artística que en México se vio reflejada en la etapa histórico-artística de artistas y grupos de los años 70 del siglo XX, y que es paralela a la creciente actividad organizada feminista en México, como el grupo Movimiento de Liberación de la Mujer (MLM) y la creación del primer centro de atención a mujeres violadas, al cual se adhirió la artista con obra gráfica sobre reivindicaciones contra la violación y el acoso sexual, y a favor de una valoración sociocultural positiva de las mujeres. En su natal puerto de Acapulco, emprendió desde mediados de la década de 2010 una constante producción artístico-cultural en medios de arte públicos e independientes.",
+  "enlaces": [
+    "wiki_prueba_480",
+    "wiki_prueba_364",
+    "wiki_prueba_344"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ana_Barreto. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_480",
+    "wiki_prueba_364",
+    "wiki_prueba_344"
+  ]
+}

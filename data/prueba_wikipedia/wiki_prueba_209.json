@@ -1,0 +1,28 @@
+{
+  "id": "wiki_prueba_209",
+  "titulo": "Museo de Arqueología del Tirol del Sur",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "museo",
+    "arqueología",
+    "del",
+    "tirol",
+    "sur"
+  ],
+  "texto": "El Museo de Arqueología del Alto Adigio o Museo de Arqueología del Tirol del Sur es un museo arqueológico situado en la ciudad de Bolzano (Italia), es conocido principalmente por albergar la momia de Ötzi (el hombre de los hielos). El museo recibe a muchos visitantes durante todo el año y es uno de los primeros de su tipo en Italia. El edificio que ocupa la institución fue un antiguo banco.​ El museo se creó en 1998 específicamente para albergar a la momia de Ötzi y sus pertenencias, en la actualidad acoge también otras exposiciones. El cuerpo de Ötzi se mantiene en una cámara climatizada controlada a una temperatura de 6 grados celsius y 98% de humedad, reproduciendo las condiciones del glaciar en el que se encontró la momia.",
+  "enlaces": [
+    "wiki_prueba_220",
+    "wiki_prueba_146",
+    "wiki_prueba_456",
+    "wiki_prueba_129"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Museo_de_Arqueolog%C3%ADa_del_Tirol_del_Sur. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_220",
+    "wiki_prueba_146",
+    "wiki_prueba_456",
+    "wiki_prueba_129"
+  ]
+}

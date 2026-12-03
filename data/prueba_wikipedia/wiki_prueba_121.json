@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_121",
+  "titulo": "Cameron Mitchell (Stargate)",
+  "facultad_id": "ciencias_computacion",
+  "facultad": "Facultad de Ciencias de la Computación",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cameron",
+    "mitchell",
+    "stargate"
+  ],
+  "texto": "El teniente coronel Cameron Mitchell es un personaje ficticio en la serie de televisión de ciencia ficción Stargate SG-1, interpretado por Ben Browder. Su apodo es \"Shaft\" (eje) un juego de palabras con su nombre inglés (el chiste es que su nombre es Cameron, su abreviatura \"Cam\" y el juego de palabras reside en que \"camshaft\" es \"eje o árbol de levas\" en inglés). En español su apodo es León, del juego de palabras CamLeon (Camaleón).[cita requerida]",
+  "enlaces": [
+    "wiki_prueba_068",
+    "wiki_prueba_008",
+    "wiki_prueba_477",
+    "wiki_prueba_011"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cameron_Mitchell_(Stargate). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_068",
+    "wiki_prueba_008",
+    "wiki_prueba_477",
+    "wiki_prueba_011"
+  ]
+}

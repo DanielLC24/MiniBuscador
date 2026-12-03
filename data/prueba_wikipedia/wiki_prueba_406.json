@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_406",
+  "titulo": "Fruta podrida (novela)",
+  "facultad_id": "ingenieria_quimica",
+  "facultad": "Facultad de Ingeniería Química",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "fruta",
+    "podrida",
+    "novela"
+  ],
+  "texto": "Fruta podrida es la tercera novela de la escritora chilena Lina Meruane, publicada por el Fondo de Cultura Económica de Chile en 2007 y merecedora del premio a la mejor novela inédita del 2006 por el Consejo de Cultura y de las Artes de Chile.​ La novela, localizada en el Chile inmediatamente posterior a la dictadura de Pinochet en una ciudad rural llamada Ojo Seco, cuenta la historia de dos hermanas que se enfrentan solas al diagnóstico de una grave enfermedad crónica que padece la pequeña, Zoila. Mientras, la mayor, María, luchará por salir adelante en su trabajo al mismo tiempo que lidia con los cuidados médicos de su hermana. Esta novela forma parte de su conocida trilogía de la enfermedad, formada por Fruta podrida (2007), Sangre en el ojo (2012) y Sistema nervioso (2018). En ellas explora las relaciones que la enfermedad establecen entre los pacientes, los cuidadores y la sociedad.",
+  "enlaces": [
+    "wiki_prueba_165",
+    "wiki_prueba_309",
+    "wiki_prueba_221"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Fruta_podrida_(novela). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_165",
+    "wiki_prueba_309",
+    "wiki_prueba_221"
+  ]
+}

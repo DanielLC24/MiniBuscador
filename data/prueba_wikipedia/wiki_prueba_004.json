@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_004",
+  "titulo": "Bioquímicas hipotéticas",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "bioquímicas",
+    "hipotéticas"
+  ],
+  "texto": "Las bioquímicas hipotéticas son especulaciones sobre los distintos tipos de bioquímicas que podría revestir una vida extraterrestre exótica en formas que difieren radicalmente de las conocidas sobre la Tierra, con distintos grados de plausibilidad. En estas bioquímicas hipotéticas comúnmente se emplean elementos distintos del carbono para construir las estructuras moleculares primarias y/o se produce en solventes distintos del agua. Las presentaciones de la vida extraterrestre basadas en estas bioquímicas alternativas son comunes en la ciencia ficción.",
+  "enlaces": [
+    "wiki_prueba_216",
+    "wiki_prueba_189",
+    "wiki_prueba_172"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Bioqu%C3%ADmicas_hipot%C3%A9ticas. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_216",
+    "wiki_prueba_189",
+    "wiki_prueba_172"
+  ]
+}

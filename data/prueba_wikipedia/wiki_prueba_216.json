@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_216",
+  "titulo": "Base de la Fuerza Aérea Laughlin",
+  "facultad_id": "ciencias_politicas_sociales",
+  "facultad": "Facultad de Ciencias Políticas y Sociales",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "base",
+    "fuerza",
+    "aérea",
+    "laughlin"
+  ],
+  "texto": "La Base de la Fuerza Aérea Laughlin es un lugar designado por el censo y base aérea de la Fuerza Aérea de los Estados Unidos ubicada en el condado de Val Verde, en el estado estadounidense de Texas. En el Censo de 2010 tenía una población de 1.569 habitantes y una densidad poblacional de 100,51 personas por km².​",
+  "enlaces": [
+    "wiki_prueba_271",
+    "wiki_prueba_188",
+    "wiki_prueba_443"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Base_de_la_Fuerza_A%C3%A9rea_Laughlin. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_271",
+    "wiki_prueba_188",
+    "wiki_prueba_443"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_235",
+  "titulo": "Centro Internacional de Justicia para los Palestinos",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "centro",
+    "internacional",
+    "justicia",
+    "para",
+    "los",
+    "palestinos"
+  ],
+  "texto": "Centro Internacional de Justicia para los Palestinos o CIJP es un grupo de abogados, académicos y políticos​ que hace declaraciones públicas y organiza acciones legales relacionadas con los derechos humanos de los palestinos.​ ​ ​ El centro apoya y ayuda a coordinar los esfuerzos legales en varias jurisdicciones, incluyendo el Oriente Medio, el Reino Unido, la Unión Europea, Canadá y Estados Unidos.",
+  "enlaces": [
+    "wiki_prueba_413",
+    "wiki_prueba_155"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Centro_Internacional_de_Justicia_para_los_Palestinos. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_413",
+    "wiki_prueba_155"
+  ]
+}

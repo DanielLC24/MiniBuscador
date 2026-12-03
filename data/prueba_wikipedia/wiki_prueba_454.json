@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_454",
+  "titulo": "Astroland (parque temático)",
+  "facultad_id": "medicina",
+  "facultad": "Facultad de Medicina",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "astroland",
+    "parque",
+    "temático"
+  ],
+  "texto": "Astroland era un parque temático de 1,3 hectáreas en Coney Island, Brooklyn, Nueva York, abierto en 1962. Estaba localizado en el 1000 de Surf Avenue (en la esquina oeste en el cruce con la 10.ª calle) en el paseo marítimo. Cerró sus puertas el 7 de septiembre de 2008.",
+  "enlaces": [
+    "wiki_prueba_170",
+    "wiki_prueba_251",
+    "wiki_prueba_162",
+    "wiki_prueba_250"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Astroland_(parque_tem%C3%A1tico). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_170",
+    "wiki_prueba_251",
+    "wiki_prueba_162",
+    "wiki_prueba_250"
+  ]
+}

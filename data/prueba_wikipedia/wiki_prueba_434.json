@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_434",
+  "titulo": "Rok Marguč",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "rok",
+    "marguč"
+  ],
+  "texto": "Rok Marguč (Celje, 25 de mayo de 1986) es un deportista esloveno que compitió en snowboard, especialista en las pruebas de eslalon paralelo.​ Ganó cuatro medallas en el Campeonato Mundial de Snowboard entre los años 2011 y 2015.​ Participó en cuatro Juegos Olímpicos de Invierno, entre los años 2010 y 2022, ocupando el quinto lugar en Sochi 2014, en el eslalon gigante paralelo.​ Fue el abanderado de Eslovenia en la ceremonia de apertura de los Juegos de Pekín 2022, junto con la esquiadora Ilka Štuhec.​",
+  "enlaces": [
+    "wiki_prueba_249",
+    "wiki_prueba_387"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Rok_Margu%C4%8D. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_249",
+    "wiki_prueba_387"
+  ]
+}

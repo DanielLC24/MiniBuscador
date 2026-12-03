@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_281",
+  "titulo": "Cayo Popeo Sabino",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "cayo",
+    "popeo",
+    "sabino"
+  ],
+  "texto": "Cayo o Gayo Popeo Sabino (en latín: Gaius Poppaeus Sabinus; fallecido en el año 35) fue un senador romano que vivió a finales del siglo I a. C. y principios del siglo I, y desarrolló su cursus honorum bajo los reinados de Augusto y Tiberio. Fue cónsul ordinario en el año 9 junto con Quinto Sulpicio Camerino como compañero.​ Posteriormente ejerció de gobernador de Moesia del año 15 al 35.",
+  "enlaces": [
+    "wiki_prueba_033",
+    "wiki_prueba_357",
+    "wiki_prueba_320"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Cayo_Popeo_Sabino. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_033",
+    "wiki_prueba_357",
+    "wiki_prueba_320"
+  ]
+}

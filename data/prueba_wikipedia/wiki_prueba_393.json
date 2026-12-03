@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_393",
+  "titulo": "Faubourg",
+  "facultad_id": "ingenieria",
+  "facultad": "Facultad de Ingeniería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "faubourg"
+  ],
+  "texto": "Faubourg (pronunciación en francés: /fo.buːʁ/) es un antiguo término francés de significado similar a «suburbio» (actualmente denominado banlieue en francés). Su primera forma es forsbourg, derivado del latín foris, «fuera de», y del latín vulgar burgum (de origen germánico), «ciudad» o «fortaleza».​ Tradicionalmente, se daba este nombre a una aglomeración formada alrededor de una calle que conduce hacia fuera de la ciudad desde una puerta, y usualmente recibía el mismo nombre de la prolongación de la calle dentro de la ciudad. Debido a que las ciudades se situaban a menudo en la cima de colinas por razones defensivas, sus comunidades periféricas estaban habitualmente más abajo. En consecuencia, muchos faubourgs se situaban por debajo de sus ciudades, y el término «suburbio» deriva de esta tendencia (sub = abajo; urbs urbis = ciudad). Actualmente, se continúan denominando faubourg a los barrios incorporados a la ciudad tras su crecimiento. Los faubourgs se convirtieron generalmente en barrios semicéntricos y son un espacio de transición entre el centro y la periferia: a menudo se considera a los faubourgs la primera corona de las periferias urbanas. Los faubourgs se consideran con frecuencia…",
+  "enlaces": [
+    "wiki_prueba_233",
+    "wiki_prueba_158",
+    "wiki_prueba_499",
+    "wiki_prueba_105"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Faubourg. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_233",
+    "wiki_prueba_158",
+    "wiki_prueba_499",
+    "wiki_prueba_105"
+  ]
+}

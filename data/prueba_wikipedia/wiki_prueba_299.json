@@ -1,0 +1,28 @@
+{
+  "id": "wiki_prueba_299",
+  "titulo": "Gimnasio Polideportivo de Viña del Mar",
+  "facultad_id": "derecho",
+  "facultad": "Facultad de Derecho",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "gimnasio",
+    "polideportivo",
+    "viña",
+    "del",
+    "mar"
+  ],
+  "texto": "El Gimnasio Polideportivo de Viña del Mar es un recinto deportivo ubicado en la Subida Padre Hurtado, a un costado del Estadio Sausalito, en la ciudad de Viña del Mar, Chile. De propiedad municipal, el gimnasio cuenta con capacidad para 3371 espectadores y puede albergar diversos deportes.​​ Fue construido con aportes de Digeder, el municipio y el gobierno regional, y fue inaugurado el 22 de noviembre de 2000 por el ministro secretario general de Gobierno, Claudio Huepe, la intendenta regional, Josefina Bilbao, y el alcalde Roberto Parra.​ En el año 2014 fue sede de la competencia de balonmano en los Juegos Suramericanos de 2014, que tuvieron como sede principal a la ciudad de Santiago.​​ En el año 2023 fue sede de la competencia de balonmano en los Juegos Panamericanos de 2023, que tuvieron como sede principal la ciudad de Santiago. No exento de polémicas, ya que durante la disputa de las semifinales femeninas, el techo del gimnasio se llovió.​",
+  "enlaces": [
+    "wiki_prueba_164",
+    "wiki_prueba_047",
+    "wiki_prueba_169",
+    "wiki_prueba_189"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Gimnasio_Polideportivo_de_Vi%C3%B1a_del_Mar. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_164",
+    "wiki_prueba_047",
+    "wiki_prueba_169",
+    "wiki_prueba_189"
+  ]
+}

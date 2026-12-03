@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_353",
+  "titulo": "Babylon 5: Thirdspace",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "babylon",
+    "thirdspace"
+  ],
+  "texto": "Babylon 5: Thirdspace es la segunda de las películas de Babylon 5 producida para la TNT. Fue dirigida por Jesús Salvador Treviño basándose en un guion de J. Michael Straczynski con Bruce Boxleitner, Claudia Christian y Mira Furlan como protagonistas principales. Al igual que las demás películas y la serie Crusade, esta película está basada en la serie Babylon 5. Fue estrenada el 19 de julio de 1998.​",
+  "enlaces": [
+    "wiki_prueba_374",
+    "wiki_prueba_230",
+    "wiki_prueba_125",
+    "wiki_prueba_086"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Babylon_5%3A_Thirdspace. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_374",
+    "wiki_prueba_230",
+    "wiki_prueba_125",
+    "wiki_prueba_086"
+  ]
+}

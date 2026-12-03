@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_241",
+  "titulo": "Articulación mecánica",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "articulación",
+    "mecánica"
+  ],
+  "texto": "Una articulación mecánica es una conexión entre dos sólidos que permite que ambos se muevan porque convergen en el mismo eje o punto de apoyo, esto permite el movimiento de ambos en un mismo tiempo con grados de libertad según el diseño específico de cada tipo de articulación.",
+  "enlaces": [
+    "wiki_prueba_496",
+    "wiki_prueba_271",
+    "wiki_prueba_131"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Articulaci%C3%B3n_mec%C3%A1nica. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_496",
+    "wiki_prueba_271",
+    "wiki_prueba_131"
+  ]
+}

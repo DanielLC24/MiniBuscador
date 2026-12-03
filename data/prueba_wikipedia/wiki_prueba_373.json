@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_373",
+  "titulo": "Rob de Wit",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "rob",
+    "wit"
+  ],
+  "texto": "Rob de Wit (8 de septiembre de 1963, Utrecht) es un exfutbolista neerlandés. Jugó 103 partidos en el profesionalismo a nivel de clubes, anotando 23 goles. Su debut se produce en el FC Utrecht, en la temporada 1982-83. Fue miembro de la selección nacional que acudió a la Copa Mundial Juvenil disputada en México en 1983 (su selección caería eliminado ante Argentina). Fue transferido al Ajax en 1984, siendo el sucesor de Jesper Olsen, que se marchó al Manchester United. En las dos temporadas en las que estuvo en el club fue titular indiscutible, jugando la mayoría de los partidos de las temporadas 1984-85 y 1985-86. El 1 de mayo de 1985 debutaría con la selección holandesa en un duelo ante Austria válido por las clasificatorias rumbo al mundial de México 1986, objetivo que no pudo lograr ya que fue eliminado en la repesca ante Bélgica. Con la oranje jugó ocho veces anotando tres goles. Su carrera se terminaría de forma abrupta al sufrir una hemorragia cerebral cuando vacacionaba en España. En principio, no tendría secuelas, pero tras un tratamiento sin mucho éxito en Suecia, se hizo evidente que dejaría de jugar al fútbol. Tuvo otras dos hemorragias en su vida: una en 1993 y otra en enero…",
+  "enlaces": [
+    "wiki_prueba_135",
+    "wiki_prueba_139",
+    "wiki_prueba_015"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Rob_de_Wit. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_135",
+    "wiki_prueba_139",
+    "wiki_prueba_015"
+  ]
+}

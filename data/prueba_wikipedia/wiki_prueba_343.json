@@ -1,0 +1,26 @@
+{
+  "id": "wiki_prueba_343",
+  "titulo": "Pablo Nascimento Castro",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "pablo",
+    "nascimento",
+    "castro"
+  ],
+  "texto": "Pablo Nascimento Castro (São Luís, 21 de junio de 1991) es un futbolista brasileño que juega en la demarcación de defensa para el C. R. Flamengo del Campeonato Brasileño de Serie A.",
+  "enlaces": [
+    "wiki_prueba_118",
+    "wiki_prueba_412",
+    "wiki_prueba_074",
+    "wiki_prueba_301"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Pablo_Nascimento_Castro. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_118",
+    "wiki_prueba_412",
+    "wiki_prueba_074",
+    "wiki_prueba_301"
+  ]
+}

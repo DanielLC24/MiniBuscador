@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_007",
+  "titulo": "Jerry Lee Lewis",
+  "facultad_id": "administracion",
+  "facultad": "Facultad de Administración",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "jerry",
+    "lee",
+    "lewis"
+  ],
+  "texto": "Jerry Lee Lewis (Ferriday, Luisiana, 29 de septiembre de 1935-Nesbit, Misisipi, 28 de octubre de 2022)​​ fue un cantante, compositor y pianista estadounidense, pionero del rock and roll. Fue ampliamente considerado como uno de los cantantes más influyentes e importantes del rock y uno de los pianistas más influyentes del siglo XX. Apodado \"The Killer\" (\"El Asesino\") por su fuerte personalidad y su puesta en escena, y tras ser considerado una seria alternativa frente a Elvis Presley, el \"Rey del Rock\". Su popularidad decayó a finales de los años cincuenta al hacerse público que se casó con su sobrina segunda Myra Gale Brown, de 13 años de edad. Su carrera resurgió a mediados de los años 60 con varios éxitos en la música country. Su figura ha sido rehabilitada en las últimas décadas, entrando a formar parte en 1986 del Salón de la Fama del Rock dentro del primer grupo, junto con otros pioneros del estilo, y posteriormente del Salón de la Fama del Rockabilly. En 2003, la revista Rolling Stone lo situó en el puesto 24.º de los mejores músicos del siglo.​ Su vida fue llevada la gran pantalla en la película Great Balls of Fire! (1989), donde fue interpretado por el actor Dennis Quaid. Tras…",
+  "enlaces": [
+    "wiki_prueba_468",
+    "wiki_prueba_364"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Jerry_Lee_Lewis. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_468",
+    "wiki_prueba_364"
+  ]
+}

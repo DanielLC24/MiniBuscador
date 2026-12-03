@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_242",
+  "titulo": "Nanothamnus",
+  "facultad_id": "contaduria_publica",
+  "facultad": "Facultad de Contaduría Pública",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "nanothamnus"
+  ],
+  "texto": "Nanothamnus es un género monotípico de plantas fanerógamas de la familia de las asteráceas. Su única especie: Nanothamnus sericeus,​​ es originaria de la India.",
+  "enlaces": [
+    "wiki_prueba_023",
+    "wiki_prueba_480",
+    "wiki_prueba_117",
+    "wiki_prueba_163"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Nanothamnus. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_023",
+    "wiki_prueba_480",
+    "wiki_prueba_117",
+    "wiki_prueba_163"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wiki_prueba_425",
+  "titulo": "APEJES Academy",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "apejes",
+    "academy"
+  ],
+  "texto": "El APEJES Academy es un equipo de fútbol de Camerún que juega en la Primera División de Camerún, la liga de fútbol más importante del país.",
+  "enlaces": [
+    "wiki_prueba_485",
+    "wiki_prueba_068",
+    "wiki_prueba_206"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/APEJES_Academy. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_485",
+    "wiki_prueba_068",
+    "wiki_prueba_206"
+  ]
+}

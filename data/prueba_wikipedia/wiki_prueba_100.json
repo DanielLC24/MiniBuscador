@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_100",
+  "titulo": "Johanna Geisler",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "johanna",
+    "geisler"
+  ],
+  "texto": "Johanna Geisler, o Geissler (nacida Johanne Elisabeth Meyer; Hannover, 28 de mayo de 1888-Múnich, 3 de noviembre de 1956), fue una soprano de ópera y actriz de teatro alemana. También apareció como Johanna Klemperer y bajo los nombres artísticos de Johanna Klee y Hanne Klee. Comenzó su carrera como miembro del coro de ópera de la Hofoper Hannover en 1903 y participó como solista en el Teatro Municipal de Mainz a partir de 1912. Se mudó a la Ópera de Colonia donde conoció a su futuro esposo, el director de orquesta Otto Klemperer. Con él, interpretó papeles principales, incluido el de Marietta, en el estreno mundial de La ciudad muerta de Korngold en 1920. Ella lo siguió a la Ópera Kroll en Berlín en 1927. Cuando Otto tuvo que salir de Alemania debido a la ascensión nazi al poder en 1933, ella y sus hijos lo siguieron, a Zúrich, a Los Ángeles de 1935 a 1947, luego a Budapest y finalmente a Zúrich de nuevo.",
+  "enlaces": [
+    "wiki_prueba_471",
+    "wiki_prueba_239",
+    "wiki_prueba_329",
+    "wiki_prueba_358"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Johanna_Geisler. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_471",
+    "wiki_prueba_239",
+    "wiki_prueba_329",
+    "wiki_prueba_358"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_323",
+  "titulo": "Volta a Cataluña 1948",
+  "facultad_id": "enfermeria",
+  "facultad": "Facultad de Enfermería",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "volta",
+    "cataluña",
+    "1948"
+  ],
+  "texto": "La Volta a Cataluña 1948 fue la 28.ª edición de la Volta a Cataluña. Se disputó en 9 etapas del 25 de agosto al 5 de septiembre de 1948 con un total de 1.236 km. El vencedor final fue el español Emilio Rodríguez. En esta edición se volvieron a conceder 20 segundos de bonificación a los primeros ciclistas que cruzasen los puertos de montaña. Así se produjo la anécdota que en la primera etapa, Paul Neri ganó la etapa pero Joaquín Filba se puso líder gracias a los puntos obtenidos en el paso por el Alto de Montjuic. Emilio Rodríguez fue el primer ciclista desde Mariano Cañardo, que repitió triunfo en la ronda catalana. La victoria se decidió en la de Andorra donde consiguió tiempo resepcto a sus rivales y la supo administrar hasta el final.",
+  "enlaces": [
+    "wiki_prueba_300",
+    "wiki_prueba_497"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Volta_a_Catalu%C3%B1a_1948. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_300",
+    "wiki_prueba_497"
+  ]
+}

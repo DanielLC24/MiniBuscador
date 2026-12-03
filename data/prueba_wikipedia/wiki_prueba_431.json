@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_431",
+  "titulo": "Estadio Carlos Tartiere (1932)",
+  "facultad_id": "lenguas",
+  "facultad": "Facultad de Lenguas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "estadio",
+    "carlos",
+    "tartiere",
+    "1932"
+  ],
+  "texto": "El Estadio Carlos Tartiere fue un campo de fútbol de la ciudad de Oviedo en Asturias, España. Acogió los encuentros que el Real Oviedo disputaba como local entre 1932 y 2000, y fue bautizado de esta manera en honor a Carlos Tartiere Alas-Pumariño, primer presidente del club.​ El estadio fue una de las sedes del Mundial de España de 1982, acogiendo tres encuentros del Grupo 2. También acogió cuatro partidos de la selección española (tres amistosos más un partido de clasificación para los Juegos Olímpicos de Los Ángeles 1984).",
+  "enlaces": [
+    "wiki_prueba_333",
+    "wiki_prueba_282",
+    "wiki_prueba_372",
+    "wiki_prueba_123"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Estadio_Carlos_Tartiere_(1932). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_333",
+    "wiki_prueba_282",
+    "wiki_prueba_372",
+    "wiki_prueba_123"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "wiki_prueba_372",
+  "titulo": "Noisette (álbum de Soft Machine)",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "noisette",
+    "álbum",
+    "soft",
+    "machine"
+  ],
+  "texto": "Noisette es un álbum en directo de la banda inglesa de jazz fusion Soft Machine, editado en 2000. Parte del concierto se incluye en el tema «Facelift» (Third, 1970). Además el álbum se destaca por incluir a Lyn Dobson en la formación, y por la pieza inédita de Hugh Hopper «12/8 Theme».",
+  "enlaces": [
+    "wiki_prueba_268",
+    "wiki_prueba_317",
+    "wiki_prueba_292",
+    "wiki_prueba_238"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Noisette_(%C3%A1lbum_de_Soft_Machine). Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_268",
+    "wiki_prueba_317",
+    "wiki_prueba_292",
+    "wiki_prueba_238"
+  ]
+}

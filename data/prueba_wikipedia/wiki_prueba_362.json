@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_362",
+  "titulo": "Ulises Rosales del Toro",
+  "facultad_id": "filosofia_letras",
+  "facultad": "Facultad de Filosofía y Letras",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "ulises",
+    "rosales",
+    "del",
+    "toro"
+  ],
+  "texto": "Ulises Rosales del Toro (8 de marzo de 1942-) es un militar cubano, quien fuera hasta el 2011 Miembro del Buró Político del Comité Central del Partido Comunista de Cuba. Ostenta la condecoración de Héroe de la República de Cuba.",
+  "enlaces": [
+    "wiki_prueba_334",
+    "wiki_prueba_196",
+    "wiki_prueba_294"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Ulises_Rosales_del_Toro. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_334",
+    "wiki_prueba_196",
+    "wiki_prueba_294"
+  ]
+}

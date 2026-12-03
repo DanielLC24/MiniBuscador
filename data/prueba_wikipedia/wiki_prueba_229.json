@@ -1,0 +1,25 @@
+{
+  "id": "wiki_prueba_229",
+  "titulo": "Aborto selectivo por sexo en Corea del Sur",
+  "facultad_id": "ciencias_quimicas",
+  "facultad": "Facultad de Ciencias Químicas",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "aborto",
+    "selectivo",
+    "por",
+    "sexo",
+    "corea",
+    "del"
+  ],
+  "texto": "El aborto selectivo por sexo es la interrupción voluntaria de un embarazo debido al sexo del feto, determinado mediante técnicas de diagnóstico prenatal. Esta práctica se extendió en Corea del Sur entre mediados de la década de 1980 y principios de la de 1990, cuando existía una marcada preferencia por los hijos varones y eran frecuentes los abortos selectivos de fetos femeninos. Como consecuencia, durante ese período se registró un número considerablemente mayor de abortos de fetos femeninos que masculinos.​ Históricamente, la sociedad surcoreana estuvo fuertemente influida por los valores y las tradiciones del confucianismo, que favorecían una estructura familiar patriarcal y contribuían a la preferencia por los hijos varones. A pesar de las restricciones legales al aborto, la combinación de estas actitudes culturales y la creciente disponibilidad de tecnologías que permitían conocer el sexo del feto antes del nacimiento favoreció la expansión de los abortos selectivos por sexo.​ Como resultado, Corea del Sur registró proporciones de sexos al nacer considerablemente desequilibradas entre mediados de la década de 1980 y principios de la de 1990.​ Sin embargo, en las décadas posteriores…",
+  "enlaces": [
+    "wiki_prueba_088",
+    "wiki_prueba_207"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Aborto_selectivo_por_sexo_en_Corea_del_Sur. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_088",
+    "wiki_prueba_207"
+  ]
+}

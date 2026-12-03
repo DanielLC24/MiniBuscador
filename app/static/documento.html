@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122e48">
+  <title>Documento | Buscador BUAP</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="reader-page">
+  <header class="topbar reader-topbar">
+    <div class="reader-controls" aria-label="Navegación">
+      <button type="button" id="back-button" class="nav-button" title="Regresar" aria-label="Regresar">←</button>
+      <button type="button" id="forward-button" class="nav-button" title="Avanzar" aria-label="Avanzar">→</button>
+      <button type="button" id="reload-button" class="nav-button" title="Recargar" aria-label="Recargar">↻</button>
+    </div>
+    <a class="reader-brand" href="/">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span><small>Buscador académico</small><strong>BUAP</strong></span>
+    </a>
+    <form class="reader-search" id="reader-search-form" action="/" method="get">
+      <input name="q" type="search" placeholder="Buscar en el corpus" aria-label="Buscar en el corpus">
+      <button type="submit" aria-label="Buscar">⌕</button>
+    </form>
+  </header>
+
+  <main class="reader-shell">
+    <a class="back-to-results" id="back-to-results" href="/">← Volver al buscador</a>
+    <div class="reader-layout">
+      <article class="article-card">
+        <p class="eyebrow" id="article-faculty">Cargando documento…</p>
+        <h1 id="article-title">Documento</h1>
+        <p class="article-area" id="article-area"></p>
+        <div class="article-keywords" id="article-keywords"></div>
+        <div class="article-body" id="article-body"></div>
+        <p class="article-source" id="article-source"></p>
+      </article>
+
+      <aside class="related-panel">
+        <div class="related-heading">
+          <p class="eyebrow">Continúa explorando</p>
+          <h2 id="related-heading">Enlaces relacionados</h2>
+        </div>
+        <div id="related-links" class="related-list"></div>
+      </aside>
+    </div>
+  </main>
+  <script src="/static/documento.js" defer></script>
+</body>
+</html>

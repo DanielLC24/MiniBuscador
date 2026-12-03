@@ -1,0 +1,24 @@
+{
+  "id": "wiki_prueba_098",
+  "titulo": "Psammoserie",
+  "facultad_id": "ciencias_agricolas_pecuarias",
+  "facultad": "Facultad de Ciencias Agrícolas y Pecuarias",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "psammoserie"
+  ],
+  "texto": "En geografía, una psammoserie es una serie arenosa, en un ambiente con sustrato de arena, y donde se desarrolla una sucesión ecológica. En una típica sucesión de una psammoserie costera arenosa, los organismos más cercanos al mar deben ser especies tolerantes a la sal (halófitas), como las algas litoraleñas y Salicornia. La sucesión al ingresar a tierra adentro es de incluir las gramíneas Poa, Halimione portulacoides, lavandas Limonium, eventualmente graduando hacia un ecosistema terrestre, típicamente no marítimo. Las Psammoseries van graduándose hasta alcanzar un \"clímax\" climático, que progresa entonces con sauces y Quercus. Al avanzar más allá de la marca de máxima pleamar, hay características cambiantes que ayudan a determinar la sucesión natural de las dunas. Por ej., la tasa de saturación baja al avanzar tierra adentro, desde el máximo pelo de agua, y la tierra es más compacta y hay mejores suelos, más que los arenoso vistos al arranque de la formación de la duna. La tierra es menos ácida, con correlación al clímax climático así como hay menos restos de caparazones marinos en el suelo. Las piezas de conchas son ligeramente ácidas, y frenan el crecimiento feraz de vegetación…",
+  "enlaces": [
+    "wiki_prueba_345",
+    "wiki_prueba_477",
+    "wiki_prueba_191",
+    "wiki_prueba_160"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Psammoserie. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_345",
+    "wiki_prueba_477",
+    "wiki_prueba_191",
+    "wiki_prueba_160"
+  ]
+}

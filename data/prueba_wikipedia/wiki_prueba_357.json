@@ -1,0 +1,21 @@
+{
+  "id": "wiki_prueba_357",
+  "titulo": "Kim Byong-Uk",
+  "facultad_id": "estomatologia",
+  "facultad": "Facultad de Estomatología",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "kim",
+    "byong-uk"
+  ],
+  "texto": "Kim Byong-Uk es un deportista surcoreano que compitió en taekwondo. Ganó una medalla de oro en el Campeonato Mundial de Taekwondo de 1995, en la categoría de –64 kg.​",
+  "enlaces": [
+    "wiki_prueba_038",
+    "wiki_prueba_048"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Kim_Byong-Uk. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_038",
+    "wiki_prueba_048"
+  ]
+}

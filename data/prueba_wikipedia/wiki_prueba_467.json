@@ -1,0 +1,22 @@
+{
+  "id": "wiki_prueba_467",
+  "titulo": "Oberdrauburg",
+  "facultad_id": "medicina_veterinaria_zootecnia",
+  "facultad": "Facultad de Medicina Veterinaria y Zootecnia",
+  "area_o_subtema": "Distribución temporal de prueba",
+  "palabras_clave": [
+    "oberdrauburg"
+  ],
+  "texto": "Oberdrauburg es una localidad del distrito de Spittal an der Drau, en el estado de Carintia, Austria, con una población estimada a principio del año 2018 de 1172 habitantes. Se encuentra ubicada al noroeste del estado, sobre el Hohe Tauern —una cordillera en la zona central de los Alpes—, cerca de la frontera con los estados de Tirol y Salzburgo.​",
+  "enlaces": [
+    "wiki_prueba_032",
+    "wiki_prueba_406",
+    "wiki_prueba_254"
+  ],
+  "procedencia": "Documento temporal de prueba. Extracto de Wikipedia en español: https://es.wikipedia.org/wiki/Oberdrauburg. Facultad asignada artificialmente para probar filtros; no implica relación temática. Se añadió un enlace técnico de prueba porque el artículo no enlazaba a otro artículo del lote. Las conexiones se generaron artificialmente para probar el grafo y PageRank; no representan relaciones temáticas.",
+  "enlaces_prueba": [
+    "wiki_prueba_032",
+    "wiki_prueba_406",
+    "wiki_prueba_254"
+  ]
+}
